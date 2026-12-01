@@ -1,6 +1,6 @@
 # loci end to end
 
-`e2e/` is the acceptance bar of the plug-and-play loci (BUILD-PLAN §7): free, model-free checks of the real `loci serve` over
+`e2e/` is the acceptance bar for loci: free, model-free checks of the real `loci serve` over
 stdio, played by scripted agents. Nothing here calls a model or the network. A free check guards a contract; a statistic swept
 over seeds is a measurement, so it runs as a script or in the benchmark.
 
@@ -34,7 +34,7 @@ pyproject sets `-n auto --dist loadgroup`. A group of tests that share an expens
 | `test_stbench_families.py`, `test_vsi_frames.py` | every question's evidence frames found again by time through loci (`recall looks`, `view`) and tape (`frames`), byte for byte: `stb_replay.py`, `vsi_frames.py` and `frames_check.py` print the per-family counts (lane D) | 60 s, 10 s |
 
 The paid benchmark that measures an agent with and without loci is `loci_bench.field_bench`, documented in
-[../benchmarks/field/README.md](../benchmarks/field/README.md) (what it measures: [../FIELD-MISSIONS.md](../FIELD-MISSIONS.md)).
+[../benchmarks/field/README.md](../benchmarks/field/README.md).
 
 ## The worlds
 
@@ -64,7 +64,7 @@ over the same place. A `Run` keeps every reply and its own log.
 
 ## The acceptance tests
 
-Expected values come from the rule text (BUILD-PLAN §2): where a test compares loci with its own rules (spaces, coverage,
+Expected values follow the documented belief rules in [the agent guide](../docs/agents.md): where a test compares loci with its own rules (spaces, coverage,
 absences for `gone`, velocity points, usual places), it applies the rule to the agent's observation log. It never re-implements
 fusion. Thresholds were set once on seed 1 and are frozen; seed 2 confirms.
 
@@ -86,10 +86,3 @@ tests skips for a missing or broken loci; only missing external data (the Spatio
 `uv run --group e2e python -m loci_bench.field_bench admit | run PROFILE | report OUT` (profiles `smoke`, `scripted`, `quick`,
 `full`: [../benchmarks/field/README.md](../benchmarks/field/README.md)). `smoke` and `scripted` are free; `quick` is about 15 minutes and $9 on
 Haiku. Run the free checks first; a scenario the scripted agent cannot answer through loci is a loci finding, not an agent's.
-
-## History
-
-Before the plug-and-play rebuild (18 October 2026) this folder held the photo and pixel-geometry pipeline: the MuJoCo scenes
-`rooms`, `house`, `patrol` and the time scenarios, simulated sensors and a scripted agent that fed loci photos, the ladder of
-rungs, the oracle, the graders, and the interval, presence and timing scripts. They were deleted with that pipeline (git tag
-`pre-plug-and-play`); their results stay in [RESULTS.md](RESULTS.md) and `../benchmarks/*.md`, and describe code that no longer exists.

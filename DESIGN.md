@@ -1,12 +1,6 @@
 # loci: design
 
-The module map (as simplified on 7 November 2026), where a new feature plugs in, and the folder a place lives in. What loci is and is
-not: [VISION.md](VISION.md). The interface and every contract: [LEDGER-AND-MENTAL-MAP.md](LEDGER-AND-MENTAL-MAP.md) (§3.1),
-[PLUG-AND-PLAY.md](PLUG-AND-PLAY.md) and [BUILD-PLAN.md](BUILD-PLAN.md) (§2 belief rules). The rules that settle a design question, and
-every decision: [STORE.md](STORE.md) §1 and §12. The design before 18 October 2026 (photos, pixel geometry, producers) is in git at the
-tag `pre-plug-and-play`; STORE.md §2-§11 and the other root specs describe it.
-
-Three rules settle every design question here: **future-proof, simple, elegant** (STORE, top).
+A place stores the robot’s evidence and the claims an agent makes about it. This guide follows a look from disk to a derived belief and lists the module that owns each step. [MCP tool reference](docs/reference.md)
 
 ---
 
@@ -32,8 +26,7 @@ PLACE/
   evidence/ab/cd/<sha256>.<ext>    sensor files, by content
 ```
 
-`loci serve PLACE` makes PLACE when it is missing or empty. A folder with other content is `not_a_place`; a place made before 18 October
-2026 (`schema` 1) is `old_place` and opens only with the `pre-plug-and-play` tag. Every `remember` and `forget` call is one
+`loci serve PLACE` makes PLACE when it is missing or empty. A folder with other content returns `not_a_place`. An unsupported older schema returns `old_place`. Every `remember` and `forget` call is one
 run (the observation id `r-...`): all of its rows commit together or none do. A file whose bytes are already stored keeps its evidence
 id; the ledger refuses a second row for it.
 
@@ -93,10 +86,7 @@ The beliefs layer is open: a module named in no other layer joins it. Inside it 
 answers**: `looks`, `poses`, `wgs84` and `worldtime` do not import `identities`, `space`, `persistence` or any answer module, and the
 things modules do not import answers. `geometry` is a leaf both sides use. One exception stands today: `locate` (a position claim as
 an estimate in a frame) takes the types `Est` and `Pose` and the default sigmas from `placement`, so frames are not yet free of
-things; moving those types to a leaf closes it. The architecture test does not enforce the direction; add that when a change breaks
-it. What it keeps open is a recorded ledger with the claims layer behind a serve option (decision D in
-[AFTER-THE-KILL-RULE.md](AFTER-THE-KILL-RULE.md) §6, pending in [HANDOFF.md](HANDOFF.md)): the frames (looks, poses, `view`,
-`recall looks`) would stand without the things.
+things.
 
 Time is not a layer: record time (when loci wrote a row) belongs to `stamps` and `ledger`; world time (when the agent says it was) to
 `worldtime` and the looks.
@@ -115,24 +105,6 @@ These names and signatures are what the rest of the code, the tests and the benc
 - A recall question is checked once, by the schema (`contract.RECALL`); only `Memory.recall` calls `questions.answer` in production (the
   explorer's search goes through it), and any new caller validates first.
 
-### Where a new feature plugs in
-
-Each of these touches one or two files. Rows marked built are the 7-8 November 2026 first slice of LONG-MISSION-MEMORY.md (its status
-section says what was built, deferred and dropped); the rest are directions, not settled design.
-
-| A new... | Plugs into | Why that is all |
-| --- | --- | --- |
-| recall form | `contract.py` (a schema property, a `RECALL_FORMS` row, the recall text) and the module that answers it (one `questions.ANSWERS` row) | the schema is the one type check and the table beside it says which filters the form takes; a contract test checks that schema, table and registry name the same forms |
-| remember field / claim kind | `claims.py` (`ATTRIBUTES`), `contract.py` (the schema node, a `REMEMBER_FIELDS` row and its line in the text), `annotate.py` (or `capture.py` for the look itself: its rows), and the module that reads it | one vocabulary, one compile path; `validation.py` checks any schema node, and the empty-call rule, the recorded role's schema and the loop's refusal all read the `REMEMBER_FIELDS` row |
-| part of the reply to a `remember` (a memory note riding the loop's reply) | `remembered.py`; `contract.py` only if the documented reply shape changes | the reply's input and its wording are one module. **Built:** the look note (`_memory_here`, after a context marker); its session state is `Context`, held by `memory.py` beside `_told` |
-| re-orientation after a context restart | `claims.py` (an attribute) and `contract.py`; read by `brief.py` | the brief is the one "re-orient me" answer. **Built:** the marker (`remember.context`, `loci.context` on `self`, its `recorded_at` the cursor), the look note that reads it, and the brief's `Map:` line; "changed since your context began" in the brief was dropped (FINDINGS: pushing the bearings after a compaction added nothing measurable) |
-| picture of the map (top-down, heading up; two times; memory drawn into a stored frame) | **Built (top-down, heading up, the three axis views, one past time):** `picture.py` and `picture_frame.py` in the answers layer, `raster.py` (standard library only: a PNG writer and a 5x7 font, so no image dependency), `contract.VIEW_FORMS` with `Memory.view` dispatching on it (`view.form_of`), `scene.free` made public. **Next:** two times (`as_of` as a pair, moved/new/gone marks from `core.events`) in `picture.py`; memory drawn into a stored frame needs a JPEG decoder (an optional dependency, imported inside its function as `mcp` is in `server`) and ends `view.py`'s "loci never decodes, resizes or reads pixels", so it waits for a run that shows the map used (LMM-PLAN §6.3); `cones.py` for projecting boxes into a look's view | `Reply.images` already reached the MCP reply of any tool, so `server.py` did not change, and recall's `(text, data)` answers stay image-free. The AGENTS.md rule "the agent gets no render of the map" is revised (STORE.md §12, 7-8 November 2026) |
-| area, boundary or passage (a room, a street, a tree line, a doorway) | `contract.py` and `annotate.py` only for a new field (`form`, `joins`); `space.py`'s `extent_of`, so that an area with no stated size takes its extent from its members (the things and poses `in` it); a non-box body in `geometry.py` (their hull padded by doubt) that `contains` accepts | an area is a thing (handle, names, timeline: no second kind of subject), and membership is the `loci.in` relation that already exists, on things and on the robot (LONG-MISSION-MEMORY §4.4-4.5: membership, not drawing). Containment asks only `geometry.contains`; `space.py` already owns spaces, routes and `connects`. `extent_of` and `contains` are typed to `Box` today: widen them to a body type when the first derived extent lands. **First slice (7-8 November 2026):** no code. Areas without a sighting, the robot's `in` between records and absence already stand in `space.py` and `annotate.py`; `form` and extents read from members were dropped (no reader; room size is not read from things, MEMORY-INTERFACE §10; LMM-PLAN §1); a space the agent sized (`seen` with `at` and `size_m`) is drawn as its box by `picture.py` |
-| role (a third kind of writer) | a `contract.Role` table replacing the `recorded` bool, and `cli.py` and `server.py` for its option | the bool is threaded through `contract`, `observation`, `withdraw`, `remembered` and `reference`; it stays a bool until a third role exists |
-| producer | nothing in loci: a producer is any MCP client of `loci serve --producer NAME`; the loop already is one | every run records its `producer` |
-| host | `benchmarks/loci_bench/<host>.py` talking to `loci serve` over stdio | `benchmarks/tests/test_boundary.py` |
-| explorer view | `explore_data.py` (JSON, from `Beliefs` and the ledger's methods, never raw SQL) and `explorer/*.js` | the explorer is read-only and derives per request |
-
 ### The beliefs cache
 
 `Memory` holds a `cache.Cache`: the in-force claims read once at open, with each committed run's claims appended, re-read only after a
@@ -140,11 +112,9 @@ section says what was built, deferred and dropped); the rest are directions, not
 without `as_of` re-evaluates the cached beliefs at the current time, so an idle robot's memory still decays. A write by another process
 moves the ledger's tip, and the next call reads the record again.
 
-## 4. What is not in loci
+## 4. Perception and benchmarks
 
-Sensor processing, perception, planning and control. The pixel geometry (cameras, projection, ground, floor), the geometric tracker,
-the digest, presence by looks, trust, producers, the toolbox, the feed and pipe, and the hooks were deleted on 18 October 2026 (STORE
-§12). A depth, pose or detection model is a separate tool; the agent reads its output and writes its own estimate.
+The agent or a sensor model supplies each observation. Loci stores the evidence and derives beliefs from the recorded claims.
 
 Benchmarks are a separate package, `benchmarks/loci_bench` (a uv workspace member), that talks to loci only through `loci serve`:
 
@@ -162,5 +132,4 @@ See [benchmarks/README.md](benchmarks/README.md).
 and `benchmarks` (`loci-bench`: numpy, pillow, scipy, mcp; extras `sim` for MuJoCo and `vsi` for PyAV). The root extras `dev`, `e2e`
 and `vsi` pull them in for tests and benchmark runs.
 
-Install lines for Claude Code and Codex are `contract.INSTALL`, repeated in the README and checked by `e2e/test_host_config.py`. The
-PyPI name is open (BUILD-PLAN §9); the lines use the git URL until it is settled.
+The [README](README.md) includes the tested installation commands for Claude Code and Codex.

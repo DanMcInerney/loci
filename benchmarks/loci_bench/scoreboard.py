@@ -182,8 +182,8 @@ def summary(rows: list[dict]) -> list[str]:
         lines.append("")
     lines += ["A loci cell on other cases than the cell beside it names its own reference, the run without loci on those cases.",
               "Every loci run on SpatiotemporalBench before 17 October (benchmark PR #10) had a one-frame lookahead, so the Codex loci",
-              "cells (0.10.0) are not directly comparable with later runs. The VSI loci cells ran `loci-rule`, retired on 17 October",
-              "(docs/arms-tested.md). A cell is partial when under half its planned units finished.", ""]
+              "cells (0.10.0) are not directly comparable with later runs. The VSI loci cells ran `loci-rule`, retired on 17 October.",
+              "A cell is partial when under half its planned units finished.", ""]
     return lines
 
 

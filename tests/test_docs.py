@@ -1,4 +1,4 @@
-"""The docs keep to the code (BUILD-PLAN §8.2, lane E): the README holds the install lines the contract holds, docs/reference.md is the
+"""The docs keep to the code: the README holds the install lines the contract holds, docs/reference.md is the
 generated reference, docs/agents.md names every recall form and every error code, and the commands the docs show name modules and
 files that exist."""
 from __future__ import annotations
@@ -12,7 +12,19 @@ from loci import claims, contract, reference
 ROOT = Path(__file__).resolve().parents[1]
 FORMS = ("id", "brief", "route", "self", "changes_since", "stale", "coverage", "near", "what", "in")
 MOVED = "loci." + "eval"                                   # the package that became benchmarks/loci_bench
-LIVE_DOCS = ("README.md", "AGENTS.md", "DESIGN.md", "TESTING.md", "docs/agents.md", "benchmarks/README.md")
+LIVE_DOCS = (
+    "README.md",
+    "DESIGN.md",
+    "docs/agents.md",
+    "docs/reference.md",
+    "examples/apartment/README.md",
+    "e2e/README.md",
+    "benchmarks/README.md",
+    "benchmarks/analysis/README.md",
+    "benchmarks/field/README.md",
+    "benchmarks/stbench/README.md",
+    "benchmarks/vsi/README.md",
+)
 
 
 def text(path: str) -> str:

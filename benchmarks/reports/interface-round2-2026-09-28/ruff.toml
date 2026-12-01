@@ -1,3 +1,0 @@
-# Archived evaluator scripts are immutable evidence; live implementations are linted under src/tests/e2e/benchmarks.
-extend = "../../../pyproject.toml"
-extend-exclude = ["**/*.py"]

@@ -9,6 +9,8 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
+**Nine xhigh apartment runs (1 December).** Luna, Sol and Astra each answered the same six questions with RGB plus Loci, RGB plus tape, and detector-written Loci alone. Mean reported scores in that order: GPT-6 Luna +0.17, -0.11, -0.37. GPT-6.2 Sol +0.80, +0.83, +0.23. GPT-6.2 Astra +0.78, +0.62, +0.26. All 54 submissions were graded. [Method](TESTING.md#three-models-with-three-memory-setups).
+
 **Latency on saved Sol runs (1 December).** Across 41 individually served memory questions paired between Loci and tape, the median time to submit was 16.3 s and 12.5 s respectively. On 49 matched apartment frames, the original agent took 3.44 s to record an observation. Local YOLO and metric depth took 102 ms per image, and a local image-and-pose write over MCP took 9.3 ms. [Procedure](TESTING.md#question-and-frame-latency).
 
 **Detector-only apartment replay (1 December).** On the 60-frame grey-remote case, YOLO26s and indoor metric Depth Anything V2 wrote 190 observations. Four boxes matched the target in 14 frames with visible target pixels. At the end, the most recent remote in this store was 0.99 m from its scripted placement, compared with 0.04 m for the saved Sol store. These are single-case diagnostics.
@@ -833,6 +835,18 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — Nine xhigh sessions on the grey-remote apartment
+
+One fresh session per cell, one 60-frame case and six scored questions. Reported mean score:
+
+| Model at xhigh | RGB with Loci | RGB with tape | YOLO/depth Loci only |
+| --- | ---: | ---: | ---: |
+| GPT-6 Luna | +0.173 | -0.114 | -0.375 |
+| GPT-6.2 Sol | +0.797 | +0.827 | +0.228 |
+| GPT-6.2 Astra | +0.779 | +0.624 | +0.257 |
+
+All nine completed, and each submitted all six answers. The detector readers received zero RGB images, could not write, and used the Loci measurement tool. Their three stores contained the 60 predicted depth maps and detector outputs, checked by hash. On forward clearance Astra’s detector-only answer was 1.02 m against 0.973 m; it abstained on the router and picture-frame offsets. The Loci RGB run of Astra received +0.83 on the router. Four questions test memory and two current perception. Incidentally, a provider throttle delayed the start of the Sol detector session. The timing reported per answer starts at question delivery. This one-case packet replay measures behavior under these conditions. [Procedure](TESTING.md#three-models-with-three-memory-setups).
 
 ### 1 December 2026 — Wall time for an answer and a frame
 

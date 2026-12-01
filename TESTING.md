@@ -6,6 +6,14 @@ rebuild (18 October 2026). The tests of the store before it (the ladder, the ora
 test files) were deleted with it, and so were the memory-interface, fidelity and round-two sections of this file: they are in git at the tag
 `pre-plug-and-play` (`git show pre-plug-and-play:TESTING.md`).
 
+## Three models with three memory setups
+
+Use v0.11.0 grey-remote case `0adaf8feb10a192b`, script `c9ab24472925efe6`, first 60 JPEGs. Carry over the original mission, chronologically served telemetry including the current subgoal, and six questions. Start fresh Codex sessions for `gpt-6-luna`, `gpt-6.2-sol`, and `gpt-6.2-astra`, each at `xhigh`. In this local packet replay allow up to four frames per pull, stop for each question, accept one successful answer per question and run to the end. Restrict agent tools to the replay and the assigned memory. Keep the grader and gold outside the agent-facing server. No forced compaction.
+
+For RGB with Loci, create a fresh place, let the robot loop store each delivered image with pose, clock and camera mount, and offer the recorded-role Loci tools. For RGB with tape, deliver the same images and offer only the tape frame and note tools. For detector-only, progressively write the same-frame outputs of the local YOLO and depth procedure below, robot pose, raw JSON box records and full 16-bit millimetre depth PNGs into a new Loci store. Reuse the 0.60 m tracker. The model gets read-only recall and measurements from committed records: each box, confidence, centre depth, estimated map XYZ, an 8×6 sampled depth grid and optional exact pixel probes. Disable RGB and visual feedback, tape and agent writes. Verify the frames served are exactly 0–59, all six question IDs match in order, detector tools return zero images, the detector evidence hashes match the inputs, and only the sensor producer writes those stores.
+
+Check the scorer against archived v0.11.0 answers, including harmful-error penalties. Report the arithmetic mean of all six official reported scores with each case’s six scores and abstentions. All six questions have answerable gold. Time from a question being served to its accepted submission. Each model–setup cell is a single session with concurrent service load. This replay is separate from the dev-19 scorecard.
+
 ## Question and frame latency
 
 For questions use the frozen stage 1b Sol dev-19 scorecard. Join the memory question IDs to the Loci and tape call journals by case and question ID. Keep single-question `served.ask.labels` turns with a successful `submit_answer` in both arms. Subtract the monotonic event times, including the model, lookups and any work before submission. Include every answer outcome. Report the median per arm and the inclusive 25th and 75th percentiles over the paired questions.

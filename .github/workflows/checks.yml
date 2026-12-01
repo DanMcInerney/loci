@@ -1,0 +1,47 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.9.10"
+          python-version: "3.13"
+      - run: uv sync --locked --group dev --group e2e --group vsi
+      - run: uv run --no-sync ruff check src tests e2e benchmarks .github/check_install.py
+      - run: uv run --no-sync pytest -q
+      - name: Model-free end-to-end contracts
+        run: xvfb-run -a uv run --no-sync pytest e2e -q
+
+  distributions:
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: "3.11"
+          - os: windows-latest
+            python: "3.14"
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.9.10"
+          python-version: ${{ matrix.python }}
+      - run: uv build --no-sources
+      - name: Install the core wheel
+        run: uv run --no-project --isolated --with (Get-Item dist/*.whl).FullName python -I .github/check_install.py core
+      - name: Install the MCP source distribution and call its server
+        run: |
+          $source = (Get-Item dist/*.tar.gz).FullName
+          uv run --no-project --isolated --with "${source}[mcp]" python -I .github/check_install.py mcp

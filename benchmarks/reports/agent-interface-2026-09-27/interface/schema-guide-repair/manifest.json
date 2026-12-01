@@ -1,0 +1,44 @@
+{
+  "changed_paths": {
+    "src/loci/vocabulary.py": {
+      "base_sha256": "401f17fb85f6b01c447c13129e24e8ee7282c51cd2e8604bd3a2bb18baff8a1d",
+      "candidate_sha256": "1a4cfed394b25cddd8552e3dc1e7a9468b64299661579b40ebc530fdbdc5c8bc"
+    },
+    "src/loci/queries.py": {
+      "base_sha256": "b6a09369d7b4357f24fb361494c4eb96e7fb13d7ef9aad3317eb2283f717dae0",
+      "candidate_sha256": "a60c560abb1d6d8fbc9a4497e88aca90117ad1845165ee7d59e96686b098bc38"
+    },
+    "src/loci/query_help.py": {
+      "base_sha256": "b8ee80324f5003e3f0dc38051ff013723643ac1f22741db4f6c8fd0e57a7ed75",
+      "candidate_sha256": "6b632fe3eec4687b6a84dd3c828774166516847bbafbe39ce13d2603375e4f76"
+    },
+    "docs/reference.md": {
+      "base_sha256": "726046182814d79692324e970cbe45232fa105de7b40e58dc72e84587670fe3f",
+      "candidate_sha256": "6ec7dee57659fb5ec3ebe6ffb650b9caef90381dadebbd176297a431db8475a9"
+    },
+    "tests/test_schema_guide.py": {
+      "base_sha256": null,
+      "candidate_sha256": "7776485d43dd5adc19dde182e7ab4d333a2605b35324e81e04a8761ee92b4d9a"
+    }
+  },
+  "active_source_unchanged": true,
+  "active_source_files": 175,
+  "measurements": {
+    "guide_chars": {
+      "before": 25997,
+      "after": 27180,
+      "delta": 1183
+    },
+    "guide_utf8_bytes": {
+      "before": 26015,
+      "after": 27202,
+      "delta": 1187
+    },
+    "claims_help_chars": {
+      "before": 2415,
+      "after": 2664,
+      "delta": 249
+    }
+  },
+  "patch_sha256": "587144f94621c1707c84987ce0594968289ff3c726deacc4c7531a5f710469e7"
+}

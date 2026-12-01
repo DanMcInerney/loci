@@ -1,0 +1,23 @@
+# SpatiotemporalBench 0.11.0 (release-060): 16 held-out cases for round 1 (TROUBLESHOOT-ROUND-1.md section 4.3), frozen 19 October 2026
+# before any variant result: 4 per robot and environment, drawn with random.Random(20261019).sample from the 42 reference cases
+# (m9/dev-011h/rows-42/cases.txt) not in subset-16.txt. 43-294 frames (longer than subset-16 on average).
+# vacuum / apartment_a
+0011553363a42ba1
+0598ca7494a79473
+24b47ebfeb91cf2a
+34f752fc933344cb
+# drone / downtown_a
+179108e46061c446
+30a695a1cbedbcf4
+3dd5e9004f11812d
+52c032cece484ba4
+# amr / warehouse_a
+221739c26a96893a
+3b800caeb6d782e2
+3e716615912e4e5d
+4d322db64105f4ce
+# helper / apartment_a
+0b3d7a25f6b0bcc8
+12c37ece91be876d
+2f467b2e0620db01
+4490866249a61108

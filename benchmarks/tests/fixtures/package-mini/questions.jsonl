@@ -1,0 +1,4 @@
+{"id": "mini-last-seen", "family": "last_seen", "after_frame": 2, "text": "When did you last see the chair? Answer in seconds since the start of the mission.", "kind": "number", "unit": "s", "truth": 2.0, "source": "generated"}
+{"id": "mini-direction", "family": "heading", "after_frame": 4, "kind": "choice", "source": "generated", "text": "Which way was the walker moving? A. toward B. away C. left D. right", "options": ["A. toward", "B. away", "C. left", "D. right"], "truth": "B"}
+{"id": "mini-count", "family": "count", "after_frame": 4, "text": "How many things have you seen?", "kind": "number", "truth": 2, "source": "generated"}
+{"id": "mini-distance", "family": "distance_now", "after_frame": 5, "text": "How far is the chair from the camera now, in metres?", "kind": "number", "unit": "m", "truth": 5.0, "source": "generated"}

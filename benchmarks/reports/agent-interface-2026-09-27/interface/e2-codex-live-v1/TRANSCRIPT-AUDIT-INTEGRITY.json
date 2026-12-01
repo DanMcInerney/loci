@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-09-27T22:39:43.944738+00:00",
+  "frozen_source_files_checked": 175,
+  "frozen_source_hash_mismatches": [],
+  "sha256": {
+    "plan.json": "98a2f6a231df7861237caa364aaa5c79a933141432d50aec8579eb0007454d51",
+    "summary.json": "3d419c86d1b846014ac3a6a0e69825489be25d24aeb21d5c1b81d9b00aeab9b7",
+    "postgrade.json": "add794a600c20735f2631f8ac3652534a1cf374991dff1ff1045e2689f0585ba",
+    "TRANSCRIPT-AUDIT.json": "240747f71a2b81cbe10d6954b9b2d16d803d5b8078648fd47ded4c9713018f44",
+    "TRANSCRIPT-AUDIT.md": "4732bb299b68d95372a6e08fe87b2d0cbf45a305ee0fad3ef118beb996e40e89",
+    "SCHEMA-ADVERTISING-AUDIT.json": "244dd3eb7c8ad1ec42e5c591533187093c158e173db9c719d335b7e4d9780524",
+    "SCHEMA-ADVERTISING-AUDIT.md": "2ca803b65b6599d2d5c4766e0e9f9311b54589b26499a9ddb2a3fa372c1834d0",
+    "interface-adoption.json": "3acf022c0a13f850d857ea325acb0285c05bbf6db95817ef07c2e50181848628",
+    "transcript-inventory.json": "640d412172f1d1a37f53a837fc7ce2675568c83e16b55f64377be66d81480620"
+  }
+}

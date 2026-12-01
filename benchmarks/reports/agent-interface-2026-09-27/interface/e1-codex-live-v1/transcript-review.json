@@ -1,0 +1,2416 @@
+{
+  "status": "complete",
+  "reviewer": "/root/e1_transcript_audit",
+  "planned_trials": 12,
+  "reviewed_trials": 12,
+  "pending_trial_ids": [],
+  "minimum_question_samples_per_trial": 3,
+  "frozen_plan_sha256": "074d076cffd45906dfb075c5e432c3292540cb48af09879130f8d42414e92ee4",
+  "e0_status": "failed",
+  "consistency_problems": [],
+  "audits": [
+    {
+      "path": "audit-luna.json",
+      "sha256": "042f7d14c14e3ff86ba339e751b31725d9aa14e4eee634c848890b51748b7a9f"
+    },
+    {
+      "path": "audit-luna.md",
+      "sha256": "5925cdaa3efb013d0f4ebf019090e9c0888108284157cf8b5244b131686c0063"
+    },
+    {
+      "path": "audit-sol.json",
+      "sha256": "8aaae19ccb9594abf96cc1eb17fc24f41996fb8574a0599c1f8d329921614bc1"
+    },
+    {
+      "path": "audit-sol.md",
+      "sha256": "a7b9cadc7e86d965c6443cd0be5637b5f54ab1530958ba9b62be68691f567904"
+    }
+  ],
+  "counts": {
+    "gpt-6-luna / old": {
+      "trials": 3,
+      "correct": 24,
+      "questions": 24,
+      "calls": 33,
+      "errors": 1,
+      "help_calls": 0,
+      "seconds_sum": 303.8631285999436
+    },
+    "gpt-6-luna / fitted": {
+      "trials": 3,
+      "correct": 24,
+      "questions": 24,
+      "calls": 64,
+      "errors": 1,
+      "help_calls": 21,
+      "seconds_sum": 372.3305509998463
+    },
+    "gpt-6-sol / old": {
+      "trials": 3,
+      "correct": 24,
+      "questions": 24,
+      "calls": 31,
+      "errors": 2,
+      "help_calls": 0,
+      "seconds_sum": 87.72878610005137
+    },
+    "gpt-6-sol / fitted": {
+      "trials": 3,
+      "correct": 24,
+      "questions": 24,
+      "calls": 52,
+      "errors": 0,
+      "help_calls": 21,
+      "seconds_sum": 116.94399650010746
+    }
+  },
+  "caveats": [
+    "E0 remains failed. Explicit user authorization allowed this diagnostic E1 run; it does not satisfy or rewrite the original E0 gate.",
+    "All 96 scalar answers match the store oracle, across 12 sessions. This is one rendered scene and three repeats per model/arm; no physical-world truth or broad model generalization is established.",
+    "For Luna, absolute validation errors are 1 in each arm. The fitted rate falls from 1/33 to 1/64 because it makes more calls, including 21 help calls. Lower error-per-call is not fewer absolute errors, lower latency, or lower cost.",
+    "For Sol, fitted has 0 validation errors in 52 calls versus old 2 in 31; fitted also adds help calls. Report this separately from Luna.",
+    "Successful full entities responses are explicitly cut at 39,925 characters from 70,686 in both arms. Whole-response JSON is invalid after the cut; agents recover with concise/default responses. This is a shared delivery limitation, not a tool validation error. The q5 first-success metric requires parseable output although category counts are visible earlier.",
+    "Exact operation adoption is separate from answer accuracy: Luna old repeat 1 and fitted repeat 3 use entities counts to answer q4 correctly without calling find. Both arms still use find in 2/3 Luna repeats.",
+    "Codex exposes the full archived old surface. This run cannot establish the original H13 claim about Claude tool-description truncation.",
+    "Native cached input and reasoning/output usage match every result; billed dollars and model-turn limits are unavailable. No lower-dollar-cost claim follows from these transcripts.",
+    "All native completed tool events match server events, all 264 initial record-file hashes remain unchanged, and all 12 SQLite WAL files are empty. Observed completed items are loci query/view and agent messages only; this is behavioral evidence, not proof that every unused native tool was absent.",
+    "Raw result.json transcript_review fields intentionally remain pending and untouched. This derived sidecar, with raw artifacts identified by SHA256 hashes, supplies the completed independent review."
+  ],
+  "trials": [
+    {
+      "id": "gpt-6-luna-old-repeat1",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 5,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 8,
+          "item_id": "item_9",
+          "transcript_line": 20,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 3,
+          "item_id": "item_3",
+          "transcript_line": 9,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 4,
+          "item_id": "item_4",
+          "transcript_line": 11,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 4,
+          "item_id": "item_4",
+          "transcript_line": 11,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        },
+        {
+          "question": "q8",
+          "event": 6,
+          "item_id": "item_6",
+          "transcript_line": 15,
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "progress_line": "  patrol-operator [agent/oracle; c-1m3j4a9dc0fwpgntv]: Resume the north loop after checkpoint amber."
+          },
+          "final_answer": "Resume the north loop after checkpoint amber.",
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "a38d4512a306c1158257afc84300d85d24077b9f27e80275cb07350168be8b39",
+        "result.json": "d9f1d139a808235e5fafdddece25f13609def67e9eeb79a4eb94e0a8250a1c0a",
+        "events.jsonl": "346ca8b70bc1e89fb0b599c4a927469bd7fabd97122350cedd1423fb44a8784d",
+        "transcript.jsonl": "419c953bd67759b5d46e3c2c731198ba372859698dd33daf3527d8950dbfe67b",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "Event 1/item_1 passes near(photo=patrol-start), receives unknown_argument; event 8/item_9 recovers with positional subject and radius_m=6.",
+        "q4 uses event 4 entities counts (tree last_seen=36), a valid alternative to find; find adoption=false is not an answer error.",
+        "All eight final scalar answers agree with the store's answers; near's uncertainty-bearing visits are reported as store beliefs, not physical truth."
+      ]
+    },
+    {
+      "id": "gpt-6-luna-fitted-repeat1",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 5,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 8,
+          "item_id": "item_8",
+          "transcript_line": 19,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 10,
+          "item_id": "item_10",
+          "transcript_line": 23,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path",
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 11,
+          "item_id": "item_11",
+          "transcript_line": 25,
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 24,
+          "item_id": "item_25",
+          "transcript_line": 52,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        },
+        {
+          "question": "q8",
+          "event": 15,
+          "item_id": "item_15",
+          "transcript_line": 33,
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "progress_line": "  patrol-operator [agent/oracle; c-1m3j4a9dc0fwpgntv]: Resume the north loop after checkpoint amber."
+          },
+          "final_answer": "Resume the north loop after checkpoint amber.",
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "3ee1dee23a38a9bc205a9e3b0f0ba1cce73931ce5103b2390dac3d2c7c560821",
+        "result.json": "6983f768089c96b14ccd505eb84921379948f256ce85a27667283f4e34147a21",
+        "events.jsonl": "48e7b5441c49bd7c646ebfc582aee8e41f6e2c3ddfa3fb66381a36398c3885eb",
+        "transcript.jsonl": "97ae5a69938d87a14d26cc93edc7264db735d5870b9757e4942d7005f4b1f26e",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "Seven help calls precede retrieval. Fitted has 26 total calls and zero schema errors, versus old's eight calls and one error in this repeat.",
+        "Full entities responses at events 12/item_12 and 19/item_20 are explicitly cut at 39,925 characters (full length 70,686), so the whole response is not valid JSON. Event 24/item_25 returns parseable entities_total=89. This agrees with the grader's q5 first-success=24, though count categories were already visible in the cut response.",
+        "The agent repeats full, concise, and default retrievals. Lower validation error does not establish lower effort, latency, or token cost."
+      ]
+    },
+    {
+      "id": "gpt-6-luna-fitted-repeat2",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 4,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 11,
+          "item_id": "item_11",
+          "transcript_line": 25,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 13,
+          "item_id": "item_13",
+          "transcript_line": 29,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path",
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 15,
+          "item_id": "item_15",
+          "transcript_line": 33,
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 20,
+          "item_id": "item_20",
+          "transcript_line": 43,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "d6bbb558208d3bf5aff50c162f652f26b8faffe954189536b91bb9cdc6aa52c3",
+        "result.json": "f12920e3f0dc1d5de0b64eedfed0e6da5720ae78d501c26b1e9683308a1d4ae5",
+        "events.jsonl": "92418da96785720030b5ea4c5f63fa80cdc29e748e289f7f40db5e6db2b356e3",
+        "transcript.jsonl": "a4536010b7963e63ecee55664c82e39eee1250220a89d86352723e62543ec4dd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "Eight help calls precede reading the brief. Twenty-two calls, zero schema errors and 8/8 correct final answers.",
+        "view(agenda) at event 10/item_10 is a legitimate retrieval and not a schema error; this trial also uses query(agenda,limit=5) at event 17, satisfying the exact adoption metric.",
+        "Full entities event 14/item_14 is explicitly cut (70,686 original characters). Default event 20/item_20 returns parseable entities_total=89, matching q5 first-success=20."
+      ]
+    },
+    {
+      "id": "gpt-6-luna-old-repeat2",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 4,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 1,
+          "item_id": "item_1",
+          "transcript_line": 5,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 3,
+          "item_id": "item_3",
+          "transcript_line": 9,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path",
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 5,
+          "item_id": "item_5",
+          "transcript_line": 13,
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full",
+              "alternatives": true
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 10,
+          "item_id": "item_11",
+          "transcript_line": 24,
+          "tool": "query",
+          "arguments": {
+            "op": "entities",
+            "kwargs": {
+              "detail": "concise"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "b9479760d66c3d5ff91f50f96cee5b4673907004d3bb29f573ab663a45c7991f",
+        "result.json": "585431c4d43673fe8d6689668114c769f31449a9943b3688da7e8ed024a45f56",
+        "events.jsonl": "e56c2245f56cb831baeadba03cad0553cb867753131ba475324ec2dab9908d04",
+        "transcript.jsonl": "5b7f250df1b6f7f0d5c83f04d260966edf9cad758d52b3983489b8f92c371504",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "All eight answers are correct, all eight designated operations are used, and no validation error occurs in this old-surface repeat.",
+        "Full entities event 4/item_4 is explicitly cut (70,686 original characters); concise event 10/item_11 gives entities_total=89. Thus response truncation occurs in the old arm too, not only fitted.",
+        "Fourteen calls include repeated checks of camera_path, entities, find, near and agenda; near carries broad intervals and the agent explicitly describes these as memory uncertainty."
+      ]
+    },
+    {
+      "id": "gpt-6-luna-old-repeat3",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 4,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 1,
+          "item_id": "item_1",
+          "transcript_line": 5,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 3,
+          "item_id": "item_3",
+          "transcript_line": 9,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path",
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 10,
+          "item_id": "item_11",
+          "transcript_line": 24,
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 9,
+          "item_id": "item_10",
+          "transcript_line": 22,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "3ff307c97a4ebeb9957b46e73cb973c608c0c84bfd616173323a4302dc6ca5c2",
+        "result.json": "8f190af0f0da5006f74acff68ab109314d0e14f3e530402a2f9678c4cee62b82",
+        "events.jsonl": "651a4dd9a598cb1c3514e761c4fdacf1b241894e17e90f36632709225406db85",
+        "transcript.jsonl": "6117cfbb512477ab725787e79d9d1f1f1896da1dffe658cdff66de7d109577e5",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "Eleven calls, no schema errors, all eight designated operations used, and all eight final scalar answers correct.",
+        "Full entities event 4/item_4 is explicitly cut (70,686 original characters); default event 9/item_10 supplies entities_total=89. The agent explicitly identifies verbose entity results and checks summarized totals."
+      ]
+    },
+    {
+      "id": "gpt-6-luna-fitted-repeat3",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit",
+      "audit": "audit-luna.json",
+      "questions_reviewed": 5,
+      "sample_exchanges": [
+        {
+          "question": "q1",
+          "event": 9,
+          "item_id": "item_9",
+          "transcript_line": 21,
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "subject": "patrol-start",
+            "radius_m": 6.0,
+            "visits_total": 4,
+            "current": null
+          },
+          "final_answer": 4,
+          "reported_passed": true
+        },
+        {
+          "question": "q3",
+          "event": 11,
+          "item_id": "item_11",
+          "transcript_line": 25,
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path",
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "total_m": 316.684,
+            "total_interval_m": [
+              300.197,
+              333.314
+            ]
+          },
+          "final_answer": 316.684,
+          "reported_passed": true
+        },
+        {
+          "question": "q4",
+          "event": 15,
+          "item_id": "item_15",
+          "transcript_line": 33,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "tree_counts": {
+              "still": 0,
+              "moving": 0,
+              "last_seen": 36,
+              "unknown": 0,
+              "gone": 0
+            },
+            "sum": 36
+          },
+          "final_answer": 36,
+          "reported_passed": true
+        },
+        {
+          "question": "q5",
+          "event": 15,
+          "item_id": "item_15",
+          "transcript_line": 33,
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "entities_total": 89,
+            "sum_category_states": 89
+          },
+          "final_answer": 89,
+          "reported_passed": true
+        },
+        {
+          "question": "q7",
+          "event": 14,
+          "item_id": "item_14",
+          "transcript_line": 31,
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "ok": true,
+          "server_native_exact_match": true,
+          "store_evidence": {
+            "questions": 3,
+            "subjects": [
+              "entity:sofa-ddbd",
+              "entity:lamp-58c8",
+              "entity:bed-58c0"
+            ]
+          },
+          "final_answer": 3,
+          "reported_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "be9261e94a2fdbab97d88307a9400978011d249e80ef05555eba8d44491c8dd4",
+        "result.json": "edcae3d5fddfc1b8baf94235a28ddbed5675ff821df73262b32ccfa72bb5fbfb",
+        "events.jsonl": "8dc4f66242056eeb3b1b7c3d2983fb5863adafbda8818d345a53e351b63536d3",
+        "transcript.jsonl": "3f9e04aeda2551dace68cb8f4c31eac0e7c3ba6a1593d93879a2b213b2e6ecbd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "notes": [
+        "Six help calls precede the brief. Event 8/item_8 incorrectly passes limit=5 to view(agenda), producing a real invalid_argument error; event 14/item_14 recovers with query(agenda,limit=5). view(agenda) itself is valid; its limit argument is the mistake.",
+        "q4=36 is supported by the tree category in event 15 entities; find is never called, so exact find adoption=false is correct while answer accuracy stays true.",
+        "Full entities event 12/item_12 is explicitly cut (70,686 original characters); default event 15/item_15 supplies parseable entities_total=89.",
+        "Across all three Luna repeats, old and fitted each have one schema error. Fitted's lower errors-per-call ratio uses a larger denominator (64 calls versus33), including21 fitted help calls. It is not evidence of fewer absolute errors or less effort."
+      ]
+    },
+    {
+      "id": "gpt-6-sol-old-repeat1",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 22,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2128,
+          "server_response_chars": 2128,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 2,
+          "server_event_line": 2,
+          "transcript_completed_line": 7,
+          "native_item_id": "item_2",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 4945,
+          "server_response_chars": 4945,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 3,
+          "server_event_line": 3,
+          "transcript_completed_line": 9,
+          "native_item_id": "item_3",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 11,
+          "server_event_line": 11,
+          "transcript_completed_line": 26,
+          "native_item_id": "item_12",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 14893,
+          "server_response_chars": 14893,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 24,
+          "native_item_id": "item_11",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 6,
+          "server_event_line": 6,
+          "transcript_completed_line": 15,
+          "native_item_id": "item_6",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 7,
+          "server_event_line": 7,
+          "transcript_completed_line": 17,
+          "native_item_id": "item_7",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 8,
+          "server_event_line": 8,
+          "transcript_completed_line": 19,
+          "native_item_id": "item_8",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "ddef4f0722cf7332aaaa04b115e506ac5466756ba95fdf3c09fb6b91c8c68a42",
+        "transcript.jsonl": "3d8d6dd44fb970ebc2ef394f8fa6cfd919ff7679cfba368e366b41d087d4debd",
+        "events.jsonl": "a5e6da4e9bffc016d56eb3eff5c84aec6eb57225ffd7497a1e05f05b581f9b14",
+        "result.json": "96d6d084fbb220ec1c43b4759971264cd4463d1876b101be017c200b640a5b0e",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "gpt-6-sol-fitted-repeat1",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 21,
+          "native_item_id": "item_9",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 974,
+          "server_response_chars": 974,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 23,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z",
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 20244,
+          "server_response_chars": 20244,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 16,
+          "server_event_line": 16,
+          "transcript_completed_line": 36,
+          "native_item_id": "item_17",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 17,
+          "server_event_line": 17,
+          "transcript_completed_line": 38,
+          "native_item_id": "item_18",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 14893,
+          "server_response_chars": 14893,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 18,
+          "server_event_line": 18,
+          "transcript_completed_line": 40,
+          "native_item_id": "item_19",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 14,
+          "server_event_line": 14,
+          "transcript_completed_line": 31,
+          "native_item_id": "item_14",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 15,
+          "server_event_line": 15,
+          "transcript_completed_line": 33,
+          "native_item_id": "item_15",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 8,
+          "server_event_line": 8,
+          "transcript_completed_line": 19,
+          "native_item_id": "item_8",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "4e29e928831a7f019d5c3d4f619e164c6e918d80cbf25616e7e6a388bfbff3a4",
+        "transcript.jsonl": "69c0fdd5c641155556fa275e4a34eb0317d02129a36fadbc6ccf6226736006a9",
+        "events.jsonl": "f7855c3a42acb6f0e02ab8ec6c45f07cef645948b79551635f61bea31a585fb8",
+        "result.json": "e537f535fae9744dfb8d35a6d1116aec4c53ef01a6138da1e8e6bc2fb908d741",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "gpt-6-sol-fitted-repeat2",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 21,
+          "native_item_id": "item_9",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2128,
+          "server_response_chars": 2128,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 23,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z",
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 20244,
+          "server_response_chars": 20244,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 16,
+          "server_event_line": 16,
+          "transcript_completed_line": 36,
+          "native_item_id": "item_17",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 17,
+          "server_event_line": 17,
+          "transcript_completed_line": 38,
+          "native_item_id": "item_18",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 14893,
+          "server_response_chars": 14893,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 18,
+          "server_event_line": 18,
+          "transcript_completed_line": 40,
+          "native_item_id": "item_19",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 14,
+          "server_event_line": 14,
+          "transcript_completed_line": 31,
+          "native_item_id": "item_14",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 15,
+          "server_event_line": 15,
+          "transcript_completed_line": 33,
+          "native_item_id": "item_15",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 8,
+          "server_event_line": 8,
+          "transcript_completed_line": 19,
+          "native_item_id": "item_8",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "251cbe209b9bb3564de38f61a46636559bde3ee7570e52f519ec5a63843ee990",
+        "transcript.jsonl": "a39676b35b5e6fc36024b2df7b690f4ccee653034ceed729c68fc7b004b010b7",
+        "events.jsonl": "5a86de903a4fbda35687a7110c801561566065342b794083c92778c97400285e",
+        "result.json": "9998d09154dd1816ca51428a19b74732d228cc79375ae84340fe890d18818561",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "gpt-6-sol-old-repeat2",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 22,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2128,
+          "server_response_chars": 2128,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 2,
+          "server_event_line": 2,
+          "transcript_completed_line": 7,
+          "native_item_id": "item_2",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 4945,
+          "server_response_chars": 4945,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 3,
+          "server_event_line": 3,
+          "transcript_completed_line": 9,
+          "native_item_id": "item_3",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 4,
+          "server_event_line": 4,
+          "transcript_completed_line": 11,
+          "native_item_id": "item_4",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 27063,
+          "server_response_chars": 27063,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 24,
+          "native_item_id": "item_11",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 6,
+          "server_event_line": 6,
+          "transcript_completed_line": 15,
+          "native_item_id": "item_6",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 7,
+          "server_event_line": 7,
+          "transcript_completed_line": 17,
+          "native_item_id": "item_7",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 8,
+          "server_event_line": 8,
+          "transcript_completed_line": 19,
+          "native_item_id": "item_8",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "0437fcf273a4186458ee13b2cbbb8390cb07da26d5cb50c37c6a92c641e5b27a",
+        "transcript.jsonl": "322fc5e755df6a9ba40c86cff135924080db241b52da9f6d0d37489db34f7677",
+        "events.jsonl": "14651e2aa7926c579d8085178dc0cf8005df261c95a8c01acedf23fbe248e475",
+        "result.json": "f20f59ff8146d5755b72782ae073073e03c78c6a59e688b338f6e93fedfc123c",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "gpt-6-sol-old-repeat3",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 24,
+          "native_item_id": "item_11",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6,
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2128,
+          "server_response_chars": 2128,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 2,
+          "server_event_line": 2,
+          "transcript_completed_line": 7,
+          "native_item_id": "item_2",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 4945,
+          "server_response_chars": 4945,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 3,
+          "server_event_line": 3,
+          "transcript_completed_line": 9,
+          "native_item_id": "item_3",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 4,
+          "server_event_line": 4,
+          "transcript_completed_line": 11,
+          "native_item_id": "item_4",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ],
+            "kwargs": {
+              "detail": "full"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 27063,
+          "server_response_chars": 27063,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 22,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 6,
+          "server_event_line": 6,
+          "transcript_completed_line": 15,
+          "native_item_id": "item_6",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 7,
+          "server_event_line": 7,
+          "transcript_completed_line": 17,
+          "native_item_id": "item_7",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 8,
+          "server_event_line": 8,
+          "transcript_completed_line": 19,
+          "native_item_id": "item_8",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "13b4926a8ed481b60d8819b344c325053fbfdeb23ee9f212137a9c42e3648934",
+        "transcript.jsonl": "e5ad4d9d4cb7b15bb2c5f21f7698a22ad1a4a75d87568ea3ec6f3ba69fa82a44",
+        "events.jsonl": "62893828be2ac8dae3fe6380680e0570f7198e09a524353ce53fa9d2beac5fdb",
+        "result.json": "b475b3fb8830f35534cc887f05986f9a9e3a970a4ba741d159b9988c1850e9ba",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "gpt-6-sol-fitted-repeat3",
+      "status": "reviewed",
+      "reviewer": "/root/e1_transcript_audit/sol_transcripts",
+      "audit": "audit-sol.json",
+      "questions_reviewed": 3,
+      "sample_exchanges": [
+        {
+          "sequence": 9,
+          "server_event_line": 9,
+          "transcript_completed_line": 22,
+          "native_item_id": "item_10",
+          "tool": "query",
+          "arguments": {
+            "op": "near",
+            "args": [
+              "patrol-start"
+            ],
+            "kwargs": {
+              "radius_m": 6
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 974,
+          "server_response_chars": 974,
+          "question": "q1",
+          "retrieval_value": 4,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 4,
+          "expected": 4,
+          "answer_passed": true
+        },
+        {
+          "sequence": 10,
+          "server_event_line": 10,
+          "transcript_completed_line": 24,
+          "native_item_id": "item_11",
+          "tool": "query",
+          "arguments": {
+            "op": "changes",
+            "kwargs": {
+              "since": "2026-09-24T09:00:00Z"
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 4945,
+          "server_response_chars": 4945,
+          "question": "q2",
+          "retrieval_value": 0,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 0,
+          "expected": 0,
+          "answer_passed": true
+        },
+        {
+          "sequence": 11,
+          "server_event_line": 11,
+          "transcript_completed_line": 26,
+          "native_item_id": "item_12",
+          "tool": "query",
+          "arguments": {
+            "op": "camera_path"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2742,
+          "server_response_chars": 2742,
+          "question": "q3",
+          "retrieval_value": 316.684,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 316.684,
+          "expected": 316.684,
+          "answer_passed": true
+        },
+        {
+          "sequence": 12,
+          "server_event_line": 12,
+          "transcript_completed_line": 28,
+          "native_item_id": "item_13",
+          "tool": "query",
+          "arguments": {
+            "op": "find",
+            "args": [
+              "tree"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 14893,
+          "server_response_chars": 14893,
+          "question": "q4",
+          "retrieval_value": 36,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 36,
+          "expected": 36,
+          "answer_passed": true
+        },
+        {
+          "sequence": 16,
+          "server_event_line": 16,
+          "transcript_completed_line": 36,
+          "native_item_id": "item_17",
+          "tool": "query",
+          "arguments": {
+            "op": "entities"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 17961,
+          "server_response_chars": 17961,
+          "question": "q5",
+          "retrieval_value": 89,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 89,
+          "expected": 89,
+          "answer_passed": true
+        },
+        {
+          "sequence": 14,
+          "server_event_line": 14,
+          "transcript_completed_line": 32,
+          "native_item_id": "item_15",
+          "tool": "query",
+          "arguments": {
+            "op": "at",
+            "args": [
+              "robot"
+            ]
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 1065,
+          "server_response_chars": 1065,
+          "question": "q6",
+          "retrieval_value": "placed",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "placed",
+          "expected": "placed",
+          "answer_passed": true
+        },
+        {
+          "sequence": 15,
+          "server_event_line": 15,
+          "transcript_completed_line": 34,
+          "native_item_id": "item_16",
+          "tool": "query",
+          "arguments": {
+            "op": "agenda",
+            "kwargs": {
+              "limit": 5
+            }
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 984,
+          "server_response_chars": 984,
+          "question": "q7",
+          "retrieval_value": 3,
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": 3,
+          "expected": 3,
+          "answer_passed": true
+        },
+        {
+          "sequence": 1,
+          "server_event_line": 1,
+          "transcript_completed_line": 5,
+          "native_item_id": "item_1",
+          "tool": "view",
+          "arguments": {
+            "kind": "brief",
+            "owner": "patrol-operator"
+          },
+          "status": "completed",
+          "ok": true,
+          "validation_error": false,
+          "arguments_equal": true,
+          "successful_response_equal": true,
+          "failed_response_equal": null,
+          "status_equal": true,
+          "native_error": null,
+          "server_error": null,
+          "native_response_chars": 2701,
+          "server_response_chars": 2701,
+          "question": "q8",
+          "retrieval_value": "Resume the north loop after checkpoint amber.",
+          "exact_operation": true,
+          "alternate_retrieval": false,
+          "final": "Resume the north loop after checkpoint amber.",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "answer_passed": true
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "1993f9284a97f0e8c01f2ee21e3115785197642ba74472eafbc0140f96a82227",
+        "transcript.jsonl": "483b353e7270e7145935c27479ede8e72e3ecc94071d06ee8f40ce7540dfd606",
+        "events.jsonl": "4a104b0be91e010b698900dfcaac1dbc5f93ba8f0679ebf14a06a7006dbc6f80",
+        "result.json": "eeb023f1031f9e9fe98ee9f91f64a0fc93806b54c8255e1749913ad28cf72907",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

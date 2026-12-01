@@ -1,0 +1,524 @@
+# Every benchmark run on the scoreboard (benchmarks/scoreboard.md; `uv run --group vsi python -m loci_bench.scoreboard --write`).
+# Relative output paths are resolved from this registry's directory.
+# Add each new run here when it finishes, then regenerate. Model, effort and memory are read from the run itself; the fields
+# below say what the run does not record:
+#   subset / data  which videos or cases it played (rows compare only where these match)
+#   date           when it ran (SpatiotemporalBench; VSI's comes from its runs). The page's top shows each model's newest run.
+#   variant        another protocol (more keyframes, forced compaction, a different video set): listed, never "latest"
+#   arm            which loci arm a SpatiotemporalBench loci row ran (results.json says only "loci")
+
+# VSI-Bench: a vsi_bench output folder (OUT, holding loop/ and context/). Its arms are rows.
+[[vsi]]
+subset = "dev 12 (posed homes + floor)"
+variant = "the 12 dev videos, one arm"
+out = "results/vsi/20261017-vsi-run-loci-rule"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261017-wide3-loci-rule-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261017-wide3-sonnet-medium-loci-rule-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261017-wide3-opus-medium-loci-rule-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261017-wide3-haiku-xhigh-loci-rule-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261017-wide3-sonnet-xhigh-loci-rule-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261018-wide3-haiku-xhigh-loci-none"
+
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261018-wide3-sonnet-xhigh-loci-none"
+
+# The plug-and-play loci (18 October, after the rebuild): four tools, the core alone, wall-anchored clock; arms loci, none, context.
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261018-wide3-haiku55-xhigh-plug-loci-none-context"
+
+# The same, after the write-path fix (19 October): variants rewritten, a no-op same, positions without a pose in a view frame.
+[[vsi]]
+subset = "wide3 (49 floor videos)"
+out = "results/vsi/20261019-wide3-haiku55-xhigh-writes-loci-none-context"
+
+[[vsi]]
+subset = "wide8 at 96 keyframes, 12 losses (22 videos)"
+variant = "96 keyframes, 12 losses"
+out = "results/vsi/20261017-k96-loci-rule-none"
+
+# SpatiotemporalBench: one `stbench eval` output folder (results.json inside). The 42 cases are m9/dev-*/rows-42/cases.txt.
+# 0.10.0 reference rows (Codex), the release-060 compile of dev-0100
+[[stbench]]
+data = "0.10.0, 42 cases"
+date = "2026-10-15 18:58"
+results = "results/stb-redesign/m9/dev-0100/rows-42/all_unknown"
+
+[[stbench]]
+data = "0.10.0, 42 cases"
+date = "2026-10-15 18:58"
+results = "results/stb-redesign/m9/dev-0100/rows-42/luna"
+
+[[stbench]]
+data = "0.10.0, 42 cases"
+date = "2026-10-15 18:58"
+results = "results/stb-redesign/m9/dev-0100/rows-42/sol"
+
+[[stbench]]
+data = "0.10.0, 42 cases"
+date = "2026-10-15 18:58"
+results = "results/stb-redesign/m9/dev-0100/rows-42/astra"
+
+# 0.10.0 loci runs (Codex) and the references on their own cases, the m9/scratch/r1/repair compile. All had the one-frame
+# lookahead that benchmark PR #10 fixed on 17 October.
+[[stbench]]
+data = "0.10.0 (r1/repair), 12-case pilot"
+date = "2026-10-14 19:59"
+results = "results/stb-redesign/m9/pilot-010/luna"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 12-case pilot"
+date = "2026-10-15 02:04"
+arm = "guide v3"
+results = "results/stb-redesign/m9/loci-0100-pilot-v3/luna"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 12-case pilot"
+date = "2026-10-14 19:58"
+results = "results/stb-redesign/m9/pilot-010/sol"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 12-case pilot"
+date = "2026-10-15 01:34"
+arm = "guide v3"
+results = "results/stb-redesign/m9/loci-0100-pilot-v3/sol"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 12 fresh cases"
+date = "2026-10-15 04:23"
+results = "results/stb-redesign/m9/loci-0100-hyp/sol-ref-fresh"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 12 fresh cases"
+date = "2026-10-15 16:44"
+arm = "C, conventions.md"
+results = "results/stb-redesign/m9/loci-0100-hyp/sol-mi-C-fresh"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 10 cases, compaction at 50k"
+date = "2026-10-15 16:50"
+variant = "compaction forced at 50k"
+results = "results/stb-redesign/m9/loci-0100-hyp/sol-mi-ref-c50k-b"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 10 cases, compaction at 50k"
+date = "2026-10-15 17:05"
+variant = "compaction forced at 50k"
+arm = "C, conventions.md"
+results = "results/stb-redesign/m9/loci-0100-hyp/sol-mi-C-c50k-b"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 6 cases"
+date = "2026-10-15 02:37"
+results = "results/stb-redesign/m9/loci-0100-hyp/astra-ref"
+
+[[stbench]]
+data = "0.10.0 (r1/repair), 6 cases"
+date = "2026-10-15 02:54"
+arm = "candidate 1, the guide"
+results = "results/stb-redesign/m9/loci-0100-hyp/astra-cand1"
+
+# 0.11.0 (Claude Code), the dev-011h release-060 compile
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-16 17:46"
+results = "results/stb-redesign/m9/dev-011h/rows-42/all_unknown"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-16 17:46"
+results = "results/stb-redesign/m9/dev-011h/rows-42/haiku"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-16 17:46"
+results = "results/stb-redesign/m9/dev-011h/rows-42/sonnet"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-16 17:46"
+results = "results/stb-redesign/m9/dev-011h/rows-42/opus"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-18 00:15"
+results = "results/stb-redesign/m9/dev-011h/rows-42-xhigh/haiku"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-18 00:16"
+results = "results/stb-redesign/m9/dev-011h/rows-42-xhigh/sonnet"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-18 03:25"
+arm = "C, conventions.md"
+results = "results/stb-redesign/m9/loci-011-claude-xhigh/haiku"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-18 07:15"
+arm = "C, memory.md"
+results = "results/stb-redesign/m9/loci-011-claude-xhigh-general/haiku"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-18 07:18"
+arm = "C, memory.md"
+results = "results/stb-redesign/m9/loci-011-claude-xhigh-general/sonnet"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-17 20:10"
+arm = "C, conventions.md"
+results = "results/stb-redesign/m9/loci-011-claude/sonnet"
+
+[[stbench]]
+data = "0.11.0, 42 cases"
+date = "2026-10-17 20:31"
+arm = "C, conventions.md"
+results = "results/stb-redesign/m9/loci-011-claude/opus"
+
+# The plug-and-play loci (one MCP server, the core only) against none, both compacted by Claude Code at 25k tokens, on the
+# 16-case subset (benchmarks/stbench/subset-16.txt). 5 loci cases ended when compaction thrashed (FINDINGS, 19 October).
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16)"
+date = "2026-10-19 03:23"
+variant = "compaction at 25k"
+results = "results/stbench/20261019-c25k-haiku-xhigh/none"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16)"
+date = "2026-10-19 03:56"
+variant = "compaction at 25k"
+arm = "plain MCP server, core only"
+results = "results/stbench/20261019-c25k-haiku-xhigh/loci"
+
+# Round 1 of the troubleshooting (TROUBLESHOOT-ROUND-1.md), Codex 0.159.3: gpt-6-luna xhigh (luna/) and gpt-6.1-sol high (sol*/)
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 02:01"
+variant = "round 1, Codex, compaction at 50k"
+results = "results/stbench/20261019-r1-codex/luna/none"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), no forced compaction"
+date = "2026-10-19 02:00"
+variant = "round 1, Codex, no forced compaction (context)"
+results = "results/stbench/20261019-r1-codex/luna/context"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 02:25"
+variant = "round 1, Codex, compaction at 50k"
+arm = "plain MCP server, core only (V0, 4bada7e)"
+results = "results/stbench/20261019-r1-codex/luna/loci"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 04:13"
+variant = "round 1, Codex, compaction at 50k"
+arm = "V1 write rule (685a19d)"
+results = "results/stbench/20261019-r1-codex/luna/loci-v1"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 04:09"
+variant = "round 1, Codex, compaction at 50k"
+arm = "V4 stack: write rule, lean schema, nearest words (05167d2)"
+results = "results/stbench/20261019-r1-codex/luna/loci-v4"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 02:40"
+variant = "round 1, Codex, compaction at 50k"
+results = "results/stbench/20261019-r1-codex/sol/none"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), no forced compaction"
+date = "2026-10-19 02:40"
+variant = "round 1, Codex, no forced compaction (context)"
+results = "results/stbench/20261019-r1-codex/sol/context"
+
+[[stbench]]
+data = "0.11.0, 16 cases (subset-16), compaction at 50k"
+date = "2026-10-19 02:40"
+variant = "round 1, Codex, compaction at 50k"
+arm = "plain MCP server, core only (V0, 4bada7e)"
+results = "results/stbench/20261019-r1-codex/sol/loci"
+
+[[stbench]]
+data = "0.11.0, 16 cases (heldout-16), compaction at 50k"
+date = "2026-10-19 03:20"
+variant = "round 1, Codex, compaction at 50k"
+results = "results/stbench/20261019-r1-codex/sol-heldout/none"
+
+[[stbench]]
+data = "0.11.0, 16 cases (heldout-16), no forced compaction"
+date = "2026-10-19 03:24"
+variant = "round 1, Codex, no forced compaction (context)"
+results = "results/stbench/20261019-r1-codex/sol-heldout/context"
+
+[[stbench]]
+data = "0.11.0, 16 cases (heldout-16), compaction at 50k"
+date = "2026-10-19 03:54"
+variant = "round 1, Codex, compaction at 50k"
+arm = "plain MCP server, core only (V0, 4bada7e)"
+results = "results/stbench/20261019-r1-codex/sol-heldout/loci"
+
+[[stbench]]
+data = "0.11.0, 32 cases (subset-16 + heldout-16), compaction at 25k"
+date = "2026-10-19 04:44"
+variant = "round 1, Codex, compaction at 25k"
+results = "results/stbench/20261019-r1-codex/sol25k/none"
+
+[[stbench]]
+data = "0.11.0, 32 cases (subset-16 + heldout-16), compaction at 25k"
+date = "2026-10-19 05:10"
+variant = "round 1, Codex, compaction at 25k"
+arm = "plain MCP server, core only (V0, 4bada7e)"
+results = "results/stbench/20261019-r1-codex/sol25k/loci"
+
+[[stbench]]
+data = "0.11.0, 32 cases (subset-16 + heldout-16), compaction at 25k"
+date = "2026-10-19 08:35"
+variant = "round 1, Codex, compaction at 25k"
+arm = "V1 write rule (685a19d); 2 zero-lost-question cases cancelled"
+results = "results/stbench/20261019-r1-codex/sol25k/loci-v1"
+
+[[stbench]]
+data = "0.11.0, 32 cases (subset-16 + heldout-16), compaction at 25k"
+date = "2026-10-19 08:38"
+variant = "round 1, Codex, compaction at 25k"
+arm = "V4 stack (05167d2); 2 zero-lost-question cases cancelled"
+results = "results/stbench/20261019-r1-codex/sol25k/loci-v4"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-19 15:46"
+variant = "stage 1 smoke, Codex, compaction at 25k"
+arm = "stage 1 loci: looks, view, distance and looks (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/smoke/loci"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-19 15:40"
+variant = "stage 1 smoke, Codex, compaction at 25k"
+arm = "tape: frames and notes (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/smoke/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; first attempt (17 of 19 ended by a local internet outage)"
+date = "2026-10-19 16:08"
+variant = "stage 1 decisive, Codex, compaction at 25k"
+arm = "stage 1 loci: looks, view, distance and looks (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/dev/loci"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; the 17 cases the outage ended, one fresh attempt each"
+date = "2026-10-19 18:08"
+variant = "stage 1 decisive, Codex, compaction at 25k"
+arm = "stage 1 loci: looks, view, distance and looks (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/dev-retry/loci"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; first attempt (11 of 19 ended by a local internet outage)"
+date = "2026-10-19 16:08"
+variant = "stage 1 decisive, Codex, compaction at 25k"
+arm = "tape: frames and notes (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/dev/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; the 11 cases the outage ended, one fresh attempt each"
+date = "2026-10-19 17:41"
+variant = "stage 1 decisive, Codex, compaction at 25k"
+arm = "tape: frames and notes (9d13f12, frames feed)"
+results = "results/stbench/20261019-s1-codex/dev-retry/tape"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-20 00:18"
+variant = "stage 1b smoke, Codex, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (9be2111, frames feed --record)"
+results = "results/stbench/20261020-s1b-codex/smoke/loci"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 00:51"
+variant = "stage 1b non-inferiority, Codex, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (9be2111, frames feed --record)"
+results = "results/stbench/20261020-s1b-codex/dev/loci"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 00:47"
+variant = "stage 1b non-inferiority, Codex, compaction at 25k"
+arm = "tape: frames and notes (9be2111, frames feed)"
+results = "results/stbench/20261020-s1b-codex/dev/tape"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-20 09:54"
+variant = "stage 1b cross-model smoke, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (18677aa, frames feed --record)"
+results = "results/stbench/20261020-xm/luna/smoke/loci"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-20 09:48"
+variant = "stage 1b cross-model smoke, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "tape, fair: frames shown beside their served headers (18677aa, frames feed)"
+results = "results/stbench/20261020-xm/luna/smoke/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 10:28"
+variant = "stage 1b cross-model, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "the reference agent, no memory"
+results = "results/stbench/20261020-xm/luna/dev/none"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; first attempt (15 of 19 ended by luna's rate limit, 429, at 18 sessions)"
+date = "2026-10-20 10:27"
+variant = "stage 1b cross-model, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "tape, fair: frames shown beside their served headers (18677aa, frames feed)"
+results = "results/stbench/20261020-xm/luna/dev/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; first attempt (all 19 ended by luna's rate limit, 429, within 30 s; nothing scored)"
+date = "2026-10-20 09:56"
+variant = "stage 1b cross-model, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (18677aa, frames feed --record)"
+results = "results/stbench/20261020-xm/luna/dev/loci"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; the 15 cases the rate limit ended, one fresh attempt each at 4 sessions an arm"
+date = "2026-10-20 11:13"
+variant = "stage 1b cross-model, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "tape, fair: frames shown beside their served headers (18677aa, frames feed)"
+results = "results/stbench/20261020-xm/luna/dev-retry/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k; the 19 cases the rate limit ended, one fresh attempt each at 4 sessions an arm"
+date = "2026-10-20 12:08"
+variant = "stage 1b cross-model, Codex gpt-6-luna xhigh, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (18677aa, frames feed --record)"
+results = "results/stbench/20261020-xm/luna/dev-retry/loci"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-20 09:45"
+variant = "stage 1b cross-model smoke, Claude Code claude-sonnet-5-5 medium, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (18677aa, frames feed --record)"
+results = "results/stbench/20261020-xm/sonnet/smoke/loci"
+
+[[stbench]]
+data = "0.11.0, 2 smoke cases (494174, 0adaf8), compaction at 25k"
+date = "2026-10-20 09:44"
+variant = "stage 1b cross-model smoke, Claude Code claude-sonnet-5-5 medium, compaction at 25k"
+arm = "tape, fair: frames shown beside their served headers (18677aa, frames feed)"
+results = "results/stbench/20261020-xm/sonnet/smoke/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 10:15"
+variant = "stage 1b cross-model, Claude Code claude-sonnet-5-5 medium, compaction at 25k"
+arm = "the reference agent, no memory"
+results = "results/stbench/20261020-xm/sonnet/dev/none"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 10:17"
+variant = "stage 1b cross-model, Claude Code claude-sonnet-5-5 medium, compaction at 25k"
+arm = "tape, fair: frames shown beside their served headers (18677aa, frames feed)"
+results = "results/stbench/20261020-xm/sonnet/dev/tape"
+
+[[stbench]]
+data = "0.11.0, round 2's 19 dev cases, compaction at 25k"
+date = "2026-10-20 10:19"
+variant = "stage 1b cross-model, Claude Code claude-sonnet-5-5 medium, compaction at 25k"
+arm = "stage 1b loci: the loop records each look, the agent annotates through --recorded (18677aa, frames feed --record)"
+results = "results/stbench/20261020-xm/sonnet/dev/loci"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), 19 dev cases, compaction at 25k"
+date = "2026-11-08 11:15"
+variant = "master 4ae1069, Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k"
+arm = "the reference agent, no memory"
+results = "results/stbench/20261108-master/haiku55/dev/none"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), 19 dev cases, compaction at 25k"
+date = "2026-11-08 11:15"
+variant = "master 4ae1069, Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k"
+arm = "loci, the loop records each look (frames feed --record), stopped by hand after 9 of 19 cases, 2 of the 9 dead of compaction thrash"
+results = "results/stbench/20261108-master/haiku55/dev/loci"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), 1 dev case (0893a917df5bbca0), compaction at 25k"
+date = "2026-11-08 16:29"
+variant = "pay per change A and B (the tree of master fe4802f), Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k"
+arm = "loci, the loop records each look (frames feed --record), one case: the first of PAY-PER-CHANGE G1"
+results = "results/stbench/20261108-ppc/haiku55/loci"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 17:22"
+variant = "pay per change A and B and a thing's own notes (c2d3220), Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k"
+arm = "loci, the loop records each look (frames feed --record), PAY-PER-CHANGE G1"
+results = "results/stbench/20261108-ppc/haiku55/g1-notes"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 18:34"
+variant = "the code of c2d3220, Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k, reasoning recorded (--thinking-display summarized)"
+arm = "loci, the loop records each look: control (arm B)"
+results = "results/stbench/20261108-hooks/haiku55/B"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 18:34"
+variant = "the code of c2d3220, Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k, reasoning recorded (--thinking-display summarized)"
+arm = "loci plus a startup line in the guide (arm S)"
+results = "results/stbench/20261108-hooks/haiku55/S"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 18:34"
+variant = "the code of c2d3220, Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k, reasoning recorded (--thinking-display summarized)"
+arm = "loci plus the startup line, a PreCompact hook that shortens the summary and a SessionStart hook that injects the brief (arm H)"
+results = "results/stbench/20261108-hooks/haiku55/H"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 20:12"
+variant = "c2d3220 plus the interface fixes (uncommitted), Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k, reasoning recorded (--thinking-display summarized)"
+arm = "H plus the interface fixes, a compaction text that keeps pending requests word for word, and a startup line saying a rough position is enough (arm F)"
+results = "results/stbench/20261108-hooks/haiku55/F"
+
+[[stbench]]
+data = "release-060 (m9 dev-011h), G1's 3 dev cases (0893, 0b3d, 1381), compaction at 25k"
+date = "2026-11-08 20:12"
+variant = "c2d3220 plus the interface fixes (uncommitted), Claude Code haiku (Haiku 5.5) xhigh, rgb_pose, compaction at 25k, reasoning recorded (--thinking-display summarized)"
+arm = "the same as F, a second run; case 0b3d died of Claude Code's autocompact thrash at frame 85 of 159, so 2 of 3 cases finished (arm F2)"
+results = "results/stbench/20261108-hooks/haiku55/F2"

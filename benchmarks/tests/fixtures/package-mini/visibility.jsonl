@@ -1,0 +1,6 @@
+{"index": 0, "visible": [{"id": "obj-chair", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": true}]}
+{"index": 1, "visible": [{"id": "obj-chair", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": true}, {"id": "obj-walker", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": false}]}
+{"index": 2, "visible": [{"id": "obj-chair", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0}, {"id": "obj-walker", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": true}]}
+{"index": 3, "visible": []}
+{"index": 4, "visible": [{"id": "obj-walker", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": true}]}
+{"index": 5, "visible": [{"id": "obj-chair", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": false}, {"id": "obj-walker", "box": [4, 4, 12, 16], "pixels": 900, "range_m": 10.0, "seen": true}]}

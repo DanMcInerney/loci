@@ -1,0 +1,210 @@
+{
+ "validate_failures": [],
+ "packages": {
+  "home-42446103": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 157,
+   "entries_unseen": 36,
+   "questions_old_new": [
+    37,
+    35
+   ]
+  },
+  "home-42897538": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 63,
+   "entries_unseen": 6,
+   "questions_old_new": [
+    29,
+    29
+   ]
+  },
+  "home-42897541": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 56,
+   "entries_unseen": 7,
+   "questions_old_new": [
+    11,
+    11
+   ]
+  },
+  "home-42899461": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 94,
+   "entries_unseen": 27,
+   "questions_old_new": [
+    42,
+    40
+   ]
+  },
+  "home-45662924": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 179,
+   "entries_unseen": 46,
+   "questions_old_new": [
+    28,
+    27
+   ]
+  },
+  "home-47204552": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 166,
+   "entries_unseen": 28,
+   "questions_old_new": [
+    25,
+    27
+   ]
+  },
+  "home-47333452": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 167,
+   "entries_unseen": 22,
+   "questions_old_new": [
+    10,
+    11
+   ]
+  },
+  "home-47333457": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 145,
+   "entries_unseen": 30,
+   "questions_old_new": [
+    46,
+    46
+   ]
+  },
+  "home-47333898": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 104,
+   "entries_unseen": 13,
+   "questions_old_new": [
+    12,
+    12
+   ]
+  },
+  "home-47333899": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 124,
+   "entries_unseen": 15,
+   "questions_old_new": [
+    42,
+    42
+   ]
+  },
+  "home-47334103": {
+   "frames_and_images_identical": true,
+   "visibility_identical_but_seen": true,
+   "entries": 72,
+   "entries_unseen": 15,
+   "questions_old_new": [
+    39,
+    39
+   ]
+  }
+ },
+ "entries": 1327,
+ "entries_unseen": 245,
+ "questions_old": 321,
+ "questions_new": 319,
+ "same_id_same_question": 313,
+ "id_reused_for_another_question": [],
+ "truth_changed_fresh_id": [],
+ "dropped": [
+  [
+   "home-42446103",
+   "last_seen-19-1",
+   "last_seen"
+  ],
+  [
+   "home-42446103",
+   "last_seen-39-1",
+   "last_seen"
+  ],
+  [
+   "home-42899461",
+   "last_seen-19-0",
+   "last_seen"
+  ],
+  [
+   "home-42899461",
+   "distance_now-19-0",
+   "distance_now"
+  ],
+  [
+   "home-42899461",
+   "last_seen-39-0",
+   "last_seen"
+  ],
+  [
+   "home-45662924",
+   "count-19-0",
+   "count"
+  ],
+  [
+   "home-47333452",
+   "last_seen-39-0",
+   "last_seen"
+  ],
+  [
+   "home-47333898",
+   "last_seen-39-2",
+   "last_seen"
+  ]
+ ],
+ "added": [
+  [
+   "home-42899461",
+   "last_seen-39-2",
+   "last_seen"
+  ],
+  [
+   "home-47204552",
+   "last_seen-19-0",
+   "last_seen"
+  ],
+  [
+   "home-47204552",
+   "last_seen-39-0",
+   "last_seen"
+  ],
+  [
+   "home-47333452",
+   "last_seen-19-1",
+   "last_seen"
+  ],
+  [
+   "home-47333452",
+   "last_seen-39-3",
+   "last_seen"
+  ],
+  [
+   "home-47333898",
+   "last_seen-39-3",
+   "last_seen"
+  ]
+ ],
+ "vsi_rows": 220,
+ "vsi_changed_beyond_kinds": 0,
+ "vsi_seen_kinds_changed": 44,
+ "vsi_maybe_kinds_changed": 32,
+ "t2_answerable": {
+  "old": {
+   "questions": 321,
+   "answerable_in_a_t2_plan": 199
+  },
+  "new": {
+   "questions": 319,
+   "answerable_in_a_t2_plan": 182
+  }
+ }
+}

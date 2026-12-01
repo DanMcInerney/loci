@@ -1,0 +1,522 @@
+{
+  "created_at": "2026-09-28T02:49:49.729638+00:00",
+  "artifact_kind": "free_question_bank_readiness",
+  "not_a_paid_plan": true,
+  "paid_calls": 0,
+  "original_run": "e2e/results/round2/r1a-v1",
+  "original_plan_sha256": "7b62265a765bfa7473dead33577e87fc5000a1b30a6c052b5592d5ccde3bcef6",
+  "original_bank_sha256": "9750585c51fb0512b5e636481ef99213d8fa48a78680cb1b1cc8b59291fb669f",
+  "original_feasibility": {
+    "ready_for_pilot": false,
+    "counts": {
+      "where": 12,
+      "with": 6,
+      "order": 12,
+      "side": 1,
+      "count": 5,
+      "present": 1
+    },
+    "distinct_counts": {
+      "where": 12,
+      "with": 6,
+      "order": 12,
+      "side": 1,
+      "count": 5,
+      "present": 1
+    },
+    "minimum_required": {
+      "where": 3,
+      "with": 3,
+      "order": 3,
+      "side": 3,
+      "count": 3,
+      "present": 1
+    },
+    "deficits": {
+      "side": 2
+    },
+    "problems": [],
+    "basis": "structural population only; independent raw-photo answerability is unestablished"
+  },
+  "candidate_bank_sha256": "e54aba2c08d56945007fa7a262937f038afd7b0c78649c2dab5e803c182eec9c",
+  "candidate_feasibility": {
+    "ready_for_pilot": true,
+    "counts": {
+      "where": 12,
+      "with": 8,
+      "order": 8,
+      "side": 4,
+      "count": 7,
+      "present": 1
+    },
+    "distinct_counts": {
+      "where": 12,
+      "with": 8,
+      "order": 8,
+      "side": 4,
+      "count": 7,
+      "present": 1
+    },
+    "minimum_required": {
+      "where": 3,
+      "with": 3,
+      "order": 3,
+      "side": 3,
+      "count": 3,
+      "present": 1
+    },
+    "deficits": {},
+    "problems": [],
+    "basis": "structural population only; independent raw-photo answerability is unestablished"
+  },
+  "candidate_counts": {
+    "where": 12,
+    "with": 8,
+    "order": 8,
+    "side": 4,
+    "count": 7,
+    "present": 1
+  },
+  "scoring_self_check": {
+    "mean_partial_credit": 1.0,
+    "total": 40,
+    "discriminative_mean": 1.0,
+    "discriminative_total": 39,
+    "per_kind": {
+      "where": {
+        "mean": 1.0,
+        "total": 12
+      },
+      "with": {
+        "mean": 1.0,
+        "total": 8
+      },
+      "order": {
+        "mean": 1.0,
+        "total": 8
+      },
+      "side": {
+        "mean": 1.0,
+        "total": 4
+      },
+      "count": {
+        "mean": 1.0,
+        "total": 7
+      },
+      "present": {
+        "mean": 1.0,
+        "total": 1
+      }
+    },
+    "unknown_count": 1,
+    "questions": [
+      {
+        "id": "v2-where-001",
+        "kind": "where",
+        "value": "frame-00002",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-002",
+        "kind": "where",
+        "value": "frame-00002",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-001",
+        "kind": "with",
+        "value": [
+          "chair",
+          "oven",
+          "shelf",
+          "sofa",
+          "stool",
+          "stove",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-001",
+        "kind": "order",
+        "value": "chair",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-side-001",
+        "kind": "side",
+        "value": "right",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-001",
+        "kind": "count",
+        "value": 3,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-003",
+        "kind": "where",
+        "value": "frame-00000",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-004",
+        "kind": "where",
+        "value": "frame-00000",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-002",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "oven",
+          "shelf",
+          "sofa",
+          "stool",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-002",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-side-002",
+        "kind": "side",
+        "value": "left",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-002",
+        "kind": "count",
+        "value": 2,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-005",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-006",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-003",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "shelf",
+          "sofa",
+          "stool",
+          "stove",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-003",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-side-003",
+        "kind": "side",
+        "value": "left",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-003",
+        "kind": "count",
+        "value": 1,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-007",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-008",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-004",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "oven",
+          "sofa",
+          "stool",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-004",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-side-004",
+        "kind": "side",
+        "value": "right",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-004",
+        "kind": "count",
+        "value": 2,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-009",
+        "kind": "where",
+        "value": "frame-00002",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-010",
+        "kind": "where",
+        "value": "frame-00002",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-005",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "oven",
+          "shelf",
+          "stool",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-005",
+        "kind": "order",
+        "value": "table",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-005",
+        "kind": "count",
+        "value": 1,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-011",
+        "kind": "where",
+        "value": "frame-00000",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-012",
+        "kind": "where",
+        "value": "frame-00000",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-006",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "oven",
+          "shelf",
+          "sofa",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-006",
+        "kind": "order",
+        "value": "chair",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-006",
+        "kind": "count",
+        "value": 1,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-007",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "oven"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-007",
+        "kind": "order",
+        "value": "chair",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-007",
+        "kind": "count",
+        "value": 2,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-008",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "oven",
+          "shelf",
+          "sofa",
+          "stool"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-008",
+        "kind": "order",
+        "value": "chair",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-present-001",
+        "kind": "present",
+        "value": null,
+        "unknown": "No observation after the capture establishes the present state.",
+        "score": 1.0
+      }
+    ]
+  },
+  "generation_deterministic": true,
+  "side_population": [
+    {
+      "id": "v2-side-001",
+      "kind": "side",
+      "wording": "In frame-00003, is the chair image-left or image-right of the oven? Return left or right.",
+      "expected": "right",
+      "labels": [
+        "chair",
+        "oven"
+      ],
+      "photo": "frame-00003",
+      "centre_gap_px": 85.5,
+      "frame_width_px": 256
+    },
+    {
+      "id": "v2-side-002",
+      "kind": "side",
+      "wording": "In frame-00003, is the oven image-left or image-right of the shelf? Return left or right.",
+      "expected": "left",
+      "labels": [
+        "oven",
+        "shelf"
+      ],
+      "photo": "frame-00003",
+      "centre_gap_px": 128.0,
+      "frame_width_px": 256
+    },
+    {
+      "id": "v2-side-003",
+      "kind": "side",
+      "wording": "In frame-00003, is the oven image-left or image-right of the table? Return left or right.",
+      "expected": "left",
+      "labels": [
+        "oven",
+        "table"
+      ],
+      "photo": "frame-00003",
+      "centre_gap_px": 91.5,
+      "frame_width_px": 256
+    },
+    {
+      "id": "v2-side-004",
+      "kind": "side",
+      "wording": "In frame-00003, is the shelf image-left or image-right of the stool? Return left or right.",
+      "expected": "right",
+      "labels": [
+        "shelf",
+        "stool"
+      ],
+      "photo": "frame-00003",
+      "centre_gap_px": 100.0,
+      "frame_width_px": 256
+    }
+  ],
+  "side_frame_counts": {
+    "frame-00003": 4
+  },
+  "input_hashes": {
+    "e2e/results/continuous-mapping/prepared/grader-input.json": "c4e79b6aac7e8113420dca93cc268e7195dfb88e5123f6c9524464cce03c4ef1"
+  },
+  "implementation_hashes": {
+    "src/loci/eval/interface_room_questions_v2.py": "1627943f5047b4ac8dc4b821b483fa359705a292d990b0418499281c37bd9a11",
+    "src/loci/eval/round2_questions_run.py": "3ca48cf4597bb55ec1db004fc2864069b202a4cd3cfa596418d472de3118e9d8"
+  },
+  "limitations": [
+    "Structural feasibility is necessary, not independent raw-photo answerability.",
+    "All four side items concern one retained frame; they are not independent scenes.",
+    "This corrected candidate is generated after the preserved pilot audit; it does not replace that bank or reuse its paid answers.",
+    "No new paid plan was created and no experiment budget was reset."
+  ],
+  "original_files_unchanged": true,
+  "original_files_checked": 253
+}

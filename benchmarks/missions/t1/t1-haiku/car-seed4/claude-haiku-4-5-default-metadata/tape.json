@@ -1,0 +1,3182 @@
+{
+ "package": "car-seed4",
+ "model": "claude-haiku-4-5",
+ "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+ "frames": [
+  {
+   "index": 0,
+   "frame_id": "frame-00000",
+   "photo": "e-28a2a05e97d78c48",
+   "time": "2026-09-29T12:00:00.004000Z",
+   "t_s": 0.004,
+   "pose": {
+    "position_m": [
+     -47.558,
+     -33.645,
+     13.314
+    ],
+    "rotation_xyzw": [
+     0.49949975024918886,
+     -0.5004997497501872,
+     0.5004997497501872,
+     -0.49949975024918886
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:33.651864Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        80,
+        240,
+        140,
+        310
+       ],
+       "kind": "car",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "car-cd96",
+       "joined": false
+      },
+      {
+       "box": [
+        230,
+        120,
+        310,
+        180
+       ],
+       "kind": "car",
+       "range_m": 8,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        180,
+        384
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-c0f0",
+       "joined": false
+      },
+      {
+       "box": [
+        332,
+        0,
+        512,
+        384
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-0057",
+       "joined": false
+      },
+      {
+       "box": [
+        180,
+        100,
+        332,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-09fb",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Street with two blue cars. Left car closer. Right car further ahead. Checkered buildings frame the scene. White road markings.",
+     "recorded_at": "2026-09-29T23:35:33.651864Z"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "frame_id": "frame-00001",
+   "photo": "e-49e35c37fc4836f4",
+   "time": "2026-09-29T12:00:01.500000Z",
+   "t_s": 1.5,
+   "pose": {
+    "position_m": [
+     -44.42,
+     -32.897,
+     13.991
+    ],
+    "rotation_xyzw": [
+     -0.6135010112274686,
+     0.616577011410578,
+     -0.349762006219845,
+     0.34801700643865213
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:41.354658Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        110,
+        280,
+        180
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-cd96",
+       "joined": true
+      },
+      {
+       "box": [
+        100,
+        30,
+        160,
+        80
+       ],
+       "kind": "car",
+       "range_m": 8,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-8785",
+       "joined": false
+      },
+      {
+       "box": [
+        362,
+        0,
+        512,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-e7be",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        0,
+        362,
+        250
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-a234",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        250,
+        512,
+        384
+       ],
+       "kind": "parking",
+       "ref": "new",
+       "handle": "parking-6ade",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car center of frame. Green car upper left. Two different road levels visible - upper main street, lower parking area.",
+     "recorded_at": "2026-09-29T23:35:41.354658Z"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "frame_id": "frame-00002",
+   "photo": "e-4bd848089a1c62b9",
+   "time": "2026-09-29T12:00:03.000000Z",
+   "t_s": 3.0,
+   "pose": {
+    "position_m": [
+     -28.531,
+     -33.557,
+     14.761
+    ],
+    "rotation_xyzw": [
+     0.6796659556355608,
+     -0.6735759562532473,
+     0.20443898667848767,
+     -0.20628698677263024
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:47.261220Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        230,
+        20,
+        300,
+        70
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 6,
+       "ref": "new",
+       "handle": "car-cd96",
+       "joined": true
+      },
+      {
+       "box": [
+        60,
+        0,
+        120,
+        30
+       ],
+       "kind": "car",
+       "range_m": 12,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-744b",
+       "joined": false
+      },
+      {
+       "box": [
+        80,
+        0,
+        400,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-97df",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues ahead. Green car partial view top-left. Approaching a building structure on right.",
+     "recorded_at": "2026-09-29T23:35:47.261220Z"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "frame_id": "frame-00003",
+   "photo": "e-4ae8a3e2e98c0c6a",
+   "time": "2026-09-29T12:00:04.500000Z",
+   "t_s": 4.5,
+   "pose": {
+    "position_m": [
+     -11.223,
+     -33.307,
+     14.69
+    ],
+    "rotation_xyzw": [
+     0.6496410281840272,
+     -0.6254120269862438,
+     0.2997740129566346,
+     -0.3113870133256059
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:53.431646Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        200,
+        290,
+        280
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-cd96",
+       "joined": true
+      },
+      {
+       "box": [
+        320,
+        100,
+        400,
+        200
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-0cbb",
+       "joined": false
+      },
+      {
+       "box": [
+        20,
+        280,
+        100,
+        350
+       ],
+       "kind": "car",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        100,
+        0,
+        400,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-5489",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        100,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-fe25",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car center. Green sphere object on right side. Green car bottom left. Complex intersection area.",
+     "recorded_at": "2026-09-29T23:35:53.431646Z"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "frame_id": "frame-00004",
+   "photo": "e-b3ca3fe501b1d64d",
+   "time": "2026-09-29T12:00:06.000000Z",
+   "t_s": 6.0,
+   "pose": {
+    "position_m": [
+     4.785,
+     -33.463,
+     15.286
+    ],
+    "rotation_xyzw": [
+     0.7172382597505518,
+     -0.6508342359097651,
+     0.16730406091517439,
+     -0.184373066693335
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:58.959768Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        50,
+        310,
+        140
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-cd96",
+       "joined": true
+      },
+      {
+       "box": [
+        340,
+        0,
+        512,
+        280
+       ],
+       "kind": "sphere",
+       "p_same": 0.95,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-cdfc",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        350,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-f197",
+       "joined": false
+      },
+      {
+       "box": [
+        340,
+        280,
+        512,
+        384
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-75b6",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in center-left of frame. Green sphere now very prominent on right side.",
+     "recorded_at": "2026-09-29T23:35:58.959768Z"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "frame_id": "frame-00005",
+   "photo": "e-23796b5206990123",
+   "time": "2026-09-29T12:00:07.500000Z",
+   "t_s": 7.5,
+   "pose": {
+    "position_m": [
+     18.811,
+     -29.651,
+     15.09
+    ],
+    "rotation_xyzw": [
+     0.9243235225017267,
+     -0.17623090918331108,
+     0.06339196728588127,
+     -0.33249082817691233
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:04.850028Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        512,
+        384
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-0c7e",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        200,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-9613",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        200,
+        512,
+        384
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-6b69",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Empty road section. No cars visible. Checkered pattern buildings on sides.",
+     "recorded_at": "2026-09-29T23:36:04.850028Z"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "frame_id": "frame-00006",
+   "photo": "e-0d5be03562e25a27",
+   "time": "2026-09-29T12:00:09.000000Z",
+   "t_s": 9.0,
+   "pose": {
+    "position_m": [
+     23.528,
+     -29.081,
+     19.186
+    ],
+    "rotation_xyzw": [
+     0.8845058705288507,
+     0.315972954009788,
+     -0.11546798320166568,
+     -0.3232299527634109
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:09.875178Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        512,
+        350
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4d98",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        280,
+        512,
+        384
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-df35",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        50,
+        50
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "ref": "new",
+       "handle": "sphere-c8fe",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Close view of checkered building structure. Partial green sphere in corner.",
+     "recorded_at": "2026-09-29T23:36:09.875178Z"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "frame_id": "frame-00007",
+   "photo": "e-e33e330e3843b59f",
+   "time": "2026-09-29T12:00:10.500000Z",
+   "t_s": 10.5,
+   "pose": {
+    "position_m": [
+     23.914,
+     -29.28,
+     22.653
+    ],
+    "rotation_xyzw": [
+     0.5438537930302192,
+     0.7721977062255495,
+     -0.268601897645908,
+     -0.18917392796208582
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:14.888026Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        80,
+        80,
+        200,
+        200
+       ],
+       "kind": "sphere",
+       "p_same": 0.8,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-6ea7",
+       "joined": false
+      },
+      {
+       "box": [
+        330,
+        110,
+        400,
+        170
+       ],
+       "kind": "car",
+       "range_m": 8,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        350
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-ec81",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        0,
+        450,
+        280
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-4a40",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue-car"
+     ],
+     "note": "Green sphere on left. Green car on right. Blue car not visible.",
+     "recorded_at": "2026-09-29T23:36:14.888026Z"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "frame_id": "frame-00008",
+   "photo": "e-130f49cc53a94466",
+   "time": "2026-09-29T12:00:12.000000Z",
+   "t_s": 12.0,
+   "pose": {
+    "position_m": [
+     23.373,
+     -28.967,
+     26.449
+    ],
+    "rotation_xyzw": [
+     0.014732006391689059,
+     0.9441724114270655,
+     -0.32908214351484616,
+     -0.0051350020306905764
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:20.788899Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        280,
+        380,
+        350
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-6ea7",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        120,
+        60,
+        180
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-e604",
+       "joined": false
+      },
+      {
+       "box": [
+        60,
+        0,
+        120,
+        60
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-be60",
+       "joined": false
+      },
+      {
+       "box": [
+        100,
+        0,
+        400,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-55b4",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        120,
+        100,
+        384
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-2361",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-76a9",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Multiple green spheres positioned around road. Checkered buildings on sides.",
+     "recorded_at": "2026-09-29T23:36:20.788899Z"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "frame_id": "frame-00009",
+   "photo": "e-1314c810f2bfbf5d",
+   "time": "2026-09-29T12:00:13.500000Z",
+   "t_s": 13.5,
+   "pose": {
+    "position_m": [
+     24.291,
+     -28.983,
+     30.905
+    ],
+    "rotation_xyzw": [
+     -0.5237141901558922,
+     0.7857492850776258,
+     -0.2738650993220325,
+     0.18253606617768733
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:25.898301Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        60,
+        260,
+        140,
+        340
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-bba9",
+       "joined": false
+      },
+      {
+       "box": [
+        360,
+        120,
+        440,
+        200
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-e604",
+       "joined": true
+      },
+      {
+       "box": [
+        150,
+        0,
+        450,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-74bd",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        200,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-7e72",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Two green spheres on road. Checkered building. Empty road section.",
+     "recorded_at": "2026-09-29T23:36:25.898301Z"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "frame_id": "frame-00010",
+   "photo": "e-eadd6f654e1e77be",
+   "time": "2026-09-29T12:00:15.000000Z",
+   "t_s": 15.0,
+   "pose": {
+    "position_m": [
+     23.635,
+     -28.922,
+     33.792
+    ],
+    "rotation_xyzw": [
+     0.8741324294693568,
+     -0.35717076695064415,
+     0.12448791862814045,
+     -0.3046708010383181
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:31.413673Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        60,
+        60
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 10,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        240,
+        360,
+        320
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-bba9",
+       "joined": true
+      },
+      {
+       "box": [
+        200,
+        0,
+        450,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-5891",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        200,
+        450,
+        350
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-c691",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        200,
+        300,
+        384
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-ea5e",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible in top-left corner. Green sphere on platform. Complex structure with checkered building.",
+     "recorded_at": "2026-09-29T23:36:31.413673Z"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "frame_id": "frame-00011",
+   "photo": "e-d10beaab29b60bd2",
+   "time": "2026-09-29T12:00:16.500000Z",
+   "t_s": 16.5,
+   "pose": {
+    "position_m": [
+     25.89,
+     -25.566,
+     34.217
+    ],
+    "rotation_xyzw": [
+     -0.7807970477739838,
+     0.1203220075338798,
+     -0.09337500561998577,
+     0.6059370371581523
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:37.263467Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        240,
+        260,
+        300
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        140,
+        140,
+        200,
+        200
+       ],
+       "kind": "sphere",
+       "range_m": 6,
+       "ref": "new",
+       "handle": "sphere-93ff",
+       "joined": false
+      },
+      {
+       "box": [
+        260,
+        120,
+        320,
+        180
+       ],
+       "kind": "sphere",
+       "range_m": 8,
+       "ref": "new",
+       "handle": "sphere-d382",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-0ac2",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4f5f",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        100,
+        350,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-22c3",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car center. Two green spheres on road. Tall buildings frame the scene.",
+     "recorded_at": "2026-09-29T23:36:37.263467Z"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "frame_id": "frame-00012",
+   "photo": "e-86af91e1eb775dc0",
+   "time": "2026-09-29T12:00:18.000000Z",
+   "t_s": 18.0,
+   "pose": {
+    "position_m": [
+     25.382,
+     -14.235,
+     31.167
+    ],
+    "rotation_xyzw": [
+     -0.8156843555242146,
+     -0.14094306150032762,
+     0.09553204129889754,
+     0.5528722408929571
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:41.986469Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        240,
+        260,
+        290
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        340,
+        220,
+        400,
+        280
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-2bf5",
+       "joined": false
+      },
+      {
+       "box": [
+        420,
+        160,
+        480,
+        220
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-c3c5",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        400,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-e9ce",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in center. Green spheres on right. Large building structure on left.",
+     "recorded_at": "2026-09-29T23:36:41.986469Z"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "frame_id": "frame-00013",
+   "photo": "e-a4a9888937f319e0",
+   "time": "2026-09-29T12:00:19.500000Z",
+   "t_s": 19.5,
+   "pose": {
+    "position_m": [
+     19.974,
+     1.412,
+     30.906
+    ],
+    "rotation_xyzw": [
+     0.907386247140654,
+     -0.2520040685216101,
+     0.09001102453048265,
+     -0.3241020881975234
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:46.648064Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        60,
+        280,
+        120
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-7663",
+       "joined": false
+      },
+      {
+       "box": [
+        100,
+        100,
+        400,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-d059",
+       "joined": false
+      },
+      {
+       "box": [
+        300,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-1719",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Green sphere on road. Intersection area with checkered buildings.",
+     "recorded_at": "2026-09-29T23:36:46.648064Z"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "frame_id": "frame-00014",
+   "photo": "e-ade03e132c27b801",
+   "time": "2026-09-29T12:00:21.000000Z",
+   "t_s": 21.0,
+   "pose": {
+    "position_m": [
+     21.272,
+     5.996,
+     33.756
+    ],
+    "rotation_xyzw": [
+     0.676948678446158,
+     -0.6595726869204793,
+     0.22795889173491274,
+     -0.23396388868583493
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:51.110573Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        250,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-dcf2",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-2070",
+       "joined": false
+      },
+      {
+       "box": [
+        100,
+        200,
+        400,
+        350
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-1381",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        300,
+        450,
+        384
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-89cb",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car",
+      "sphere"
+     ],
+     "note": "Empty intersection area with checkered buildings framing it.",
+     "recorded_at": "2026-09-29T23:36:51.110573Z"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "frame_id": "frame-00015",
+   "photo": "e-1ba9dee7f1f50217",
+   "time": "2026-09-29T12:00:22.500000Z",
+   "t_s": 22.5,
+   "pose": {
+    "position_m": [
+     20.616,
+     5.021,
+     37.428
+    ],
+    "rotation_xyzw": [
+     -0.17454301793825366,
+     0.9280740955063879,
+     -0.32329003330956013,
+     0.060801006377848646
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:56.023013Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        180,
+        120,
+        240,
+        180
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-2d79",
+       "joined": false
+      },
+      {
+       "box": [
+        100,
+        180,
+        160,
+        240
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-e945",
+       "joined": false
+      },
+      {
+       "box": [
+        320,
+        60,
+        380,
+        120
+       ],
+       "kind": "sphere",
+       "range_m": 6,
+       "ref": "new",
+       "handle": "sphere-f547",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        100,
+        450,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-c1a3",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-bf44",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Multiple green spheres positioned on road. Road markings visible.",
+     "recorded_at": "2026-09-29T23:36:56.023013Z"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "frame_id": "frame-00016",
+   "photo": "e-120e06eda53468e5",
+   "time": "2026-09-29T12:00:24.000000Z",
+   "t_s": 24.0,
+   "pose": {
+    "position_m": [
+     20.811,
+     5.039,
+     42.117
+    ],
+    "rotation_xyzw": [
+     0.3859930180911767,
+     0.8617930407006081,
+     -0.30037101429776875,
+     -0.13453400616433892
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:00.491023Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        450,
+        250
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-3b54",
+       "joined": false
+      },
+      {
+       "box": [
+        400,
+        200,
+        512,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-8107",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car",
+      "sphere"
+     ],
+     "note": "Elevated view of checkered platform area.",
+     "recorded_at": "2026-09-29T23:37:00.491023Z"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "frame_id": "frame-00017",
+   "photo": "e-03846da8905d4884",
+   "time": "2026-09-29T12:00:25.500000Z",
+   "t_s": 25.5,
+   "pose": {
+    "position_m": [
+     19.575,
+     4.719,
+     45.729
+    ],
+    "rotation_xyzw": [
+     0.8032452124040329,
+     0.49646313117321456,
+     -0.1730380456722684,
+     -0.27996307419867406
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:05.072266Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        40,
+        350,
+        90
+       ],
+       "kind": "car",
+       "range_m": 10,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        512,
+        350
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-b014",
+       "joined": false
+      },
+      {
+       "box": [
+        400,
+        0,
+        512,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-cdf5",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Red car on upper platform. Checkered floor surfaces.",
+     "recorded_at": "2026-09-29T23:37:05.072266Z"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "frame_id": "frame-00018",
+   "photo": "e-b58b8bc7f71dde52",
+   "time": "2026-09-29T12:00:27.000000Z",
+   "t_s": 27.0,
+   "pose": {
+    "position_m": [
+     21.053,
+     4.326,
+     48.613
+    ],
+    "rotation_xyzw": [
+     0.9436054102483729,
+     -0.03530601524553673,
+     0.01230800541610187,
+     -0.32895414293809183
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:10.342530Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        190,
+        80,
+        250,
+        140
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-b4e3",
+       "joined": false
+      },
+      {
+       "box": [
+        320,
+        180,
+        380,
+        240
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-cb06",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        100,
+        450,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-12c0",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        200,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-83ae",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Green spheres on road at intersection. Checkered buildings frame the view.",
+     "recorded_at": "2026-09-29T23:37:10.342530Z"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "frame_id": "frame-00019",
+   "photo": "e-671a60209621333a",
+   "time": "2026-09-29T12:00:28.500000Z",
+   "t_s": 28.5,
+   "pose": {
+    "position_m": [
+     21.592,
+     6.184,
+     48.591
+    ],
+    "rotation_xyzw": [
+     0.7605568409067136,
+     -0.5596728828874078,
+     0.19506695919417427,
+     -0.2650819444469747
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:15.132554Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        0,
+        400,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-6a3c",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-b991",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        250,
+        450,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-1068",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car",
+      "sphere"
+     ],
+     "note": "Checkered buildings from elevated perspective.",
+     "recorded_at": "2026-09-29T23:37:15.132554Z"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "frame_id": "frame-00020",
+   "photo": "e-985bd352c361b8fa",
+   "time": "2026-09-29T12:00:30.000000Z",
+   "t_s": 30.0,
+   "pose": {
+    "position_m": [
+     20.139,
+     3.981,
+     48.024
+    ],
+    "rotation_xyzw": [
+     -0.30142582326789624,
+     0.8948774754121371,
+     -0.31192581713093603,
+     0.1050669385847465
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:20.316500Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        170,
+        40,
+        210,
+        80
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-5106",
+       "joined": false
+      },
+      {
+       "box": [
+        370,
+        80,
+        410,
+        120
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-8e51",
+       "joined": false
+      },
+      {
+       "box": [
+        280,
+        160,
+        320,
+        200
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-7009",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        100,
+        200,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-e3f5",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        100,
+        450,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-7a79",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Multiple green spheres at intersection. Checkered buildings and road.",
+     "recorded_at": "2026-09-29T23:37:20.316500Z"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "frame_id": "frame-00021",
+   "photo": "e-873b77858bb1da99",
+   "time": "2026-09-29T12:00:31.500000Z",
+   "t_s": 31.5,
+   "pose": {
+    "position_m": [
+     20.308,
+     5.116,
+     48.668
+    ],
+    "rotation_xyzw": [
+     0.25059910664417295,
+     0.9104283872166993,
+     -0.3173191349329458,
+     -0.08734303693352745
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:25.073155Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        150,
+        0,
+        450,
+        250
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-835d",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        200,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-83b0",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        250,
+        200,
+        384
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-eabc",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car",
+      "sphere"
+     ],
+     "note": "Checkered platform area viewed from above.",
+     "recorded_at": "2026-09-29T23:37:25.073155Z"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "frame_id": "frame-00022",
+   "photo": "e-a6d1960bd019bbbf",
+   "time": "2026-09-29T12:00:33.000000Z",
+   "t_s": 33.0,
+   "pose": {
+    "position_m": [
+     18.422,
+     4.897,
+     49.876
+    ],
+    "rotation_xyzw": [
+     0.7239897865301692,
+     0.6062298210773316,
+     -0.21129893763166402,
+     -0.2523429254790834
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:29.680837Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        360,
+        100,
+        410,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 8,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        450,
+        350
+       ],
+       "kind": "platform",
+       "ref": "new",
+       "handle": "platform-b3fa",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-fa79",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Red car on platform. Checkered floor surfaces.",
+     "recorded_at": "2026-09-29T23:37:29.680837Z"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "frame_id": "frame-00023",
+   "photo": "e-6acd3dcc71ed753d",
+   "time": "2026-09-29T12:00:34.500000Z",
+   "t_s": 34.5,
+   "pose": {
+    "position_m": [
+     20.718,
+     5.024,
+     48.733
+    ],
+    "rotation_xyzw": [
+     0.9390769841977813,
+     0.0990639982828149,
+     -0.03452799935002028,
+     -0.3273049946086904
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:34.690083Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        80,
+        360,
+        140
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-b4e3",
+       "joined": true
+      },
+      {
+       "box": [
+        420,
+        160,
+        480,
+        220
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-cb06",
+       "joined": true
+      },
+      {
+       "box": [
+        100,
+        0,
+        350,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-d0e8",
+       "joined": false
+      },
+      {
+       "box": [
+        300,
+        120,
+        480,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-608a",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Green spheres on road at intersection.",
+     "recorded_at": "2026-09-29T23:37:34.690083Z"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "frame_id": "frame-00024",
+   "photo": "e-46d32c898a5ce3e8",
+   "time": "2026-09-29T12:00:36.000000Z",
+   "t_s": 36.0,
+   "pose": {
+    "position_m": [
+     20.331,
+     4.711,
+     48.738
+    ],
+    "rotation_xyzw": [
+     0.8289620716594939,
+     -0.452217039013074,
+     0.15761601370788555,
+     -0.2889270247558219
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:39.544052Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        90,
+        120,
+        150,
+        180
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-b4e3",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        350,
+        300
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-43b5",
+       "joined": false
+      },
+      {
+       "box": [
+        150,
+        200,
+        450,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-1050",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Green sphere near road corner. Checkered buildings.",
+     "recorded_at": "2026-09-29T23:37:39.544052Z"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "frame_id": "frame-00025",
+   "photo": "e-5ef95a0b5c7ff882",
+   "time": "2026-09-29T12:00:37.500000Z",
+   "t_s": 37.5,
+   "pose": {
+    "position_m": [
+     20.334,
+     5.38,
+     49.559
+    ],
+    "rotation_xyzw": [
+     -0.4321929720315442,
+     0.8395759451949538,
+     -0.29262598089676267,
+     0.15063698998740696
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:45.501941Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        60,
+        290,
+        110
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-12c5",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        120,
+        400,
+        170
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-6e96",
+       "joined": false
+      },
+      {
+       "box": [
+        240,
+        180,
+        290,
+        230
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-db6e",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        350,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-248e",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        200,
+        450,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-4a70",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Three green spheres around intersection. Checkered buildings.",
+     "recorded_at": "2026-09-29T23:37:45.501941Z"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "frame_id": "frame-00026",
+   "photo": "e-126cdd9b7a37c7da",
+   "time": "2026-09-29T12:00:39.000000Z",
+   "t_s": 39.0,
+   "pose": {
+    "position_m": [
+     21.325,
+     3.455,
+     48.242
+    ],
+    "rotation_xyzw": [
+     -0.13370098696880245,
+     0.9705349054773867,
+     -0.19858898084164864,
+     0.02735799722415924
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:50.727685Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        320,
+        140,
+        380,
+        190
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        200,
+        100,
+        260,
+        160
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-6e96",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        300,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-0ead",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        100,
+        400,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-c069",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with green sphere nearby.",
+     "recorded_at": "2026-09-29T23:37:50.727685Z"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "frame_id": "frame-00027",
+   "photo": "e-9d79d7a428e3cb4c",
+   "time": "2026-09-29T12:00:40.500000Z",
+   "t_s": 40.5,
+   "pose": {
+    "position_m": [
+     23.61,
+     -8.745,
+     45.266
+    ],
+    "rotation_xyzw": [
+     0.1501460284624877,
+     0.9509221803070954,
+     -0.2672500505434932,
+     -0.042197007895053505
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:57.457749Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        260,
+        290,
+        300
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        50,
+        40,
+        110,
+        100
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-95a1",
+       "joined": false
+      },
+      {
+       "box": [
+        80,
+        180,
+        140,
+        240
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-4b05",
+       "joined": false
+      },
+      {
+       "box": [
+        250,
+        100,
+        310,
+        160
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-b0de",
+       "joined": false
+      },
+      {
+       "box": [
+        80,
+        320,
+        140,
+        384
+       ],
+       "kind": "sphere",
+       "range_m": 2,
+       "ref": "new",
+       "handle": "sphere-832f",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        0,
+        450,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-2344",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car surrounded by four green spheres at intersection.",
+     "recorded_at": "2026-09-29T23:37:57.457749Z"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "frame_id": "frame-00028",
+   "photo": "e-e864bda722fd2906",
+   "time": "2026-09-29T12:00:42.000000Z",
+   "t_s": 42.0,
+   "pose": {
+    "position_m": [
+     25.009,
+     -17.857,
+     41.189
+    ],
+    "rotation_xyzw": [
+     -0.5842743044252346,
+     0.759238395202719,
+     -0.22718711848594653,
+     0.17483309108011855
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:03.512757Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        280,
+        330,
+        320
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        220,
+        60,
+        280,
+        120
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-d382",
+       "joined": true
+      },
+      {
+       "box": [
+        260,
+        200,
+        320,
+        260
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-93ff",
+       "joined": true
+      },
+      {
+       "box": [
+        380,
+        180,
+        440,
+        240
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-77f4",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        300,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-22df",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with surrounding green spheres.",
+     "recorded_at": "2026-09-29T23:38:03.512757Z"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "frame_id": "frame-00029",
+   "photo": "e-6d4038d6fcdf9ce1",
+   "time": "2026-09-29T12:00:43.500000Z",
+   "t_s": 43.5,
+   "pose": {
+    "position_m": [
+     29.797,
+     -20.897,
+     38.938
+    ],
+    "rotation_xyzw": [
+     0.9668726488012783,
+     0.2331299153300674,
+     -0.024367991254288183,
+     -0.10106396315083228
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:08.632885Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        210,
+        310,
+        260
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        310,
+        280,
+        370,
+        340
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-d382",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        350,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-2c7c",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road. Green sphere on lower right.",
+     "recorded_at": "2026-09-29T23:38:08.632885Z"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "frame_id": "frame-00030",
+   "photo": "e-15a5adc2f165309f",
+   "time": "2026-09-29T12:00:45.000000Z",
+   "t_s": 45.0,
+   "pose": {
+    "position_m": [
+     31.5,
+     -25.969,
+     35.601
+    ],
+    "rotation_xyzw": [
+     0.9031159295738282,
+     -0.1749969863498906,
+     0.07459399429682284,
+     -0.38495896995644696
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:14.650778Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        240,
+        270,
+        290
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        120,
+        40,
+        180,
+        100
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-70eb",
+       "joined": false
+      },
+      {
+       "box": [
+        160,
+        80,
+        220,
+        140
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-d382",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        100,
+        512,
+        350
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4298",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car with green spheres on adjacent road area.",
+     "recorded_at": "2026-09-29T23:38:14.650778Z"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "frame_id": "frame-00031",
+   "photo": "e-0c1f9e01833f11c3",
+   "time": "2026-09-29T12:00:46.500000Z",
+   "t_s": 46.5,
+   "pose": {
+    "position_m": [
+     33.554,
+     -22.093,
+     33.036
+    ],
+    "rotation_xyzw": [
+     0.9815317284734101,
+     0.12842396464967132,
+     -0.018393994790244925,
+     -0.1405859609496446
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:19.920449Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        100,
+        310,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        310,
+        280,
+        380,
+        350
+       ],
+       "kind": "sphere",
+       "range_m": 3,
+       "ref": "new",
+       "handle": "sphere-d382",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        250,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4c6d",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road. Green sphere on lower right corner.",
+     "recorded_at": "2026-09-29T23:38:19.920449Z"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "frame_id": "frame-00032",
+   "photo": "e-265b3f77dc81fdbb",
+   "time": "2026-09-29T12:00:48.000000Z",
+   "t_s": 48.0,
+   "pose": {
+    "position_m": [
+     31.678,
+     -9.285,
+     29.974
+    ],
+    "rotation_xyzw": [
+     0.9516470336999953,
+     -0.15347700547348508,
+     0.04236900139669946,
+     -0.2627120094390111
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:25.037888Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        180,
+        310,
+        230
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-ca94",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road in intersection area.",
+     "recorded_at": "2026-09-29T23:38:25.037888Z"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "frame_id": "frame-00033",
+   "photo": "e-563dd1c60fe3538a",
+   "time": "2026-09-29T12:00:49.500000Z",
+   "t_s": 49.5,
+   "pose": {
+    "position_m": [
+     35.497,
+     4.292,
+     27.389
+    ],
+    "rotation_xyzw": [
+     0.9710149682162474,
+     0.019521999269303144,
+     -0.004787999827171158,
+     -0.23817199226582458
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:30.530151Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        100,
+        290,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        150,
+        100,
+        400,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-a168",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-1e96",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road.",
+     "recorded_at": "2026-09-29T23:38:30.530151Z"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "frame_id": "frame-00034",
+   "photo": "e-4f1b85682613a68e",
+   "time": "2026-09-29T12:00:51.000000Z",
+   "t_s": 51.0,
+   "pose": {
+    "position_m": [
+     33.091,
+     17.242,
+     22.933
+    ],
+    "rotation_xyzw": [
+     0.9193980944074226,
+     0.12356901291297999,
+     -0.049741005042516856,
+     -0.37008603788689015
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:35.597871Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        210,
+        320,
+        270
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        360,
+        100,
+        420,
+        160
+       ],
+       "kind": "sphere",
+       "range_m": 5,
+       "ref": "new",
+       "handle": "sphere-4ccf",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        0,
+        200,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-f344",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with green sphere.",
+     "recorded_at": "2026-09-29T23:38:35.597871Z"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "frame_id": "frame-00035",
+   "photo": "e-2ef6deb721f84ade",
+   "time": "2026-09-29T12:00:52.500000Z",
+   "t_s": 52.5,
+   "pose": {
+    "position_m": [
+     32.069,
+     30.83,
+     19.862
+    ],
+    "rotation_xyzw": [
+     0.9505734220721722,
+     -0.08185403640929108,
+     0.025696011410411033,
+     -0.2984121327857439
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:40.989785Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        60,
+        360,
+        140
+       ],
+       "kind": "sphere",
+       "range_m": 4,
+       "ref": "new",
+       "handle": "sphere-8cce",
+       "joined": false
+      },
+      {
+       "box": [
+        100,
+        150,
+        400,
+        350
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-5d58",
+       "joined": false
+      },
+      {
+       "box": [
+        300,
+        0,
+        512,
+        200
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-dab7",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Green sphere on platform. Road visible.",
+     "recorded_at": "2026-09-29T23:38:40.989785Z"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "frame_id": "frame-00036",
+   "photo": "e-edcc9e0bfeffac41",
+   "time": "2026-09-29T12:00:54.000000Z",
+   "t_s": 54.0,
+   "pose": {
+    "position_m": [
+     31.118,
+     32.129,
+     20.829
+    ],
+    "rotation_xyzw": [
+     0.589507806333259,
+     0.7586297504382491,
+     -0.21905692817082176,
+     -0.1702219441373086
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:46.789986Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        160,
+        310,
+        210
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4f7d",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-fbf6",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road between buildings.",
+     "recorded_at": "2026-09-29T23:38:46.789986Z"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "frame_id": "frame-00037",
+   "photo": "e-d4dc3737c9e0eb65",
+   "time": "2026-09-29T12:00:55.500000Z",
+   "t_s": 55.5,
+   "pose": {
+    "position_m": [
+     30.015,
+     30.97,
+     19.436
+    ],
+    "rotation_xyzw": [
+     0.6774770641874158,
+     0.5719090541680909,
+     -0.2983670284726883,
+     -0.3534430332150096
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:52.114619Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        200,
+        290,
+        250
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        150,
+        100,
+        400,
+        300
+       ],
+       "kind": "road",
+       "ref": "new",
+       "handle": "road-4709",
+       "joined": false
+      },
+      {
+       "box": [
+        300,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-1a19",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with buildings on sides.",
+     "recorded_at": "2026-09-29T23:38:52.114619Z"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "frame_id": "frame-00038",
+   "photo": "e-189231ef7567ab92",
+   "time": "2026-09-29T12:00:57.000000Z",
+   "t_s": 57.0,
+   "pose": {
+    "position_m": [
+     16.447,
+     33.215,
+     17.187
+    ],
+    "rotation_xyzw": [
+     0.5737367947281226,
+     0.7021327492006052,
+     -0.3265498835669498,
+     -0.2668349043871069
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:57.377168Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        200,
+        290,
+        250
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        0,
+        150,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-4977",
+       "joined": false
+      },
+      {
+       "box": [
+        350,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-9aac",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on straight road section.",
+     "recorded_at": "2026-09-29T23:38:57.377168Z"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "frame_id": "frame-00039",
+   "photo": "e-86ea3ca899cf946e",
+   "time": "2026-09-29T12:00:58.500000Z",
+   "t_s": 58.5,
+   "pose": {
+    "position_m": [
+     -1.035,
+     32.105,
+     14.673
+    ],
+    "rotation_xyzw": [
+     0.7449321915449755,
+     0.48074512360280813,
+     -0.25081806420862585,
+     -0.3886520998636695
+    ]
+   },
+   "recorded_at": "2026-09-29T23:39:02.762980Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        240,
+        270,
+        310
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 4,
+       "ref": "new",
+       "handle": "car-d01a",
+       "joined": true
+      },
+      {
+       "box": [
+        360,
+        140,
+        420,
+        190
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 5,
+       "ref": "new",
+       "handle": "car-2061",
+       "joined": false
+      },
+      {
+       "box": [
+        300,
+        0,
+        512,
+        250
+       ],
+       "kind": "building",
+       "ref": "new",
+       "handle": "building-c2f5",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car and red car at intersection.",
+     "recorded_at": "2026-09-29T23:39:02.762980Z"
+    }
+   ]
+  }
+ ],
+ "mission_evidence": "e-3b5f68c7f3158f6e"
+}

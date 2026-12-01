@@ -1,0 +1,2361 @@
+{
+ "package": "car-seed1",
+ "model": "claude-haiku-4-5",
+ "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+ "frames": [
+  {
+   "index": 0,
+   "frame_id": "frame-00000",
+   "photo": "e-b94e0f903359c2f3",
+   "time": "2026-09-29T12:00:00.004000Z",
+   "t_s": 0.004,
+   "pose": {
+    "position_m": [
+     -48.221,
+     -33.4,
+     13.629
+    ],
+    "rotation_xyzw": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "recorded_at": "2026-09-29T23:30:53.643088Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        240,
+        280,
+        270
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 15,
+       "ref": "new",
+       "handle": "car-224a",
+       "joined": false
+      },
+      {
+       "box": [
+        30,
+        280,
+        80,
+        340
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-53c4",
+       "joined": false
+      },
+      {
+       "box": [
+        140,
+        160,
+        190,
+        230
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-f233",
+       "joined": false
+      },
+      {
+       "box": [
+        320,
+        160,
+        370,
+        230
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-784d",
+       "joined": false
+      },
+      {
+       "box": [
+        450,
+        280,
+        500,
+        340
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-7257",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Street view from above. Small green vehicle on road ahead - tracking target. Multiple trees on roadside.",
+     "recorded_at": "2026-09-29T23:30:53.643088Z"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "frame_id": "frame-00001",
+   "photo": "e-61c7f2bcbe8a8a30",
+   "time": "2026-09-29T12:00:01.500000Z",
+   "t_s": 1.5,
+   "pose": {
+    "position_m": [
+     -44.895,
+     -34.27,
+     13.39
+    ],
+    "rotation_xyzw": [
+     0.644645825240496,
+     -0.6414308265251519,
+     0.2933709206593333,
+     -0.2948419202576728
+    ]
+   },
+   "recorded_at": "2026-09-29T23:30:59.108824Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        210,
+        140,
+        290,
+        180
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible on road, moving forward. Camera closer and at different angle.",
+     "recorded_at": "2026-09-29T23:30:59.108824Z"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "frame_id": "frame-00002",
+   "photo": "e-5f1584ccfd530a27",
+   "time": "2026-09-29T12:00:03.000000Z",
+   "t_s": 3.0,
+   "pose": {
+    "position_m": [
+     -29.537,
+     -33.591,
+     14.468
+    ],
+    "rotation_xyzw": [
+     -0.6401469150390624,
+     0.6530789134936145,
+     -0.2889409615762231,
+     0.28321896240768535
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:04.179246Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        220,
+        290,
+        260
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        240,
+        80,
+        280,
+        140
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues forward. Closer view of vehicle.",
+     "recorded_at": "2026-09-29T23:31:04.179246Z"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "frame_id": "frame-00003",
+   "photo": "e-94b90ae564635669",
+   "time": "2026-09-29T12:00:04.500000Z",
+   "t_s": 4.5,
+   "pose": {
+    "position_m": [
+     -13.939,
+     -32.345,
+     14.789
+    ],
+    "rotation_xyzw": [
+     0.6921649099022573,
+     -0.6696919124597887,
+     0.1871239756552958,
+     -0.19340397473906012
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:08.703335Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        140,
+        310,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 5,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        40,
+        360,
+        80
+       ],
+       "kind": "vehicle",
+       "ref": "new",
+       "handle": "vehicle-e3c5",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues forward. Another vehicle (bright) visible ahead on road.",
+     "recorded_at": "2026-09-29T23:31:08.703335Z"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "frame_id": "frame-00004",
+   "photo": "e-e091123d58dd4d30",
+   "time": "2026-09-29T12:00:06.000000Z",
+   "t_s": 6.0,
+   "pose": {
+    "position_m": [
+     -5.268,
+     -32.817,
+     13.887
+    ],
+    "rotation_xyzw": [
+     0.7260088949179617,
+     -0.6289629083010051,
+     0.18206897350057485,
+     -0.21016096953914212
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:13.165259Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        250,
+        130,
+        330,
+        190
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 4,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        330,
+        160,
+        410,
+        220
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-e3c5",
+       "handle": "vehicle-e3c5",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car following bright vehicle on road. Closer proximity.",
+     "recorded_at": "2026-09-29T23:31:13.165259Z"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "frame_id": "frame-00005",
+   "photo": "e-46e802c1a3e98acb",
+   "time": "2026-09-29T12:00:07.500000Z",
+   "t_s": 7.5,
+   "pose": {
+    "position_m": [
+     -4.685,
+     -33.025,
+     14.418
+    ],
+    "rotation_xyzw": [
+     -0.555658973299543,
+     0.6727059675296482,
+     -0.3766909819910759,
+     0.31114898499956445
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:18.651704Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        190,
+        240,
+        240,
+        280
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 5,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        80,
+        360,
+        160
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in lower view. Side-by-side view of road. Tree visible on right side.",
+     "recorded_at": "2026-09-29T23:31:18.651704Z"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "frame_id": "frame-00006",
+   "photo": "e-d87461399f0e75a5",
+   "time": "2026-09-29T12:00:09.000000Z",
+   "t_s": 9.0,
+   "pose": {
+    "position_m": [
+     5.682,
+     -32.911,
+     15.21
+    ],
+    "rotation_xyzw": [
+     -0.6366757747136848,
+     0.6726927617791052,
+     -0.273807903422161,
+     0.2591479084581624
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:22.931538Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        160,
+        270,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        330,
+        100,
+        430,
+        220
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues down road. Large tree on right side.",
+     "recorded_at": "2026-09-29T23:31:22.931538Z"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "frame_id": "frame-00007",
+   "photo": "e-1f477caf4b73965b",
+   "time": "2026-09-29T12:00:10.500000Z",
+   "t_s": 10.5,
+   "pose": {
+    "position_m": [
+     21.552,
+     -33.813,
+     14.865
+    ],
+    "rotation_xyzw": [
+     -0.6006081482055688,
+     0.6605591631337802,
+     -0.33330208221698804,
+     0.30305307483783633
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:27.077913Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        190,
+        230,
+        270,
+        280
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 7,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road from side angle.",
+     "recorded_at": "2026-09-29T23:31:27.077913Z"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "frame_id": "frame-00008",
+   "photo": "e-b40b0781ab200ee8",
+   "time": "2026-09-29T12:00:12.000000Z",
+   "t_s": 12.0,
+   "pose": {
+    "position_m": [
+     35.408,
+     -30.575,
+     16.817
+    ],
+    "rotation_xyzw": [
+     0.9694783510991878,
+     0.011733004132689734,
+     -0.0029640009462222716,
+     -0.24487808854198032
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:31.245583Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        180,
+        175,
+        260,
+        290
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car rear view, continuing down road.",
+     "recorded_at": "2026-09-29T23:31:31.245583Z"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "frame_id": "frame-00009",
+   "photo": "e-bdc9b69693708bd7",
+   "time": "2026-09-29T12:00:13.500000Z",
+   "t_s": 13.5,
+   "pose": {
+    "position_m": [
+     40.811,
+     -29.944,
+     14.822
+    ],
+    "rotation_xyzw": [
+     0.9027171453450964,
+     0.36538305874749677,
+     -0.08522401357580231,
+     -0.21055603378103321
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:35.070394Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        20,
+        360,
+        70
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car from angled overhead view.",
+     "recorded_at": "2026-09-29T23:31:35.070394Z"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "frame_id": "frame-00010",
+   "photo": "e-0fa6a38335850da4",
+   "time": "2026-09-29T12:00:15.000000Z",
+   "t_s": 15.0,
+   "pose": {
+    "position_m": [
+     38.5,
+     -24.487,
+     14.336
+    ],
+    "rotation_xyzw": [
+     0.8950098623758288,
+     0.19554396980098188,
+     -0.0855709866667815,
+     -0.3916599397234384
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:39.660663Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        110,
+        300,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 7,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        310,
+        80,
+        370,
+        120
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "ref": "new",
+       "handle": "car-18ec",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car with red car ahead on road.",
+     "recorded_at": "2026-09-29T23:31:39.660663Z"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "frame_id": "frame-00011",
+   "photo": "e-d9c78c9539d31c92",
+   "time": "2026-09-29T12:00:16.500000Z",
+   "t_s": 16.5,
+   "pose": {
+    "position_m": [
+     36.551,
+     -12.663,
+     14.86
+    ],
+    "rotation_xyzw": [
+     0.9643465625748868,
+     -0.08498296144819399,
+     0.02200098991730726,
+     -0.24965888674623016
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:44.000754Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        130,
+        30,
+        180,
+        80
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        150,
+        90,
+        220,
+        160
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "ref": "car-18ec",
+       "handle": "car-18ec",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car and red car on road.",
+     "recorded_at": "2026-09-29T23:31:44.000754Z"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "frame_id": "frame-00012",
+   "photo": "e-9389318b34420afe",
+   "time": "2026-09-29T12:00:18.000000Z",
+   "t_s": 18.0,
+   "pose": {
+    "position_m": [
+     36.754,
+     2.607,
+     15.481
+    ],
+    "rotation_xyzw": [
+     0.8566809616187346,
+     0.3633119836256128,
+     -0.14297599367512476,
+     -0.3371349848306047
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:48.320472Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        320,
+        240,
+        400,
+        310
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        30,
+        340,
+        130
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues on road. Tree visible on left.",
+     "recorded_at": "2026-09-29T23:31:48.320472Z"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "frame_id": "frame-00013",
+   "photo": "e-05485d9e7726c138",
+   "time": "2026-09-29T12:00:19.500000Z",
+   "t_s": 19.5,
+   "pose": {
+    "position_m": [
+     35.904,
+     10.851,
+     14.676
+    ],
+    "rotation_xyzw": [
+     0.8640791079235743,
+     -0.08268301026474893,
+     0.047295005891537595,
+     -0.4942610619602832
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:52.676789Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        150,
+        310,
+        220,
+        360
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        270,
+        100,
+        330,
+        200
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car moving. Tree on right side.",
+     "recorded_at": "2026-09-29T23:31:52.676789Z"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "frame_id": "frame-00014",
+   "photo": "e-82219f05bb17bc78",
+   "time": "2026-09-29T12:00:21.000000Z",
+   "t_s": 21.0,
+   "pose": {
+    "position_m": [
+     35.384,
+     21.404,
+     15.349
+    ],
+    "rotation_xyzw": [
+     0.8980892546122574,
+     0.21939806231739178,
+     -0.0904610258198397,
+     -0.37029310510298713
+    ]
+   },
+   "recorded_at": "2026-09-29T23:31:56.830302Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        190,
+        370,
+        270
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 5,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car overhead view.",
+     "recorded_at": "2026-09-29T23:31:56.830302Z"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "frame_id": "frame-00015",
+   "photo": "e-9c3d6aca10007f78",
+   "time": "2026-09-29T12:00:22.500000Z",
+   "t_s": 22.5,
+   "pose": {
+    "position_m": [
+     34.785,
+     30.366,
+     14.209
+    ],
+    "rotation_xyzw": [
+     0.9190142834853003,
+     0.016178004811432087,
+     -0.006933002146426283,
+     -0.39383112156579353
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:01.582061Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        160,
+        340,
+        220
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Light-colored vehicle on road from overhead view.",
+     "recorded_at": "2026-09-29T23:32:01.582061Z"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "frame_id": "frame-00016",
+   "photo": "e-4274c34185844544",
+   "time": "2026-09-29T12:00:24.000000Z",
+   "t_s": 24.0,
+   "pose": {
+    "position_m": [
+     34.309,
+     40.32,
+     16.848
+    ],
+    "rotation_xyzw": [
+     0.7161024563566306,
+     0.628199400458368,
+     -0.2006351280108546,
+     -0.22871014551922578
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:05.596391Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        60,
+        80,
+        130,
+        140
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road.",
+     "recorded_at": "2026-09-29T23:32:05.596391Z"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "frame_id": "frame-00017",
+   "photo": "e-5bd8f10d7c3fceda",
+   "time": "2026-09-29T12:00:25.500000Z",
+   "t_s": 25.5,
+   "pose": {
+    "position_m": [
+     32.938,
+     39.003,
+     18.006
+    ],
+    "rotation_xyzw": [
+     0.49197573995803034,
+     0.6585696517833175,
+     -0.4561887591334806,
+     -0.340789819865315
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:10.347407Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        280,
+        300,
+        330
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 5,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        220,
+        340,
+        300
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        370,
+        230,
+        430,
+        310
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-4026",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car continues down street. Trees on both sides.",
+     "recorded_at": "2026-09-29T23:32:10.347407Z"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "frame_id": "frame-00018",
+   "photo": "e-2e98a576754c088e",
+   "time": "2026-09-29T12:00:27.000000Z",
+   "t_s": 27.0,
+   "pose": {
+    "position_m": [
+     21.546,
+     36.023,
+     15.101
+    ],
+    "rotation_xyzw": [
+     0.5930210578048641,
+     0.5671490553724504,
+     -0.3950350386665114,
+     -0.41305604038196236
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:15.080361Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        250,
+        260,
+        310,
+        310
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        250,
+        100,
+        310,
+        180
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        200,
+        380,
+        320
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with trees.",
+     "recorded_at": "2026-09-29T23:32:15.080361Z"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "frame_id": "frame-00019",
+   "photo": "e-40e144d42af19c2d",
+   "time": "2026-09-29T12:00:28.500000Z",
+   "t_s": 28.5,
+   "pose": {
+    "position_m": [
+     5.013,
+     35.317,
+     15.274
+    ],
+    "rotation_xyzw": [
+     0.42486090882252636,
+     0.8434838186059055,
+     -0.2935419370690776,
+     -0.1478559680091139
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:19.226066Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        310,
+        100,
+        380,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 7,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road.",
+     "recorded_at": "2026-09-29T23:32:19.226066Z"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "frame_id": "frame-00020",
+   "photo": "e-9123c7243bca378d",
+   "time": "2026-09-29T12:00:30.000000Z",
+   "t_s": 30.0,
+   "pose": {
+    "position_m": [
+     -9.876,
+     32.148,
+     13.927
+    ],
+    "rotation_xyzw": [
+     0.7408889206554515,
+     0.46099995083991385,
+     -0.2580389724020545,
+     -0.4147029553744471
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:23.694425Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        140,
+        300,
+        210,
+        360
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        240,
+        150,
+        330,
+        260
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        40,
+        0,
+        120,
+        80
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car with trees around.",
+     "recorded_at": "2026-09-29T23:32:23.694425Z"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "frame_id": "frame-00021",
+   "photo": "e-f39b2da86d5dc8b8",
+   "time": "2026-09-29T12:00:31.500000Z",
+   "t_s": 31.5,
+   "pose": {
+    "position_m": [
+     -21.306,
+     31.103,
+     15.196
+    ],
+    "rotation_xyzw": [
+     0.6812018078367086,
+     0.6753738095044557,
+     -0.19893294349929858,
+     -0.20064894342259915
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:28.221852Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        120,
+        360,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 5,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road.",
+     "recorded_at": "2026-09-29T23:32:28.221852Z"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "frame_id": "frame-00022",
+   "photo": "e-49d2d6d7638784fb",
+   "time": "2026-09-29T12:00:33.000000Z",
+   "t_s": 33.0,
+   "pose": {
+    "position_m": [
+     -28.344,
+     32.074,
+     15.551
+    ],
+    "rotation_xyzw": [
+     0.8689441390273601,
+     0.27892404484285105,
+     -0.12495001994205447,
+     -0.3892620622064519
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:32.031574Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road view, blue car not visible in this frame.",
+     "recorded_at": "2026-09-29T23:32:32.031574Z"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "frame_id": "frame-00023",
+   "photo": "e-1e6a07e899f47a26",
+   "time": "2026-09-29T12:00:34.500000Z",
+   "t_s": 34.5,
+   "pose": {
+    "position_m": [
+     -30.198,
+     34.763,
+     18.268
+    ],
+    "rotation_xyzw": [
+     0.9057091130710787,
+     -0.2623030328627773,
+     0.09263301156981488,
+     -0.31985503990094566
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:36.548927Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        130,
+        30,
+        200,
+        110
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        80,
+        360,
+        200
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        390,
+        150,
+        470,
+        280
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-a952",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Trees visible, blue car not in frame.",
+     "recorded_at": "2026-09-29T23:32:36.548927Z"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "frame_id": "frame-00024",
+   "photo": "e-1665d4beaa589373",
+   "time": "2026-09-29T12:00:36.000000Z",
+   "t_s": 36.0,
+   "pose": {
+    "position_m": [
+     -30.276,
+     34.588,
+     21.541
+    ],
+    "rotation_xyzw": [
+     -0.6006716584137799,
+     0.7286835854813802,
+     -0.25383385557918037,
+     0.20924188089028395
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:42.217951Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        230,
+        330,
+        260
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 12,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        10,
+        0,
+        80,
+        80
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        120,
+        100,
+        220,
+        220
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        320,
+        110,
+        420,
+        240
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car distant on road. Multiple trees in foreground.",
+     "recorded_at": "2026-09-29T23:32:42.217951Z"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "frame_id": "frame-00025",
+   "photo": "e-24c8976cc9f0ea6f",
+   "time": "2026-09-29T12:00:37.500000Z",
+   "t_s": 37.5,
+   "pose": {
+    "position_m": [
+     -30.856,
+     34.494,
+     25.642
+    ],
+    "rotation_xyzw": [
+     0.11115803950143409,
+     0.8698413082281159,
+     -0.4767681688913785,
+     -0.060927021686237946
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:47.755964Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        190,
+        320,
+        230
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        140,
+        280,
+        200,
+        340
+       ],
+       "kind": "car",
+       "ref": "car-18ec",
+       "handle": "car-18ec",
+       "joined": true
+      },
+      {
+       "box": [
+        80,
+        40,
+        140,
+        120
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        120,
+        80,
+        180,
+        160
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        330,
+        130,
+        400,
+        230
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car and red/yellow car on road with trees.",
+     "recorded_at": "2026-09-29T23:32:47.755964Z"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "frame_id": "frame-00026",
+   "photo": "e-723469e14ee325a8",
+   "time": "2026-09-29T12:00:39.000000Z",
+   "t_s": 39.0,
+   "pose": {
+    "position_m": [
+     -32.053,
+     27.097,
+     23.337
+    ],
+    "rotation_xyzw": [
+     0.0989340202213159,
+     0.8062281642004328,
+     -0.5789311177350079,
+     -0.07104201458504351
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:52.725779Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        190,
+        300,
+        230
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        80,
+        130,
+        140,
+        200
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        130,
+        110,
+        190,
+        180
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        320,
+        220,
+        400,
+        340
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with trees.",
+     "recorded_at": "2026-09-29T23:32:52.725779Z"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "frame_id": "frame-00027",
+   "photo": "e-ce9ee8a293e5684b",
+   "time": "2026-09-29T12:00:40.500000Z",
+   "t_s": 40.5,
+   "pose": {
+    "position_m": [
+     -30.208,
+     11.995,
+     20.118
+    ],
+    "rotation_xyzw": [
+     -0.1255249972454596,
+     0.7986359824726157,
+     -0.5814399876052696,
+     0.09138699808395193
+    ]
+   },
+   "recorded_at": "2026-09-29T23:32:57.848967Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        230,
+        240,
+        270
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        130,
+        340,
+        180
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-e3c5",
+       "handle": "vehicle-e3c5",
+       "joined": true
+      },
+      {
+       "box": [
+        210,
+        130,
+        270,
+        200
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car and bright vehicle on road with tree.",
+     "recorded_at": "2026-09-29T23:32:57.848967Z"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "frame_id": "frame-00028",
+   "photo": "e-1dc3bdefddcb355c",
+   "time": "2026-09-29T12:00:42.000000Z",
+   "t_s": 42.0,
+   "pose": {
+    "position_m": [
+     -24.976,
+     -4.263,
+     19.614
+    ],
+    "rotation_xyzw": [
+     -0.485057206426668,
+     0.80846834415455,
+     -0.28581812160084624,
+     0.17148307290247755
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:02.848722Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        380,
+        0,
+        420,
+        40
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-e3c5",
+       "handle": "vehicle-e3c5",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Bright vehicle visible in distance. Building/wall in foreground.",
+     "recorded_at": "2026-09-29T23:33:02.848722Z"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "frame_id": "frame-00029",
+   "photo": "e-77b36af861e267da",
+   "time": "2026-09-29T12:00:43.500000Z",
+   "t_s": 43.5,
+   "pose": {
+    "position_m": [
+     -24.834,
+     -8.722,
+     22.356
+    ],
+    "rotation_xyzw": [
+     0.8399998499999867,
+     -0.42341792441987425,
+     0.152720972807319,
+     -0.3029749460669594
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:07.090285Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        30,
+        270,
+        100,
+        340
+       ],
+       "kind": "vehicle",
+       "ref": "new",
+       "handle": "vehicle-ce4f",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Yellow vehicle on street. Blue car not visible.",
+     "recorded_at": "2026-09-29T23:33:07.090285Z"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "frame_id": "frame-00030",
+   "photo": "e-f12dabb98ab47d4b",
+   "time": "2026-09-29T12:00:45.000000Z",
+   "t_s": 45.0,
+   "pose": {
+    "position_m": [
+     -24.388,
+     -8.055,
+     26.004
+    ],
+    "rotation_xyzw": [
+     0.9348927516030916,
+     0.13375096425294233,
+     -0.04656098779818164,
+     -0.3254509134638945
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:11.593327Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        280,
+        370,
+        340
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-ce4f",
+       "handle": "vehicle-ce4f",
+       "joined": true
+      },
+      {
+       "box": [
+        80,
+        100,
+        150,
+        180
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Yellow vehicle and tree on road.",
+     "recorded_at": "2026-09-29T23:33:11.593327Z"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "frame_id": "frame-00031",
+   "photo": "e-67acc724e4cd6625",
+   "time": "2026-09-29T12:00:46.500000Z",
+   "t_s": 46.5,
+   "pose": {
+    "position_m": [
+     -24.725,
+     -9.025,
+     30.331
+    ],
+    "rotation_xyzw": [
+     0.7023332415954694,
+     0.6311942173532167,
+     -0.2199970759592717,
+     -0.24479208418135204
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:16.168492Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        320,
+        160,
+        380,
+        240
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Tree on street corner.",
+     "recorded_at": "2026-09-29T23:33:16.168492Z"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "frame_id": "frame-00032",
+   "photo": "e-76123f535dd7b513",
+   "time": "2026-09-29T12:00:48.000000Z",
+   "t_s": 48.0,
+   "pose": {
+    "position_m": [
+     -24.748,
+     -8.135,
+     34.03
+    ],
+    "rotation_xyzw": [
+     0.21950506561262295,
+     0.9184202751191853,
+     -0.3201070958084499,
+     -0.07650602279101645
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:20.552755Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        40,
+        0,
+        100,
+        80
+       ],
+       "kind": "tree",
+       "ref": "tree-53c4",
+       "handle": "tree-53c4",
+       "joined": true
+      },
+      {
+       "box": [
+        120,
+        260,
+        180,
+        340
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Street intersection with trees.",
+     "recorded_at": "2026-09-29T23:33:20.552755Z"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "frame_id": "frame-00033",
+   "photo": "e-4dec7f2c578e3d5f",
+   "time": "2026-09-29T12:00:49.500000Z",
+   "t_s": 49.5,
+   "pose": {
+    "position_m": [
+     -24.359,
+     -8.53,
+     37.726
+    ],
+    "rotation_xyzw": [
+     -0.3343251198187274,
+     0.8831223164148894,
+     -0.3078041101412903,
+     0.11652604184860683
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:24.992550Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        210,
+        130,
+        250,
+        160
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-e3c5",
+       "handle": "vehicle-e3c5",
+       "joined": true
+      },
+      {
+       "box": [
+        300,
+        240,
+        360,
+        320
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Bright vehicle and tree visible on street.",
+     "recorded_at": "2026-09-29T23:33:24.992550Z"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "frame_id": "frame-00034",
+   "photo": "e-f3fa30a184335b79",
+   "time": "2026-09-29T12:00:51.000000Z",
+   "t_s": 51.0,
+   "pose": {
+    "position_m": [
+     -24.452,
+     -9.132,
+     40.894
+    ],
+    "rotation_xyzw": [
+     0.7780731348979992,
+     -0.5350520925704185,
+     0.18648703218499096,
+     -0.2711900469711778
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:28.903622Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Building exterior view. No vehicles visible.",
+     "recorded_at": "2026-09-29T23:33:28.903622Z"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "frame_id": "frame-00035",
+   "photo": "e-6ccc517f35efd76a",
+   "time": "2026-09-29T12:00:52.500000Z",
+   "t_s": 52.5,
+   "pose": {
+    "position_m": [
+     -24.693,
+     -8.624,
+     44.9
+    ],
+    "rotation_xyzw": [
+     0.94418238121668,
+     -0.014068005572063036,
+     0.004903001890412969,
+     -0.32908613280795124
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:34.793082Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        320,
+        310,
+        380
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-ce4f",
+       "handle": "vehicle-ce4f",
+       "joined": true
+      },
+      {
+       "box": [
+        190,
+        100,
+        240,
+        140
+       ],
+       "kind": "car",
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        80,
+        350,
+        180
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        200,
+        120,
+        270,
+        220
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      },
+      {
+       "box": [
+        100,
+        240,
+        170,
+        340
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-6605",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Yellow and blue cars visible with trees at street intersection.",
+     "recorded_at": "2026-09-29T23:33:34.793082Z"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "frame_id": "frame-00036",
+   "photo": "e-6f86a9d2ee1b1549",
+   "time": "2026-09-29T12:00:54.000000Z",
+   "t_s": 54.0,
+   "pose": {
+    "position_m": [
+     -25.436,
+     -7.62,
+     46.612
+    ],
+    "rotation_xyzw": [
+     0.9702539226924053,
+     0.06666599457852036,
+     -0.01595299888821687,
+     -0.23218198167637605
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:41.284577Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        30,
+        300,
+        80
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 8,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        270,
+        260,
+        340,
+        330
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-ce4f",
+       "handle": "vehicle-ce4f",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        100,
+        350,
+        200
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        150,
+        180,
+        220,
+        280
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      },
+      {
+       "box": [
+        80,
+        260,
+        150,
+        360
+       ],
+       "kind": "tree",
+       "ref": "tree-6605",
+       "handle": "tree-6605",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car and yellow vehicle at intersection with trees.",
+     "recorded_at": "2026-09-29T23:33:41.284577Z"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "frame_id": "frame-00037",
+   "photo": "e-685bd8d40deff7a3",
+   "time": "2026-09-29T12:00:55.500000Z",
+   "t_s": 55.5,
+   "pose": {
+    "position_m": [
+     -27.821,
+     4.85,
+     44.72
+    ],
+    "rotation_xyzw": [
+     0.9173853450159316,
+     0.2954851112705451,
+     -0.08174503076316057,
+     -0.25379209539907865
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:46.710676Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        220,
+        340,
+        270
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        100,
+        0,
+        170,
+        80
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        50,
+        200,
+        130,
+        280
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      },
+      {
+       "box": [
+        340,
+        0,
+        420,
+        100
+       ],
+       "kind": "tree",
+       "ref": "tree-6605",
+       "handle": "tree-6605",
+       "joined": true
+      },
+      {
+       "box": [
+        420,
+        160,
+        490,
+        240
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-0255",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on street with trees.",
+     "recorded_at": "2026-09-29T23:33:46.710676Z"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "frame_id": "frame-00038",
+   "photo": "e-528401dcde9bdaeb",
+   "time": "2026-09-29T12:00:57.000000Z",
+   "t_s": 57.0,
+   "pose": {
+    "position_m": [
+     -30.2,
+     14.209,
+     42.114
+    ],
+    "rotation_xyzw": [
+     0.687025093974012,
+     0.6563940898308124,
+     -0.21530902953538325,
+     -0.22535603118138298
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:51.607219Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        340,
+        80,
+        410,
+        160
+       ],
+       "kind": "tree",
+       "ref": "tree-4026",
+       "handle": "tree-4026",
+       "joined": true
+      },
+      {
+       "box": [
+        310,
+        160,
+        380,
+        240
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      },
+      {
+       "box": [
+        120,
+        240,
+        190,
+        320
+       ],
+       "kind": "tree",
+       "ref": "tree-6605",
+       "handle": "tree-6605",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Trees and buildings. Blue car not visible.",
+     "recorded_at": "2026-09-29T23:33:51.607219Z"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "frame_id": "frame-00039",
+   "photo": "e-352a13dcba13ae2e",
+   "time": "2026-09-29T12:00:58.500000Z",
+   "t_s": 58.5,
+   "pose": {
+    "position_m": [
+     -29.857,
+     14.917,
+     45.887
+    ],
+    "rotation_xyzw": [
+     -0.006741999216526119,
+     0.9773248688384022,
+     -0.211632971640057,
+     0.001459999940138567
+    ]
+   },
+   "recorded_at": "2026-09-29T23:33:57.148642Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        310,
+        150,
+        360,
+        190
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 6,
+       "ref": "car-224a",
+       "handle": "car-224a",
+       "joined": true
+      },
+      {
+       "box": [
+        200,
+        280,
+        270,
+        340
+       ],
+       "kind": "vehicle",
+       "ref": "vehicle-ce4f",
+       "handle": "vehicle-ce4f",
+       "joined": true
+      },
+      {
+       "box": [
+        140,
+        130,
+        210,
+        220
+       ],
+       "kind": "tree",
+       "ref": "tree-a952",
+       "handle": "tree-a952",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road with yellow vehicle and tree.",
+     "recorded_at": "2026-09-29T23:33:57.148642Z"
+    }
+   ]
+  }
+ ],
+ "mission_evidence": "e-3b5f68c7f3158f6e"
+}

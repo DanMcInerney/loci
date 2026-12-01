@@ -1,0 +1,65 @@
+{
+  "basis": "Actual frozen postgrade snapshot; labels are the model labels, truth IDs are operational geometric assignments. Cross-truth labels do not prove that semantic objects were falsely joined.",
+  "examples": [
+    {
+      "subject": "e-3aa8cf2c38e5de6d#box=54,92,163,192",
+      "other": "e-c1da62c923746055#box=87,0,256,192",
+      "p": 0.8,
+      "a_label": "sofa",
+      "b_label": "sofa",
+      "a_truth": "HVfMzO2IbXpHzJJ5",
+      "b_truth": "sdQXDI7rc7zqycTT",
+      "entity": "entity:sofa-fe46"
+    },
+    {
+      "subject": "e-aa499a6eefea693c#box=75,84,233,192",
+      "other": "e-c1da62c923746055#box=87,0,256,192",
+      "p": 0.95,
+      "a_label": "sofa",
+      "b_label": "sofa",
+      "a_truth": "HVfMzO2IbXpHzJJ5",
+      "b_truth": "sdQXDI7rc7zqycTT",
+      "entity": "entity:sofa-fe46"
+    },
+    {
+      "subject": "e-11dff526abb99bbe#box=116,0,256,102",
+      "other": "e-23e9bb9e1f2d164a#box=138,39,256,145",
+      "p": 0.84,
+      "a_label": "counter",
+      "b_label": "counter",
+      "a_truth": "wR1PhZeVCCoXWbkq",
+      "b_truth": "tmHCq2jWkj4fk8Hh",
+      "entity": "entity:counter-7c5d"
+    },
+    {
+      "subject": "e-420e4e4959152d0b#box=108,110,256,192",
+      "other": "e-aa499a6eefea693c#box=198,98,256,192",
+      "p": 0.82,
+      "a_label": "floor",
+      "b_label": "floor",
+      "a_truth": "y5im07KHefpOkQbL",
+      "b_truth": "HVfMzO2IbXpHzJJ5",
+      "entity": "entity:floor-67af"
+    },
+    {
+      "subject": "e-1af9133d05272ed4#box=137,0,243,139",
+      "other": "e-e99d93d926bca981#box=108,96,245,192",
+      "p": 0.9,
+      "a_label": "chair",
+      "b_label": "chair",
+      "a_truth": "Xal12wGk3KZ9TPZD",
+      "b_truth": "y5im07KHefpOkQbL",
+      "entity": "entity:chair-5fb9"
+    },
+    {
+      "subject": "e-658aae831df6d9b4#box=36,26,189,179",
+      "other": "e-e99d93d926bca981#box=108,96,245,192",
+      "p": 0.94,
+      "a_label": "chair",
+      "b_label": "chair",
+      "a_truth": "Xal12wGk3KZ9TPZD",
+      "b_truth": "y5im07KHefpOkQbL",
+      "entity": "entity:chair-5fb9"
+    }
+  ]
+}

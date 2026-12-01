@@ -1,0 +1,5 @@
+# the tape baseline attached beside the field server (frames on disk plus notes); context lost at the forced losses
+name = "tape"
+loci = false
+tape = true
+loss = true

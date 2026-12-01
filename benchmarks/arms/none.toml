@@ -1,0 +1,4 @@
+# nothing attached; context lost at the forced losses
+name = "none"
+loci = false
+loss = true

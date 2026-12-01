@@ -1,0 +1,59 @@
+[project]
+name = "loci"
+dynamic = ["version"]
+description = "A plug-and-play spatio-temporal memory for agents, over MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "src/loci/explorer/vendor/LICENSE"]
+dependencies = []   # the record layer and everything under it use only the standard library
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.2,<3", "anyio>=4"]
+
+[project.urls]
+Repository = "https://github.com/DanMcInerney/loci"
+Issues = "https://github.com/DanMcInerney/loci/issues"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-xdist>=3.6", "ruff>=0.6", "loci[mcp]", "loci-bench"]
+e2e = ["loci-bench[sim]"]   # MuJoCo, for the field simulator
+vsi = ["loci-bench[vsi]"]   # PyAV, to decode the VSI-Bench videos
+
+[project.scripts]
+loci = "loci.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/loci/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src/loci", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loci"]
+
+[tool.uv.workspace]
+members = ["benchmarks"]
+
+[tool.uv.sources]
+loci-bench = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "benchmarks/tests"]
+norecursedirs = [".*", "build", "dist", "venv", "__pycache__", "e2e/results", "benchmarks/results"]
+# parallel by default (-n0 runs serially). loadgroup deals tests out one at a time to whichever worker is free, so one
+# slow module never serialises on a worker (loadscope ran e2e in 10.5 min where load takes 2); tests that share an
+# expensive fixture carry @pytest.mark.xdist_group("name") to run together on one worker. The unit suite takes the same
+# time under loadscope, load and loadgroup (2-2.5 min at -n 12; measured 1 October 2026).
+addopts = "-n auto --dist loadgroup"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint.isort]
+known-first-party = ["loci", "loci_bench"]   # loci_bench lives in benchmarks/, outside the default source roots

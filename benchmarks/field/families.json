@@ -1,0 +1,7 @@
+{
+ "predictable": {
+  "target_side": 0.667
+ },
+ "rule": "a constant answer (the other dev tasks' median or most common truth) scores 0.5 or more: left out of the primary score",
+ "rev": "d6420045fb875f9744cb3fe16c67513299f71428"
+}

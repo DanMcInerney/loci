@@ -1,0 +1,1536 @@
+{
+ "package": "car-seed6",
+ "model": "claude-haiku-4-5",
+ "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+ "frames": [
+  {
+   "index": 0,
+   "frame_id": "frame-00000",
+   "photo": "e-ae5c53f9cd2033ac",
+   "time": "2026-09-29T12:00:00.004000Z",
+   "t_s": 0.004,
+   "pose": {
+    "position_m": [
+     -47.882,
+     -34.571,
+     12.518
+    ],
+    "rotation_xyzw": [
+     0.498998999998998,
+     -0.500998999999002,
+     0.500998999999002,
+     -0.498998999998998
+    ]
+   },
+   "recorded_at": "2026-09-29T23:35:50.305455Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car",
+      "vehicle"
+     ],
+     "note": "Urban street view down a corridor between buildings. Road with white center line markings, green indicators on buildings. Looking for blue car.",
+     "recorded_at": "2026-09-29T23:35:50.305455Z"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "frame_id": "frame-00001",
+   "photo": "e-8e511f53d224d5b3",
+   "time": "2026-09-29T12:00:01.500000Z",
+   "t_s": 1.5,
+   "pose": {
+    "position_m": [
+     -44.452,
+     -34.044,
+     14.446
+    ],
+    "rotation_xyzw": [
+     -0.618656865632013,
+     0.6198948654812363,
+     -0.3416579258735783,
+     0.3409749261851209
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:00.467202Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        150,
+        272,
+        170
+       ],
+       "kind": "car",
+       "ref": "new",
+       "handle": "car-b729",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "First sighting of blue target car. Vehicle centered on road ahead, small blue rectangle.",
+     "recorded_at": "2026-09-29T23:36:00.467202Z"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "frame_id": "frame-00002",
+   "photo": "e-5d8eab0957d601a1",
+   "time": "2026-09-29T12:00:03.000000Z",
+   "t_s": 3.0,
+   "pose": {
+    "position_m": [
+     -29.391,
+     -33.675,
+     14.252
+    ],
+    "rotation_xyzw": [
+     -0.6519189822860529,
+     0.6624339818049796,
+     -0.26302299291055214,
+     0.25884699299813463
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:06.112301Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        235,
+        35,
+        275,
+        60
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car still visible ahead on road, closer view.",
+     "recorded_at": "2026-09-29T23:36:06.112301Z"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "frame_id": "frame-00003",
+   "photo": "e-18ae79cefa75b84b",
+   "time": "2026-09-29T12:00:04.500000Z",
+   "t_s": 4.5,
+   "pose": {
+    "position_m": [
+     -11.403,
+     -33.541,
+     15.752
+    ],
+    "rotation_xyzw": [
+     0.6474283076140555,
+     -0.6403453040659102,
+     0.29061613778272066,
+     -0.2938311393134242
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:10.829117Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        235,
+        90,
+        275,
+        130
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible ahead on road, moving forward.",
+     "recorded_at": "2026-09-29T23:36:10.829117Z"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "frame_id": "frame-00004",
+   "photo": "e-35dd1d43206254a0",
+   "time": "2026-09-29T12:00:06.000000Z",
+   "t_s": 6.0,
+   "pose": {
+    "position_m": [
+     6.506,
+     -34.224,
+     14.643
+    ],
+    "rotation_xyzw": [
+     0.6432647382687784,
+     -0.6330537425321281,
+     0.3020648769322274,
+     -0.3069368749037539
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:15.514407Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        235,
+        130,
+        275,
+        170
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible on road ahead.",
+     "recorded_at": "2026-09-29T23:36:15.514407Z"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "frame_id": "frame-00005",
+   "photo": "e-5ec4385226177ced",
+   "time": "2026-09-29T12:00:07.500000Z",
+   "t_s": 7.5,
+   "pose": {
+    "position_m": [
+     22.75,
+     -32.355,
+     14.343
+    ],
+    "rotation_xyzw": [
+     0.7081336803527989,
+     -0.42101681013317394,
+     0.289672869249495,
+     -0.4872177800921856
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:20.346279Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        195,
+        320,
+        235,
+        365
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car now visible in lower portion of frame, perspective has changed.",
+     "recorded_at": "2026-09-29T23:36:20.346279Z"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "frame_id": "frame-00006",
+   "photo": "e-dfa2f373ca33a01e",
+   "time": "2026-09-29T12:00:09.000000Z",
+   "t_s": 9.0,
+   "pose": {
+    "position_m": [
+     33.204,
+     -24.683,
+     13.792
+    ],
+    "rotation_xyzw": [
+     -0.8636272746079628,
+     -0.05066801590894503,
+     0.029377009501084204,
+     0.5007171594323486
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:25.114022Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        235,
+        270,
+        275,
+        315
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car still on road, camera angle changing.",
+     "recorded_at": "2026-09-29T23:36:25.114022Z"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "frame_id": "frame-00007",
+   "photo": "e-d0b6e063f1cff5ca",
+   "time": "2026-09-29T12:00:10.500000Z",
+   "t_s": 10.5,
+   "pose": {
+    "position_m": [
+     33.385,
+     -13.075,
+     14.25
+    ],
+    "rotation_xyzw": [
+     0.9226802340193486,
+     0.053670013645227346,
+     -0.02217200579975901,
+     -0.3811680965224025
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:30.048029Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        235,
+        160,
+        275,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car still tracked on road.",
+     "recorded_at": "2026-09-29T23:36:30.048029Z"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "frame_id": "frame-00008",
+   "photo": "e-922ca95242e9904d",
+   "time": "2026-09-29T12:00:12.000000Z",
+   "t_s": 12.0,
+   "pose": {
+    "position_m": [
+     33.843,
+     0.117,
+     14.363
+    ],
+    "rotation_xyzw": [
+     0.9056970867790181,
+     -0.08164100760549448,
+     0.03734600369566253,
+     -0.4143100397225359
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:34.764979Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        190,
+        120,
+        230,
+        160
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible, road curves right.",
+     "recorded_at": "2026-09-29T23:36:34.764979Z"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "frame_id": "frame-00009",
+   "photo": "e-c760629da4ebeb9e",
+   "time": "2026-09-29T12:00:13.500000Z",
+   "t_s": 13.5,
+   "pose": {
+    "position_m": [
+     31.481,
+     16.589,
+     14.712
+    ],
+    "rotation_xyzw": [
+     0.9256236667782431,
+     0.15517794423941816,
+     -0.057069979567252856,
+     -0.34041687762451067
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:39.382223Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        100,
+        360,
+        160
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible from different angle, can see roof.",
+     "recorded_at": "2026-09-29T23:36:39.382223Z"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "frame_id": "frame-00010",
+   "photo": "e-330cf29cae6820f6",
+   "time": "2026-09-29T12:00:15.000000Z",
+   "t_s": 15.0,
+   "pose": {
+    "position_m": [
+     29.827,
+     32.84,
+     14.563
+    ],
+    "rotation_xyzw": [
+     0.879205480391245,
+     -0.29516782542633496,
+     0.11902992967403948,
+     -0.35454979063743347
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:43.616923Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Car not visible in this frame. Road corner view.",
+     "recorded_at": "2026-09-29T23:36:43.616923Z"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "frame_id": "frame-00011",
+   "photo": "e-0a76c09ca8dd1d6a",
+   "time": "2026-09-29T12:00:16.500000Z",
+   "t_s": 16.5,
+   "pose": {
+    "position_m": [
+     30.138,
+     40.127,
+     17.403
+    ],
+    "rotation_xyzw": [
+     -0.5828479888023651,
+     0.7449779854129919,
+     -0.25556999499045824,
+     0.19994999606253103
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:47.580832Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Empty road view, car not visible.",
+     "recorded_at": "2026-09-29T23:36:47.580832Z"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "frame_id": "frame-00012",
+   "photo": "e-729ce437c0842aa6",
+   "time": "2026-09-29T12:00:18.000000Z",
+   "t_s": 18.0,
+   "pose": {
+    "position_m": [
+     29.794,
+     40.695,
+     22.194
+    ],
+    "rotation_xyzw": [
+     -0.045231976081863697,
+     0.9436245041063739,
+     -0.3275368278430788,
+     0.015699991824639953
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:51.465506Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Empty road view from elevated position.",
+     "recorded_at": "2026-09-29T23:36:51.465506Z"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "frame_id": "frame-00013",
+   "photo": "e-48968bcdaf334690",
+   "time": "2026-09-29T12:00:19.500000Z",
+   "t_s": 19.5,
+   "pose": {
+    "position_m": [
+     29.434,
+     40.503,
+     25.651
+    ],
+    "rotation_xyzw": [
+     0.49163505519383516,
+     0.806209090590028,
+     -0.2809970315321102,
+     -0.1713550192654064
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:55.053234Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Elevated road view, no car visible.",
+     "recorded_at": "2026-09-29T23:36:55.053234Z"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "frame_id": "frame-00014",
+   "photo": "e-ec0f15853c0de71c",
+   "time": "2026-09-29T12:00:21.000000Z",
+   "t_s": 21.0,
+   "pose": {
+    "position_m": [
+     30.056,
+     39.821,
+     29.04
+    ],
+    "rotation_xyzw": [
+     0.859852710788307,
+     0.39029686891645227,
+     -0.1360339544580414,
+     -0.29969389933509566
+    ]
+   },
+   "recorded_at": "2026-09-29T23:36:58.836432Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "High angle road view, car not in frame.",
+     "recorded_at": "2026-09-29T23:36:58.836432Z"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "frame_id": "frame-00015",
+   "photo": "e-33f402fdc5678f41",
+   "time": "2026-09-29T12:00:22.500000Z",
+   "t_s": 22.5,
+   "pose": {
+    "position_m": [
+     29.106,
+     40.472,
+     32.626
+    ],
+    "rotation_xyzw": [
+     0.9314004058405815,
+     -0.15547206775083275,
+     0.05418802368295143,
+     -0.32463114156271067
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:02.599331Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road with markings, no car visible.",
+     "recorded_at": "2026-09-29T23:37:02.599331Z"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "frame_id": "frame-00016",
+   "photo": "e-cbf782a80e83957a",
+   "time": "2026-09-29T12:00:24.000000Z",
+   "t_s": 24.0,
+   "pose": {
+    "position_m": [
+     29.776,
+     40.28,
+     36.924
+    ],
+    "rotation_xyzw": [
+     0.6720379273151181,
+     -0.6633579283702599,
+     0.23120697498541998,
+     -0.2342319746429866
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:06.298074Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road intersection with traffic light visible, no car.",
+     "recorded_at": "2026-09-29T23:37:06.298074Z"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "frame_id": "frame-00017",
+   "photo": "e-73f30841923d31a3",
+   "time": "2026-09-29T12:00:25.500000Z",
+   "t_s": 25.5,
+   "pose": {
+    "position_m": [
+     30.396,
+     40.146,
+     41.645
+    ],
+    "rotation_xyzw": [
+     -0.18287708970571487,
+     0.9264094549657834,
+     -0.32289115859795303,
+     0.06374003140132131
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:09.738547Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Street corner view, no car visible.",
+     "recorded_at": "2026-09-29T23:37:09.738547Z"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "frame_id": "frame-00018",
+   "photo": "e-c257eac39cf8d7bd",
+   "time": "2026-09-29T12:00:27.000000Z",
+   "t_s": 27.0,
+   "pose": {
+    "position_m": [
+     29.343,
+     40.523,
+     43.766
+    ],
+    "rotation_xyzw": [
+     0.36476490474341966,
+     0.8709907720521498,
+     -0.3035759206461129,
+     -0.12713496664160975
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:13.404697Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road intersection with buildings, no car visible.",
+     "recorded_at": "2026-09-29T23:37:13.404697Z"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "frame_id": "frame-00019",
+   "photo": "e-b0e390ff0ec1d8df",
+   "time": "2026-09-29T12:00:28.500000Z",
+   "t_s": 28.5,
+   "pose": {
+    "position_m": [
+     29.923,
+     40.493,
+     47.84
+    ],
+    "rotation_xyzw": [
+     0.79343837363087,
+     0.5120482412399836,
+     -0.17841508389895241,
+     -0.27646013009959325
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:17.117965Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Street plaza view from above, no car.",
+     "recorded_at": "2026-09-29T23:37:17.117965Z"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "frame_id": "frame-00020",
+   "photo": "e-0edca47f4607468c",
+   "time": "2026-09-29T12:00:30.000000Z",
+   "t_s": 30.0,
+   "pose": {
+    "position_m": [
+     29.758,
+     40.806,
+     48.205
+    ],
+    "rotation_xyzw": [
+     0.9435572419042737,
+     -0.03719400947967123,
+     0.012963003151048785,
+     -0.32885908423930094
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:20.802510Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road between buildings, no car visible.",
+     "recorded_at": "2026-09-29T23:37:20.802510Z"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "frame_id": "frame-00021",
+   "photo": "e-f393cf17779ad604",
+   "time": "2026-09-29T12:00:31.500000Z",
+   "t_s": 31.5,
+   "pose": {
+    "position_m": [
+     30.837,
+     39.957,
+     49.261
+    ],
+    "rotation_xyzw": [
+     0.7605562932814375,
+     -0.5596722159295674,
+     0.1950680752504148,
+     -0.2650841022958907
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:24.432933Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Elevated street view with buildings, no car.",
+     "recorded_at": "2026-09-29T23:37:24.432933Z"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "frame_id": "frame-00022",
+   "photo": "e-04ac20fcdae3364d",
+   "time": "2026-09-29T12:00:33.000000Z",
+   "t_s": 33.0,
+   "pose": {
+    "position_m": [
+     30.515,
+     40.466,
+     50.454
+    ],
+    "rotation_xyzw": [
+     -0.31926382937266234,
+     0.8886765243889365,
+     -0.3097448342514435,
+     0.11127794032592217
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:29.547323Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        60,
+        50,
+        100,
+        85
+       ],
+       "kind": "car",
+       "p_same": 0.7,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car reappears on left side of street.",
+     "recorded_at": "2026-09-29T23:37:29.547323Z"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "frame_id": "frame-00023",
+   "photo": "e-d1cf92ea02d9af2b",
+   "time": "2026-09-29T12:00:34.500000Z",
+   "t_s": 34.5,
+   "pose": {
+    "position_m": [
+     31.64,
+     37.028,
+     46.743
+    ],
+    "rotation_xyzw": [
+     -0.06355700651229537,
+     0.8824640913374323,
+     -0.46486204795968344,
+     0.033480003367868216
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:34.065203Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        310,
+        150,
+        340,
+        180
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road ahead.",
+     "recorded_at": "2026-09-29T23:37:34.065203Z"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "frame_id": "frame-00024",
+   "photo": "e-416aeb43b7da2e2e",
+   "time": "2026-09-29T12:00:36.000000Z",
+   "t_s": 36.0,
+   "pose": {
+    "position_m": [
+     30.255,
+     21.518,
+     44.551
+    ],
+    "rotation_xyzw": [
+     -0.032875003090525406,
+     0.9694530875705126,
+     -0.24292402207948074,
+     0.00823800073711057
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:38.441733Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        230,
+        100,
+        260,
+        130
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road ahead.",
+     "recorded_at": "2026-09-29T23:37:38.441733Z"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "frame_id": "frame-00025",
+   "photo": "e-0917a024173dca84",
+   "time": "2026-09-29T12:00:37.500000Z",
+   "t_s": 37.5,
+   "pose": {
+    "position_m": [
+     32.293,
+     7.894,
+     42.153
+    ],
+    "rotation_xyzw": [
+     0.7285049905457065,
+     -0.6166039921888733,
+     0.19282199754702542,
+     -0.2278149970196908
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:42.937017Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        310,
+        20,
+        345,
+        35
+       ],
+       "kind": "car",
+       "p_same": 0.75,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible in distance ahead.",
+     "recorded_at": "2026-09-29T23:37:42.937017Z"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "frame_id": "frame-00026",
+   "photo": "e-6b3403cb77621ce7",
+   "time": "2026-09-29T12:00:39.000000Z",
+   "t_s": 39.0,
+   "pose": {
+    "position_m": [
+     32.378,
+     5.543,
+     46.297
+    ],
+    "rotation_xyzw": [
+     0.932090298334877,
+     -0.14125104508136216,
+     0.04997601609330792,
+     -0.32978510563743957
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:47.238442Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        295,
+        270,
+        325,
+        290
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible below camera view.",
+     "recorded_at": "2026-09-29T23:37:47.238442Z"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "frame_id": "frame-00027",
+   "photo": "e-0a98eecb12c1dbb8",
+   "time": "2026-09-29T12:00:40.500000Z",
+   "t_s": 40.5,
+   "pose": {
+    "position_m": [
+     32.796,
+     6.324,
+     47.991
+    ],
+    "rotation_xyzw": [
+     0.9743844077159691,
+     -0.17770907418961374,
+     0.024728010381939034,
+     -0.13558405666576517
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:51.665811Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        270,
+        130,
+        300,
+        155
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road ahead.",
+     "recorded_at": "2026-09-29T23:37:51.665811Z"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "frame_id": "frame-00028",
+   "photo": "e-84f3753b7295463d",
+   "time": "2026-09-29T12:00:42.000000Z",
+   "t_s": 42.0,
+   "pose": {
+    "position_m": [
+     36.366,
+     14.604,
+     43.618
+    ],
+    "rotation_xyzw": [
+     0.8936773591459056,
+     0.25659610306023334,
+     -0.10158604061175285,
+     -0.3538071422131413
+    ]
+   },
+   "recorded_at": "2026-09-29T23:37:56.315117Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        285,
+        200,
+        315,
+        225
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road.",
+     "recorded_at": "2026-09-29T23:37:56.315117Z"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "frame_id": "frame-00029",
+   "photo": "e-2626dbaec6e46de0",
+   "time": "2026-09-29T12:00:43.500000Z",
+   "t_s": 43.5,
+   "pose": {
+    "position_m": [
+     31.976,
+     23.783,
+     41.466
+    ],
+    "rotation_xyzw": [
+     0.5923347918642504,
+     0.7953987199826261,
+     -0.10296196353168491,
+     -0.07667597296527226
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:00.837730Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        305,
+        100,
+        335,
+        125
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on road ahead.",
+     "recorded_at": "2026-09-29T23:38:00.837730Z"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "frame_id": "frame-00030",
+   "photo": "e-fa0351a867652db4",
+   "time": "2026-09-29T12:00:45.000000Z",
+   "t_s": 45.0,
+   "pose": {
+    "position_m": [
+     22.388,
+     23.826,
+     38.903
+    ],
+    "rotation_xyzw": [
+     0.7035719128134664,
+     0.521221935627816,
+     -0.2875309642351146,
+     -0.3881239519042571
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:05.355086Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        290,
+        250,
+        320,
+        275
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road.",
+     "recorded_at": "2026-09-29T23:38:05.355086Z"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "frame_id": "frame-00031",
+   "photo": "e-e9a43872165fed3e",
+   "time": "2026-09-29T12:00:46.500000Z",
+   "t_s": 46.5,
+   "pose": {
+    "position_m": [
+     9.154,
+     31.001,
+     35.881
+    ],
+    "rotation_xyzw": [
+     0.9209680754510441,
+     0.2739280225608758,
+     -0.07899700645363723,
+     -0.26559502198836255
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:09.788351Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        30,
+        280,
+        55,
+        305
+       ],
+       "kind": "car",
+       "p_same": 0.75,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car partially visible on left.",
+     "recorded_at": "2026-09-29T23:38:09.788351Z"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "frame_id": "frame-00032",
+   "photo": "e-7a59ec390b69f0e8",
+   "time": "2026-09-29T12:00:48.000000Z",
+   "t_s": 48.0,
+   "pose": {
+    "position_m": [
+     1.368,
+     37.614,
+     31.742
+    ],
+    "rotation_xyzw": [
+     0.5897588503681117,
+     0.6477108355585847,
+     -0.3566499096788783,
+     -0.3247399178039152
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:14.231097Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        305,
+        230,
+        335,
+        255
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road.",
+     "recorded_at": "2026-09-29T23:38:14.231097Z"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "frame_id": "frame-00033",
+   "photo": "e-70770e6148cc9c10",
+   "time": "2026-09-29T12:00:49.500000Z",
+   "t_s": 49.5,
+   "pose": {
+    "position_m": [
+     -14.586,
+     31.702,
+     29.664
+    ],
+    "rotation_xyzw": [
+     0.4386408520268535,
+     0.8665217078931144,
+     -0.2125129282078119,
+     -0.10757596393822637
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:18.647549Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        125,
+        310,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road.",
+     "recorded_at": "2026-09-29T23:38:18.647549Z"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "frame_id": "frame-00034",
+   "photo": "e-1e5a468f4899ac1e",
+   "time": "2026-09-29T12:00:51.000000Z",
+   "t_s": 51.0,
+   "pose": {
+    "position_m": [
+     -21.464,
+     17.159,
+     26.839
+    ],
+    "rotation_xyzw": [
+     -0.010099995960245554,
+     0.9712536062996112,
+     -0.23781990383544221,
+     0.002472998797040309
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:23.128906Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        370,
+        210,
+        405,
+        235
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road.",
+     "recorded_at": "2026-09-29T23:38:23.128906Z"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "frame_id": "frame-00035",
+   "photo": "e-8222c1edd1328a0e",
+   "time": "2026-09-29T12:00:52.500000Z",
+   "t_s": 52.5,
+   "pose": {
+    "position_m": [
+     -24.15,
+     11.121,
+     24.237
+    ],
+    "rotation_xyzw": [
+     0.3254360335255515,
+     0.9390610973200838,
+     -0.10460201075342661,
+     -0.03625000396368988
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:27.024620Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road view with no car visible.",
+     "recorded_at": "2026-09-29T23:38:27.024620Z"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "frame_id": "frame-00036",
+   "photo": "e-104174c87314d20c",
+   "time": "2026-09-29T12:00:54.000000Z",
+   "t_s": 54.0,
+   "pose": {
+    "position_m": [
+     -29.093,
+     3.896,
+     22.231
+    ],
+    "rotation_xyzw": [
+     0.030747001184017082,
+     0.8882540312320569,
+     -0.45804801632665687,
+     -0.015856000653849556
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:31.581563Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        305,
+        200,
+        335,
+        225
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible on road ahead.",
+     "recorded_at": "2026-09-29T23:38:31.581563Z"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "frame_id": "frame-00037",
+   "photo": "e-9a9aef18214bdf0a",
+   "time": "2026-09-29T12:00:55.500000Z",
+   "t_s": 55.5,
+   "pose": {
+    "position_m": [
+     -28.388,
+     -11.935,
+     19.064
+    ],
+    "rotation_xyzw": [
+     0.0029260003181479023,
+     0.9433660970164235,
+     -0.3317390340184673,
+     -0.0010290003033499944
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:36.089706Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        105,
+        315,
+        135
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "ref": "car-b729",
+       "handle": "car-b729",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible on road ahead.",
+     "recorded_at": "2026-09-29T23:38:36.089706Z"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "frame_id": "frame-00038",
+   "photo": "e-0bf1a246acf581de",
+   "time": "2026-09-29T12:00:57.000000Z",
+   "t_s": 57.0,
+   "pose": {
+    "position_m": [
+     -30.244,
+     -24.684,
+     16.52
+    ],
+    "rotation_xyzw": [
+     0.6519628716079279,
+     0.6968918623072019,
+     -0.2182059570139832,
+     -0.2041379594805606
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:40.046338Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Road view, car not visible.",
+     "recorded_at": "2026-09-29T23:38:40.046338Z"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "frame_id": "frame-00039",
+   "photo": "e-ef6994722cf7e8f6",
+   "time": "2026-09-29T12:00:58.500000Z",
+   "t_s": 58.5,
+   "pose": {
+    "position_m": [
+     -31.113,
+     -28.07,
+     20.959
+    ],
+    "rotation_xyzw": [
+     0.9043662937383281,
+     0.26554808617125053,
+     -0.09412003061076994,
+     -0.32054210390980903
+    ]
+   },
+   "recorded_at": "2026-09-29T23:38:44.082440Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Final frame: road view, car not visible.",
+     "recorded_at": "2026-09-29T23:38:44.082440Z"
+    }
+   ]
+  }
+ ],
+ "mission_evidence": "e-3b5f68c7f3158f6e"
+}

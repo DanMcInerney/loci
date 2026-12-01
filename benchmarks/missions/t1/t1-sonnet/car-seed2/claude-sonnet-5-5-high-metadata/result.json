@@ -1,0 +1,619 @@
+{
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "rung": "metadata",
+  "harness": "claude-code",
+  "manifest": "e2e/results/missions/t1-sonnet/car-seed2/feed/metadata.json",
+  "directory": "e2e/results/missions/t1-sonnet/car-seed2/claude-sonnet-5-5-high-metadata",
+  "frame_count": 40,
+  "requested_count": 40,
+  "manifest_sha256": "325be45cf640d0822a5e0834c30d4fcc53d0072e87f78c23af989526c676c8d3",
+  "processing_provenance": {},
+  "order": "bare",
+  "order_seed": 0,
+  "reply": "record",
+  "reply_sha256": "551009bd22838b0af03103411459d3309b2c1c4017cf2d74e7c4551da99c577e",
+  "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+  "loop": "plain",
+  "package": "e2e/results/missions/packages/car-seed2",
+  "budget_seconds": null,
+  "started_at": "2026-09-30T05:17:36.057960+00:00",
+  "ended_at": "2026-09-30T05:20:07.505686+00:00",
+  "started_monotonic": 1089475.7392192,
+  "ended_monotonic": 1089627.1869466,
+  "deadline_monotonic": null,
+  "duration_seconds": 151.4477273998782,
+  "completion_reason": "feed_exhausted",
+  "error": null,
+  "complete": true,
+  "comparable": true,
+  "session_id": "a10db7b7-ba76-4ab8-ad97-645208b05179",
+  "invocation_count": 1,
+  "single_sustained_turn": true,
+  "tool_calls": {
+    "mcp__loci__next_photo": 41,
+    "mcp__loci__claim": 40,
+    "mcp__loci__add": 1,
+    "StructuredOutput": 1
+  },
+  "usage": {
+    "tokens": {
+      "input_tokens": 86,
+      "cache_creation_input_tokens": 87559,
+      "cache_read_input_tokens": 2081098,
+      "output_tokens": 14717
+    },
+    "dollars": 0.9137975999999999
+  },
+  "usage_unknown": [],
+  "missing_features": [],
+  "transcript_parse_error": null,
+  "delivered": [
+    {
+      "event": "delivered",
+      "index": 0,
+      "photo": "e-05b8ae32a995375e",
+      "elapsed_seconds": 3.5605211998336017,
+      "recorded_at": "2026-09-30T05:17:39.597716Z"
+    },
+    {
+      "event": "delivered",
+      "index": 1,
+      "photo": "e-45e15478dff76293",
+      "elapsed_seconds": 7.953792199958116,
+      "recorded_at": "2026-09-30T05:17:44.000192Z"
+    },
+    {
+      "event": "delivered",
+      "index": 2,
+      "photo": "e-e813c0b376387941",
+      "elapsed_seconds": 11.132482299814,
+      "recorded_at": "2026-09-30T05:17:47.175953Z"
+    },
+    {
+      "event": "delivered",
+      "index": 3,
+      "photo": "e-3534846ca0dd85ef",
+      "elapsed_seconds": 14.609377999790013,
+      "recorded_at": "2026-09-30T05:17:50.646774Z"
+    },
+    {
+      "event": "delivered",
+      "index": 4,
+      "photo": "e-5b68dec38723bc57",
+      "elapsed_seconds": 18.30849549989216,
+      "recorded_at": "2026-09-30T05:17:54.352316Z"
+    },
+    {
+      "event": "delivered",
+      "index": 5,
+      "photo": "e-c474c214ca985161",
+      "elapsed_seconds": 20.905974899884313,
+      "recorded_at": "2026-09-30T05:17:56.947517Z"
+    },
+    {
+      "event": "delivered",
+      "index": 6,
+      "photo": "e-9fb8ef9e36397878",
+      "elapsed_seconds": 23.826519900001585,
+      "recorded_at": "2026-09-30T05:17:59.869672Z"
+    },
+    {
+      "event": "delivered",
+      "index": 7,
+      "photo": "e-863a93fbcf2e26f3",
+      "elapsed_seconds": 26.86576439999044,
+      "recorded_at": "2026-09-30T05:18:02.908418Z"
+    },
+    {
+      "event": "delivered",
+      "index": 8,
+      "photo": "e-09ee51e88aa27178",
+      "elapsed_seconds": 29.710850899806246,
+      "recorded_at": "2026-09-30T05:18:05.751669Z"
+    },
+    {
+      "event": "delivered",
+      "index": 9,
+      "photo": "e-1229952ee0e4110e",
+      "elapsed_seconds": 33.47317449981347,
+      "recorded_at": "2026-09-30T05:18:09.508358Z"
+    },
+    {
+      "event": "delivered",
+      "index": 10,
+      "photo": "e-65441d570379b0d4",
+      "elapsed_seconds": 36.795828899834305,
+      "recorded_at": "2026-09-30T05:18:12.829595Z"
+    },
+    {
+      "event": "delivered",
+      "index": 11,
+      "photo": "e-64644d250e7f54bc",
+      "elapsed_seconds": 39.477128699887544,
+      "recorded_at": "2026-09-30T05:18:15.514064Z"
+    },
+    {
+      "event": "delivered",
+      "index": 12,
+      "photo": "e-4f915f4f7a75312e",
+      "elapsed_seconds": 43.75283099990338,
+      "recorded_at": "2026-09-30T05:18:19.785669Z"
+    },
+    {
+      "event": "delivered",
+      "index": 13,
+      "photo": "e-bc9af898322ff09c",
+      "elapsed_seconds": 46.455792099935934,
+      "recorded_at": "2026-09-30T05:18:22.485996Z"
+    },
+    {
+      "event": "delivered",
+      "index": 14,
+      "photo": "e-fef63222aba0630d",
+      "elapsed_seconds": 50.06483479985036,
+      "recorded_at": "2026-09-30T05:18:26.101134Z"
+    },
+    {
+      "event": "delivered",
+      "index": 15,
+      "photo": "e-0b891473dcd97b5d",
+      "elapsed_seconds": 53.817628799937665,
+      "recorded_at": "2026-09-30T05:18:29.848035Z"
+    },
+    {
+      "event": "delivered",
+      "index": 16,
+      "photo": "e-663d96130253c107",
+      "elapsed_seconds": 57.57322589983232,
+      "recorded_at": "2026-09-30T05:18:33.603621Z"
+    },
+    {
+      "event": "delivered",
+      "index": 17,
+      "photo": "e-643de825f12e6e43",
+      "elapsed_seconds": 63.47524289996363,
+      "recorded_at": "2026-09-30T05:18:39.474297Z"
+    },
+    {
+      "event": "delivered",
+      "index": 18,
+      "photo": "e-4ded925700ec3acf",
+      "elapsed_seconds": 67.24697999982163,
+      "recorded_at": "2026-09-30T05:18:43.283038Z"
+    },
+    {
+      "event": "delivered",
+      "index": 19,
+      "photo": "e-4cf74a23e1b44da7",
+      "elapsed_seconds": 70.85473049990833,
+      "recorded_at": "2026-09-30T05:18:46.889549Z"
+    },
+    {
+      "event": "delivered",
+      "index": 20,
+      "photo": "e-81898aa4f4fbe526",
+      "elapsed_seconds": 74.24336709990166,
+      "recorded_at": "2026-09-30T05:18:50.270917Z"
+    },
+    {
+      "event": "delivered",
+      "index": 21,
+      "photo": "e-b64a98d8fa3aad02",
+      "elapsed_seconds": 77.68902349984273,
+      "recorded_at": "2026-09-30T05:18:53.717407Z"
+    },
+    {
+      "event": "delivered",
+      "index": 22,
+      "photo": "e-d5584b04eccd948e",
+      "elapsed_seconds": 81.01047419989482,
+      "recorded_at": "2026-09-30T05:18:57.040748Z"
+    },
+    {
+      "event": "delivered",
+      "index": 23,
+      "photo": "e-39de44fbec43bbf0",
+      "elapsed_seconds": 84.44960469985381,
+      "recorded_at": "2026-09-30T05:19:00.483185Z"
+    },
+    {
+      "event": "delivered",
+      "index": 24,
+      "photo": "e-2d9d17160edb3245",
+      "elapsed_seconds": 88.51138429995626,
+      "recorded_at": "2026-09-30T05:19:04.542837Z"
+    },
+    {
+      "event": "delivered",
+      "index": 25,
+      "photo": "e-aba066532d303659",
+      "elapsed_seconds": 92.53507340000942,
+      "recorded_at": "2026-09-30T05:19:08.563238Z"
+    },
+    {
+      "event": "delivered",
+      "index": 26,
+      "photo": "e-d4e9670f1cfc4a14",
+      "elapsed_seconds": 98.03836070001125,
+      "recorded_at": "2026-09-30T05:19:14.068186Z"
+    },
+    {
+      "event": "delivered",
+      "index": 27,
+      "photo": "e-0a099294247120bb",
+      "elapsed_seconds": 101.0426002999302,
+      "recorded_at": "2026-09-30T05:19:17.073274Z"
+    },
+    {
+      "event": "delivered",
+      "index": 28,
+      "photo": "e-883a55640b857332",
+      "elapsed_seconds": 104.38493949989788,
+      "recorded_at": "2026-09-30T05:19:20.416402Z"
+    },
+    {
+      "event": "delivered",
+      "index": 29,
+      "photo": "e-fdb8861895992159",
+      "elapsed_seconds": 107.50426399987191,
+      "recorded_at": "2026-09-30T05:19:23.534876Z"
+    },
+    {
+      "event": "delivered",
+      "index": 30,
+      "photo": "e-a0d923d42c90981c",
+      "elapsed_seconds": 110.78511549998075,
+      "recorded_at": "2026-09-30T05:19:26.813494Z"
+    },
+    {
+      "event": "delivered",
+      "index": 31,
+      "photo": "e-b4680e0fb670b939",
+      "elapsed_seconds": 114.55362149979919,
+      "recorded_at": "2026-09-30T05:19:30.579868Z"
+    },
+    {
+      "event": "delivered",
+      "index": 32,
+      "photo": "e-45700ee9b7bc65c9",
+      "elapsed_seconds": 117.32830359996296,
+      "recorded_at": "2026-09-30T05:19:33.359182Z"
+    },
+    {
+      "event": "delivered",
+      "index": 33,
+      "photo": "e-9f88621c484ed032",
+      "elapsed_seconds": 120.4592999999877,
+      "recorded_at": "2026-09-30T05:19:36.484002Z"
+    },
+    {
+      "event": "delivered",
+      "index": 34,
+      "photo": "e-24b1fbeb5db370e0",
+      "elapsed_seconds": 123.70042349980213,
+      "recorded_at": "2026-09-30T05:19:39.726081Z"
+    },
+    {
+      "event": "delivered",
+      "index": 35,
+      "photo": "e-ca79ebd130c9581d",
+      "elapsed_seconds": 127.50612309994176,
+      "recorded_at": "2026-09-30T05:19:43.536212Z"
+    },
+    {
+      "event": "delivered",
+      "index": 36,
+      "photo": "e-232609e3ded73ef0",
+      "elapsed_seconds": 130.9750762998592,
+      "recorded_at": "2026-09-30T05:19:47.003420Z"
+    },
+    {
+      "event": "delivered",
+      "index": 37,
+      "photo": "e-d6d935afd07d808b",
+      "elapsed_seconds": 134.46309789991938,
+      "recorded_at": "2026-09-30T05:19:50.489859Z"
+    },
+    {
+      "event": "delivered",
+      "index": 38,
+      "photo": "e-a267af5432d54a5b",
+      "elapsed_seconds": 137.37181389983743,
+      "recorded_at": "2026-09-30T05:19:53.396922Z"
+    },
+    {
+      "event": "delivered",
+      "index": 39,
+      "photo": "e-41fce8cd9f6d0bd0",
+      "elapsed_seconds": 141.79543809988536,
+      "recorded_at": "2026-09-30T05:19:57.818458Z"
+    }
+  ],
+  "completed": [
+    {
+      "event": "completed",
+      "index": 0,
+      "photo": "e-05b8ae32a995375e",
+      "elapsed_seconds": 7.91346549987793,
+      "recorded_at": "2026-09-30T05:17:42.539394Z"
+    },
+    {
+      "event": "completed",
+      "index": 1,
+      "photo": "e-45e15478dff76293",
+      "elapsed_seconds": 11.093822499969974,
+      "recorded_at": "2026-09-30T05:17:46.971615Z"
+    },
+    {
+      "event": "completed",
+      "index": 2,
+      "photo": "e-e813c0b376387941",
+      "elapsed_seconds": 14.540422899881378,
+      "recorded_at": "2026-09-30T05:17:50.524539Z"
+    },
+    {
+      "event": "completed",
+      "index": 3,
+      "photo": "e-3534846ca0dd85ef",
+      "elapsed_seconds": 18.267784499796107,
+      "recorded_at": "2026-09-30T05:17:54.141406Z"
+    },
+    {
+      "event": "completed",
+      "index": 4,
+      "photo": "e-5b68dec38723bc57",
+      "elapsed_seconds": 20.86223590001464,
+      "recorded_at": "2026-09-30T05:17:56.700641Z"
+    },
+    {
+      "event": "completed",
+      "index": 5,
+      "photo": "e-c474c214ca985161",
+      "elapsed_seconds": 23.77746619982645,
+      "recorded_at": "2026-09-30T05:17:59.641332Z"
+    },
+    {
+      "event": "completed",
+      "index": 6,
+      "photo": "e-9fb8ef9e36397878",
+      "elapsed_seconds": 26.81781129981391,
+      "recorded_at": "2026-09-30T05:18:02.653568Z"
+    },
+    {
+      "event": "completed",
+      "index": 7,
+      "photo": "e-863a93fbcf2e26f3",
+      "elapsed_seconds": 29.66065589990467,
+      "recorded_at": "2026-09-30T05:18:05.496085Z"
+    },
+    {
+      "event": "completed",
+      "index": 8,
+      "photo": "e-09ee51e88aa27178",
+      "elapsed_seconds": 33.39055539993569,
+      "recorded_at": "2026-09-30T05:18:09.401533Z"
+    },
+    {
+      "event": "completed",
+      "index": 9,
+      "photo": "e-1229952ee0e4110e",
+      "elapsed_seconds": 36.727558200014755,
+      "recorded_at": "2026-09-30T05:18:12.574955Z"
+    },
+    {
+      "event": "completed",
+      "index": 10,
+      "photo": "e-65441d570379b0d4",
+      "elapsed_seconds": 39.41797529999167,
+      "recorded_at": "2026-09-30T05:18:15.246704Z"
+    },
+    {
+      "event": "completed",
+      "index": 11,
+      "photo": "e-64644d250e7f54bc",
+      "elapsed_seconds": 43.6757679998409,
+      "recorded_at": "2026-09-30T05:18:19.634328Z"
+    },
+    {
+      "event": "completed",
+      "index": 12,
+      "photo": "e-4f915f4f7a75312e",
+      "elapsed_seconds": 46.35597209981643,
+      "recorded_at": "2026-09-30T05:18:22.201222Z"
+    },
+    {
+      "event": "completed",
+      "index": 13,
+      "photo": "e-bc9af898322ff09c",
+      "elapsed_seconds": 49.99282689997926,
+      "recorded_at": "2026-09-30T05:18:25.869927Z"
+    },
+    {
+      "event": "completed",
+      "index": 14,
+      "photo": "e-fef63222aba0630d",
+      "elapsed_seconds": 53.70273509994149,
+      "recorded_at": "2026-09-30T05:18:29.580300Z"
+    },
+    {
+      "event": "completed",
+      "index": 15,
+      "photo": "e-0b891473dcd97b5d",
+      "elapsed_seconds": 57.48794149979949,
+      "recorded_at": "2026-09-30T05:18:33.329015Z"
+    },
+    {
+      "event": "completed",
+      "index": 16,
+      "photo": "e-663d96130253c107",
+      "elapsed_seconds": 63.36968239978887,
+      "recorded_at": "2026-09-30T05:18:39.265992Z"
+    },
+    {
+      "event": "completed",
+      "index": 17,
+      "photo": "e-643de825f12e6e43",
+      "elapsed_seconds": 67.17185229994357,
+      "recorded_at": "2026-09-30T05:18:43.019203Z"
+    },
+    {
+      "event": "completed",
+      "index": 18,
+      "photo": "e-4ded925700ec3acf",
+      "elapsed_seconds": 70.7708436998073,
+      "recorded_at": "2026-09-30T05:18:46.763252Z"
+    },
+    {
+      "event": "completed",
+      "index": 19,
+      "photo": "e-4cf74a23e1b44da7",
+      "elapsed_seconds": 74.1264146999456,
+      "recorded_at": "2026-09-30T05:18:50.056066Z"
+    },
+    {
+      "event": "completed",
+      "index": 20,
+      "photo": "e-81898aa4f4fbe526",
+      "elapsed_seconds": 77.59239939996041,
+      "recorded_at": "2026-09-30T05:18:53.453230Z"
+    },
+    {
+      "event": "completed",
+      "index": 21,
+      "photo": "e-b64a98d8fa3aad02",
+      "elapsed_seconds": 80.92350579984486,
+      "recorded_at": "2026-09-30T05:18:56.765957Z"
+    },
+    {
+      "event": "completed",
+      "index": 22,
+      "photo": "e-d5584b04eccd948e",
+      "elapsed_seconds": 84.3697172999382,
+      "recorded_at": "2026-09-30T05:19:00.252535Z"
+    },
+    {
+      "event": "completed",
+      "index": 23,
+      "photo": "e-39de44fbec43bbf0",
+      "elapsed_seconds": 88.40970720001496,
+      "recorded_at": "2026-09-30T05:19:04.270475Z"
+    },
+    {
+      "event": "completed",
+      "index": 24,
+      "photo": "e-2d9d17160edb3245",
+      "elapsed_seconds": 92.43523109983653,
+      "recorded_at": "2026-09-30T05:19:08.287268Z"
+    },
+    {
+      "event": "completed",
+      "index": 25,
+      "photo": "e-aba066532d303659",
+      "elapsed_seconds": 97.93304279982112,
+      "recorded_at": "2026-09-30T05:19:13.791018Z"
+    },
+    {
+      "event": "completed",
+      "index": 26,
+      "photo": "e-d4e9670f1cfc4a14",
+      "elapsed_seconds": 100.937632399844,
+      "recorded_at": "2026-09-30T05:19:16.866632Z"
+    },
+    {
+      "event": "completed",
+      "index": 27,
+      "photo": "e-0a099294247120bb",
+      "elapsed_seconds": 104.28515469981357,
+      "recorded_at": "2026-09-30T05:19:20.191807Z"
+    },
+    {
+      "event": "completed",
+      "index": 28,
+      "photo": "e-883a55640b857332",
+      "elapsed_seconds": 107.40447760000825,
+      "recorded_at": "2026-09-30T05:19:23.275253Z"
+    },
+    {
+      "event": "completed",
+      "index": 29,
+      "photo": "e-fdb8861895992159",
+      "elapsed_seconds": 110.67048209998757,
+      "recorded_at": "2026-09-30T05:19:26.547182Z"
+    },
+    {
+      "event": "completed",
+      "index": 30,
+      "photo": "e-a0d923d42c90981c",
+      "elapsed_seconds": 114.43872239999473,
+      "recorded_at": "2026-09-30T05:19:30.326160Z"
+    },
+    {
+      "event": "completed",
+      "index": 31,
+      "photo": "e-b4680e0fb670b939",
+      "elapsed_seconds": 117.22043189988472,
+      "recorded_at": "2026-09-30T05:19:33.114098Z"
+    },
+    {
+      "event": "completed",
+      "index": 32,
+      "photo": "e-45700ee9b7bc65c9",
+      "elapsed_seconds": 120.34536019992083,
+      "recorded_at": "2026-09-30T05:19:36.277470Z"
+    },
+    {
+      "event": "completed",
+      "index": 33,
+      "photo": "e-9f88621c484ed032",
+      "elapsed_seconds": 123.58535209996626,
+      "recorded_at": "2026-09-30T05:19:39.477311Z"
+    },
+    {
+      "event": "completed",
+      "index": 34,
+      "photo": "e-24b1fbeb5db370e0",
+      "elapsed_seconds": 127.3990120999515,
+      "recorded_at": "2026-09-30T05:19:43.267535Z"
+    },
+    {
+      "event": "completed",
+      "index": 35,
+      "photo": "e-ca79ebd130c9581d",
+      "elapsed_seconds": 130.8534386998508,
+      "recorded_at": "2026-09-30T05:19:46.779507Z"
+    },
+    {
+      "event": "completed",
+      "index": 36,
+      "photo": "e-232609e3ded73ef0",
+      "elapsed_seconds": 134.3560544999782,
+      "recorded_at": "2026-09-30T05:19:50.226729Z"
+    },
+    {
+      "event": "completed",
+      "index": 37,
+      "photo": "e-d6d935afd07d808b",
+      "elapsed_seconds": 137.2554347999394,
+      "recorded_at": "2026-09-30T05:19:53.126246Z"
+    },
+    {
+      "event": "completed",
+      "index": 38,
+      "photo": "e-a267af5432d54a5b",
+      "elapsed_seconds": 141.67825719993562,
+      "recorded_at": "2026-09-30T05:19:57.531432Z"
+    },
+    {
+      "event": "completed",
+      "index": 39,
+      "photo": "e-41fce8cd9f6d0bd0",
+      "elapsed_seconds": 149.30490609980188,
+      "recorded_at": "2026-09-30T05:20:05.046527Z"
+    }
+  ],
+  "delivered_count": 40,
+  "completed_count": 40,
+  "event_log_errors": [],
+  "tape": "e2e/results/missions/t1-sonnet/car-seed2/claude-sonnet-5-5-high-metadata/tape.json"
+}

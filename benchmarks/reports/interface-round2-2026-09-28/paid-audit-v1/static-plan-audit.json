@@ -1,0 +1,39 @@
+{
+  "status": "static_pass_pending_live_audit",
+  "plans": [
+    {
+      "name": "r1a-v1",
+      "sha256": "7b62265a765bfa7473dead33577e87fc5000a1b30a6c052b5592d5ccde3bcef6",
+      "verified": true,
+      "cap": 400000,
+      "sessions_or_batches": 3
+    },
+    {
+      "name": "r2-w1-v1",
+      "sha256": "cbc1881bbc8a1052504aa2701ad1f9010940b64569edb550e28017816f96dfaf",
+      "verified": true,
+      "cap": 600000,
+      "sessions_or_batches": 36
+    },
+    {
+      "name": "r3-v1",
+      "sha256": "9dd71f426378cde4d8cbec8f310b5a92169025c21db565d367979e0eb7766326",
+      "verified": true,
+      "cap": 300000,
+      "sessions_or_batches": 32
+    },
+    {
+      "name": "r6-v1",
+      "sha256": "09cb54d1e94edbbd90144d803f63fbad2d72efbffa382f6a85327265b574bfed",
+      "verified": true,
+      "cap": 500000,
+      "sessions_or_batches": 12
+    }
+  ],
+  "limitations": [
+    "Native apply_patch absence cannot be configured; read-only sandbox plus never approval reject mutation.",
+    "Configuration intent and tested boundaries are not a substitute for inspecting actual native calls.",
+    "No exact provider image-token attribution is inferred from image event encoding.",
+    "All threshold and model results remain pending actual completed native output."
+  ]
+}

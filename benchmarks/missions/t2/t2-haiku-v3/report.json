@@ -1,0 +1,7396 @@
+{
+ "level": 0.9,
+ "samples": 10000,
+ "margin": 0.03,
+ "calls": 547,
+ "summary": [
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "count",
+   "frames": 5,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.004704999999999999,
+    "low": 0.0044426000000000005,
+    "high": 0.0049819999999999994,
+    "n": 5,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 1893.0,
+    "low": 1892.2,
+    "high": 1893.8,
+    "n": 5,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 562.4,
+    "low": 510.0,
+    "high": 617.6,
+    "n": 5,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 6.873967320006341,
+    "low": 6.339763320051134,
+    "high": 7.402814700035378,
+    "n": 5,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "ground_distance_now",
+   "frames": 1,
+   "score": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005698,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 1913.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 757.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 8.45294740004465,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "heading",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.00562525,
+    "low": 0.0052815,
+    "high": 0.005969,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 1949.0,
+    "low": 1948.5,
+    "high": 1949.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 735.25,
+    "low": 666.5,
+    "high": 804.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 8.721704150084406,
+    "low": 8.003114200080745,
+    "high": 9.440294100088067,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "last_seen",
+   "frames": 2,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005298499999999999,
+    "low": 0.005049,
+    "high": 0.005548,
+    "n": 2,
+    "scenes": 2
+   },
+   "input_tokens": {
+    "mean": 1903.5,
+    "low": 1903.0,
+    "high": 1904.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "output_tokens": {
+    "mean": 679.0,
+    "low": 629.0,
+    "high": 729.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "seconds": {
+    "mean": 8.293906399980187,
+    "low": 7.892253499943763,
+    "high": 8.695559300016612,
+    "n": 2,
+    "scenes": 2
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "looked_back",
+   "frames": 2,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005792,
+    "low": 0.005463,
+    "high": 0.006121,
+    "n": 2,
+    "scenes": 2
+   },
+   "input_tokens": {
+    "mean": 1917.0,
+    "low": 1916.0,
+    "high": 1918.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "output_tokens": {
+    "mean": 775.0,
+    "low": 709.0,
+    "high": 841.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "seconds": {
+    "mean": 8.394782999996096,
+    "low": 8.320600799983367,
+    "high": 8.468965200008824,
+    "n": 2,
+    "scenes": 2
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "speed",
+   "frames": 6,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 6,
+    "scenes": 6
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 6,
+    "scenes": 6
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 6,
+    "scenes": 6
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 6,
+    "scenes": 6
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005139166666666666,
+    "low": 0.004937333333333333,
+    "high": 0.005389333333333334,
+    "n": 6,
+    "scenes": 6
+   },
+   "input_tokens": {
+    "mean": 1900.8333333333333,
+    "low": 1900.1666666666667,
+    "high": 1901.5,
+    "n": 6,
+    "scenes": 6
+   },
+   "output_tokens": {
+    "mean": 647.6666666666666,
+    "low": 607.3333333333334,
+    "high": 697.6666666666666,
+    "n": 6,
+    "scenes": 6
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 6,
+    "scenes": 6
+   },
+   "seconds": {
+    "mean": 7.9676034166865675,
+    "low": 7.562106750051801,
+    "high": 8.412230666688023,
+    "n": 6,
+    "scenes": 6
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.49090909090909096,
+    "low": 0.25,
+    "high": 0.78,
+    "n": 11,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.45454545454545453,
+    "low": 0.2,
+    "high": 0.7272727272727273,
+    "n": 11,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.45454545454545453,
+    "low": 0.2,
+    "high": 0.7272727272727273,
+    "n": 11,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.03570818181818182,
+    "low": 0.02306795045454545,
+    "high": 0.04921423499999999,
+    "n": 11,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 10058.363636363636,
+    "low": 7190.8,
+    "high": 12675.11923076923,
+    "n": 11,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3262.090909090909,
+    "low": 1746.7488636363637,
+    "high": 5087.636363636364,
+    "n": 11,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 32.13426900911145,
+    "low": 17.417279405015197,
+    "high": 50.01666579092853,
+    "n": 11,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "ground_distance_now",
+   "frames": 10,
+   "score": {
+    "mean": 0.19,
+    "low": 0.04,
+    "high": 0.38,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.3,
+    "low": 0.1,
+    "high": 0.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0818198,
+    "low": 0.070264465,
+    "high": 0.093814335,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 8229.9,
+    "low": 6296.0,
+    "high": 10309.41,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 13074.0,
+    "low": 11004.185000000001,
+    "high": 15080.445,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 112.67267532004044,
+    "low": 94.42674509406439,
+    "high": 130.8778044000268,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "heading",
+   "frames": 9,
+   "score": {
+    "mean": 0.3333333333333333,
+    "low": 0.1111111111111111,
+    "high": 0.5555555555555556,
+    "n": 9,
+    "scenes": 9
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.2222222222222222,
+    "low": 0.0,
+    "high": 0.4444444444444444,
+    "n": 9,
+    "scenes": 9
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.035873666666666665,
+    "low": 0.029797111111111114,
+    "high": 0.043118,
+    "n": 9,
+    "scenes": 9
+   },
+   "input_tokens": {
+    "mean": 6133.888888888889,
+    "low": 4877.555555555556,
+    "high": 7633.666666666667,
+    "n": 9,
+    "scenes": 9
+   },
+   "output_tokens": {
+    "mean": 4890.888888888889,
+    "low": 3885.2666666666664,
+    "high": 5965.3611111111095,
+    "n": 9,
+    "scenes": 9
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "seconds": {
+    "mean": 45.07310907778123,
+    "low": 37.82512178555803,
+    "high": 52.65641132334971,
+    "n": 9,
+    "scenes": 9
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "last_seen",
+   "frames": 10,
+   "score": {
+    "mean": 0.8,
+    "low": 0.6,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.8,
+    "low": 0.6,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.026482699999999998,
+    "low": 0.02080879,
+    "high": 0.03216561,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 10083.6,
+    "low": 7568.485,
+    "high": 12599.705,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 1265.1,
+    "low": 1124.4,
+    "high": 1420.6149999999998,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 12.558009909954853,
+    "low": 11.361841822438874,
+    "high": 13.814019387972074,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "looked_back",
+   "frames": 10,
+   "score": {
+    "mean": 0.7,
+    "low": 0.5,
+    "high": 0.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0350767,
+    "low": 0.028671055,
+    "high": 0.04193497,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 9913.6,
+    "low": 7651.3,
+    "high": 12282.8,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3051.9,
+    "low": 2336.055,
+    "high": 3799.405,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 29.681147149926982,
+    "low": 22.828761903925333,
+    "high": 36.99736136993044,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "speed",
+   "frames": 10,
+   "score": {
+    "mean": 0.4800000000000001,
+    "low": 0.26,
+    "high": 0.7,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.5,
+    "low": 0.2,
+    "high": 0.8,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0737572,
+    "low": 0.06182663500000001,
+    "high": 0.0858807,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 12996.1,
+    "low": 9824.095000000001,
+    "high": 15548.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 9704.0,
+    "low": 7667.795,
+    "high": 12211.574999999997,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 83.8195499500027,
+    "low": 67.76545213946025,
+    "high": 104.30028389595914,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.4090909090909091,
+    "low": 0.18181818181818182,
+    "high": 0.6818181818181818,
+    "n": 11,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.4,
+    "low": 0.16666666666666666,
+    "high": 0.6666666666666666,
+    "n": 10,
+    "scenes": 9
+   },
+   "confidently_wrong": {
+    "mean": 0.5454545454545454,
+    "low": 0.2727272727272727,
+    "high": 0.8,
+    "n": 11,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 0.9090909090909091,
+    "low": 0.7272727272727273,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 15.545454545454545,
+    "low": 10.748863636363634,
+    "high": 19.818181818181817,
+    "n": 11,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.08857281818181817,
+    "low": 0.06802594727272727,
+    "high": 0.10987117416666667,
+    "n": 11,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 161313.63636363635,
+    "low": 106286.15,
+    "high": 215874.22916666666,
+    "n": 11,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 4262.818181818182,
+    "low": 3066.475,
+    "high": 5660.32409090909,
+    "n": 11,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 16.454545454545453,
+    "low": 12.0,
+    "high": 20.454545454545453,
+    "n": 11,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 51.904540918174796,
+    "low": 38.310334139992484,
+    "high": 67.30739609042764,
+    "n": 11,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "ground_distance_now",
+   "frames": 10,
+   "score": {
+    "mean": 0.12,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "confidently_wrong": {
+    "mean": 0.8,
+    "low": 0.6,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 6.3,
+    "low": 3.9,
+    "high": 9.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.0418055,
+    "low": 0.0318783,
+    "high": 0.052563405,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 45168.3,
+    "low": 21958.765,
+    "high": 73786.88499999995,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3083.1,
+    "low": 2333.6699999999996,
+    "high": 3903.1,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 8.0,
+    "low": 5.9,
+    "high": 10.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 33.318759559956376,
+    "low": 25.12100159445312,
+    "high": 42.30593400188139,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "heading",
+   "frames": 9,
+   "score": {
+    "mean": 0.5555555555555556,
+    "low": 0.3333333333333333,
+    "high": 0.7777777777777778,
+    "n": 9,
+    "scenes": 9
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.4444444444444444,
+    "low": 0.2222222222222222,
+    "high": 0.6666666666666666,
+    "n": 9,
+    "scenes": 9
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "loci_calls": {
+    "mean": 7.555555555555555,
+    "low": 6.333333333333333,
+    "high": 8.777777777777779,
+    "n": 9,
+    "scenes": 9
+   },
+   "dollars": {
+    "mean": 0.061241333333333335,
+    "low": 0.04172655555555556,
+    "high": 0.08801611111111111,
+    "n": 9,
+    "scenes": 9
+   },
+   "input_tokens": {
+    "mean": 43989.88888888889,
+    "low": 29338.61111111111,
+    "high": 62618.58333333332,
+    "n": 9,
+    "scenes": 9
+   },
+   "output_tokens": {
+    "mean": 5437.444444444444,
+    "low": 3005.4444444444443,
+    "high": 8879.222222222223,
+    "n": 9,
+    "scenes": 9
+   },
+   "turns": {
+    "mean": 9.555555555555555,
+    "low": 8.333333333333334,
+    "high": 10.777777777777779,
+    "n": 9,
+    "scenes": 9
+   },
+   "seconds": {
+    "mean": 56.323443566630075,
+    "low": 32.82772796052482,
+    "high": 89.31267217104451,
+    "n": 9,
+    "scenes": 9
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "last_seen",
+   "frames": 10,
+   "score": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 4.0,
+    "low": 3.6,
+    "high": 4.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.027510900000000005,
+    "low": 0.024425825,
+    "high": 0.03131359999999999,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 19202.5,
+    "low": 16220.45,
+    "high": 22888.129999999997,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 1776.7,
+    "low": 1479.49,
+    "high": 2118.81,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 6.0,
+    "low": 5.6,
+    "high": 6.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 19.547532129939647,
+    "low": 16.823986939946188,
+    "high": 22.52626605497906,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "looked_back",
+   "frames": 10,
+   "score": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 7.7,
+    "low": 6.2,
+    "high": 9.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.041998100000000003,
+    "low": 0.035881155,
+    "high": 0.048350865,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 35732.6,
+    "low": 28081.3,
+    "high": 44088.88,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 2698.9,
+    "low": 2051.5,
+    "high": 3408.015,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 9.7,
+    "low": 8.2,
+    "high": 11.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 30.67145688007586,
+    "low": 24.069808828099628,
+    "high": 37.90177447756287,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "speed",
+   "frames": 10,
+   "score": {
+    "mean": 0.48,
+    "low": 0.27,
+    "high": 0.6900000000000001,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.7,
+    "low": 0.5,
+    "high": 0.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 5.1,
+    "low": 3.5,
+    "high": 7.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.032516699999999996,
+    "low": 0.026143734999999994,
+    "high": 0.0396186,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 30808.6,
+    "low": 19381.32,
+    "high": 45653.045,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 1668.9,
+    "low": 1284.8,
+    "high": 2112.705,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 7.1,
+    "low": 5.5,
+    "high": 9.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 20.666089779976755,
+    "low": 16.340821604464434,
+    "high": 25.854035091981054,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.45454545454545453,
+    "low": 0.2,
+    "high": 0.7272727272727273,
+    "n": 11,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.5,
+    "low": 0.2222222222222222,
+    "high": 0.7777777777777778,
+    "n": 10,
+    "scenes": 9
+   },
+   "confidently_wrong": {
+    "mean": 0.45454545454545453,
+    "low": 0.2,
+    "high": 0.7272727272727273,
+    "n": 11,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 0.9090909090909091,
+    "low": 0.7272727272727273,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 13.818181818181818,
+    "low": 9.909090909090908,
+    "high": 18.545454545454547,
+    "n": 11,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.07359145454545454,
+    "low": 0.0552417,
+    "high": 0.09127492909090909,
+    "n": 11,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 118534.45454545454,
+    "low": 70718.98,
+    "high": 164757.35494505495,
+    "n": 11,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3605.4545454545455,
+    "low": 2746.2486363636363,
+    "high": 4658.706666666666,
+    "n": 11,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 13.727272727272727,
+    "low": 11.5,
+    "high": 15.727272727272727,
+    "n": 11,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 42.517536945450544,
+    "low": 32.98609921871981,
+    "high": 53.39725772731789,
+    "n": 11,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "ground_distance_now",
+   "frames": 10,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "confidently_wrong": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 6.8,
+    "low": 4.0,
+    "high": 11.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.0468147,
+    "low": 0.036483895,
+    "high": 0.060322799999999996,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 44590.3,
+    "low": 20866.855,
+    "high": 85760.07499999997,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3378.9,
+    "low": 2593.765,
+    "high": 4196.6,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 7.6,
+    "low": 6.0,
+    "high": 9.6,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 36.302429460012355,
+    "low": 27.52569319199305,
+    "high": 45.91864340604748,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "heading",
+   "frames": 9,
+   "score": {
+    "mean": 0.7777777777777778,
+    "low": 0.5555555555555556,
+    "high": 1.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.1111111111111111,
+    "low": 0.0,
+    "high": 0.3333333333333333,
+    "n": 9,
+    "scenes": 9
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "loci_calls": {
+    "mean": 7.222222222222222,
+    "low": 6.111111111111111,
+    "high": 8.555555555555555,
+    "n": 9,
+    "scenes": 9
+   },
+   "dollars": {
+    "mean": 0.05237044444444444,
+    "low": 0.03546844444444444,
+    "high": 0.07165280555555553,
+    "n": 9,
+    "scenes": 9
+   },
+   "input_tokens": {
+    "mean": 37243.11111111111,
+    "low": 27424.588888888888,
+    "high": 48620.67777777776,
+    "n": 9,
+    "scenes": 9
+   },
+   "output_tokens": {
+    "mean": 4290.555555555556,
+    "low": 2051.222222222222,
+    "high": 6872.444444444444,
+    "n": 9,
+    "scenes": 9
+   },
+   "turns": {
+    "mean": 9.222222222222221,
+    "low": 8.11111111111111,
+    "high": 10.555555555555555,
+    "n": 9,
+    "scenes": 9
+   },
+   "seconds": {
+    "mean": 44.89169659998475,
+    "low": 23.566927302798195,
+    "high": 68.0111306777431,
+    "n": 9,
+    "scenes": 9
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "last_seen",
+   "frames": 10,
+   "score": {
+    "mean": 0.8,
+    "low": 0.6,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.8,
+    "low": 0.6,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.4,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 4.9,
+    "low": 3.3,
+    "high": 7.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.028515699999999998,
+    "low": 0.024350735,
+    "high": 0.034084285,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 23032.7,
+    "low": 14321.385,
+    "high": 35950.885,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 1598.7,
+    "low": 1339.7949999999998,
+    "high": 1935.8049999999998,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 6.9,
+    "low": 5.3,
+    "high": 9.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 18.24130289000459,
+    "low": 15.425437663517659,
+    "high": 22.096901038980576,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "looked_back",
+   "frames": 10,
+   "score": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 7.4,
+    "low": 6.0,
+    "high": 8.8,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.040141600000000006,
+    "low": 0.0316386,
+    "high": 0.04863572,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 36828.9,
+    "low": 26072.364999999998,
+    "high": 48377.75999999999,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 2661.9,
+    "low": 2012.8,
+    "high": 3303.8050000000003,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 9.4,
+    "low": 8.0,
+    "high": 10.8,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 30.799395179981367,
+    "low": 23.67353067700751,
+    "high": 37.96977441948606,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "speed",
+   "frames": 10,
+   "score": {
+    "mean": 0.38999999999999996,
+    "low": 0.2,
+    "high": 0.59,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.7,
+    "low": 0.5,
+    "high": 0.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.3,
+    "low": 0.1,
+    "high": 0.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": 6.5,
+    "low": 4.1,
+    "high": 9.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "dollars": {
+    "mean": 0.0367602,
+    "low": 0.026893675000000002,
+    "high": 0.04973378,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 43909.2,
+    "low": 20613.784999999996,
+    "high": 79685.45,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 2039.0,
+    "low": 1507.29,
+    "high": 2703.3349999999996,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 8.5,
+    "low": 6.1,
+    "high": 11.5,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 24.331775719998404,
+    "low": 18.110552611977326,
+    "high": 32.535526871993206,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.36363636363636365,
+    "low": 0.14285714285714285,
+    "high": 0.6363636363636364,
+    "n": 11,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.36363636363636365,
+    "low": 0.14285714285714285,
+    "high": 0.6363636363636364,
+    "n": 11,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.6363636363636364,
+    "low": 0.36363636363636365,
+    "high": 0.8571428571428571,
+    "n": 11,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.02810836363636364,
+    "low": 0.017359355000000003,
+    "high": 0.04084569416666666,
+    "n": 11,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 6191.909090909091,
+    "low": 4659.755,
+    "high": 7760.877272727271,
+    "n": 11,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 3395.181818181818,
+    "low": 1594.228409090909,
+    "high": 5537.639545454545,
+    "n": 11,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 11,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 31.889265609058466,
+    "low": 16.25531403939453,
+    "high": 50.68315246465591,
+    "n": 11,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "ground_distance_now",
+   "frames": 10,
+   "score": {
+    "mean": 0.13,
+    "low": 0.01,
+    "high": 0.32,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.7,
+    "low": 0.5,
+    "high": 0.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.09894549999999999,
+    "low": 0.082719295,
+    "high": 0.11625096999999995,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 5081.1,
+    "low": 4234.775000000001,
+    "high": 6001.249999999999,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 18045.2,
+    "low": 14818.88,
+    "high": 21496.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 154.37282237997277,
+    "low": 125.78042323249741,
+    "high": 184.72189256392414,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "heading",
+   "frames": 9,
+   "score": {
+    "mean": 0.3333333333333333,
+    "low": 0.1111111111111111,
+    "high": 0.5555555555555556,
+    "n": 9,
+    "scenes": 9
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.3333333333333333,
+    "low": 0.1111111111111111,
+    "high": 0.5555555555555556,
+    "n": 9,
+    "scenes": 9
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.04058311111111111,
+    "low": 0.032028383333333334,
+    "high": 0.05009569444444445,
+    "n": 9,
+    "scenes": 9
+   },
+   "input_tokens": {
+    "mean": 4164.444444444444,
+    "low": 3605.0,
+    "high": 4877.666666666667,
+    "n": 9,
+    "scenes": 9
+   },
+   "output_tokens": {
+    "mean": 6924.888888888889,
+    "low": 5043.0055555555555,
+    "high": 9036.333333333334,
+    "n": 9,
+    "scenes": 9
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 9,
+    "scenes": 9
+   },
+   "seconds": {
+    "mean": 61.0910490889154,
+    "low": 45.28103627664581,
+    "high": 78.59081426280963,
+    "n": 9,
+    "scenes": 9
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "last_seen",
+   "frames": 10,
+   "score": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.9,
+    "low": 0.7,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "confidently_wrong": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.017009000000000003,
+    "low": 0.013252695,
+    "high": 0.020850945,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 5986.9,
+    "low": 4772.384999999999,
+    "high": 7283.1050000000005,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 1225.7,
+    "low": 1070.89,
+    "high": 1389.2,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 11.13642047997564,
+    "low": 9.949615830020047,
+    "high": 12.380125087482156,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "looked_back",
+   "frames": 10,
+   "score": {
+    "mean": 0.7,
+    "low": 0.5,
+    "high": 0.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0632129,
+    "low": 0.0517276,
+    "high": 0.07421135000000001,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 5991.3,
+    "low": 4857.105,
+    "high": 7221.449999999999,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 10386.4,
+    "low": 7859.339999999999,
+    "high": 12843.82,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 88.48439502001274,
+    "low": 68.22023930350784,
+    "high": 108.56353051905752,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "speed",
+   "frames": 10,
+   "score": {
+    "mean": 0.4,
+    "low": 0.21000000000000002,
+    "high": 0.6,
+    "n": 10,
+    "scenes": 10
+   },
+   "covered": {
+    "mean": 0.3333333333333333,
+    "low": 0.1111111111111111,
+    "high": 0.5555555555555556,
+    "n": 9,
+    "scenes": 9
+   },
+   "confidently_wrong": {
+    "mean": 0.5,
+    "low": 0.2,
+    "high": 0.8,
+    "n": 10,
+    "scenes": 10
+   },
+   "unknown": {
+    "mean": 0.1,
+    "low": 0.0,
+    "high": 0.3,
+    "n": 10,
+    "scenes": 10
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.10789370000000001,
+    "low": 0.096870565,
+    "high": 0.11981899999999998,
+    "n": 10,
+    "scenes": 10
+   },
+   "input_tokens": {
+    "mean": 7407.0,
+    "low": 5952.055,
+    "high": 8755.9,
+    "n": 10,
+    "scenes": 10
+   },
+   "output_tokens": {
+    "mean": 18749.2,
+    "low": 16547.51,
+    "high": 21070.965,
+    "n": 10,
+    "scenes": 10
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 10,
+    "scenes": 10
+   },
+   "seconds": {
+    "mean": 158.0294180400204,
+    "low": 139.87401384854573,
+    "high": 177.07985100303193,
+    "n": 10,
+    "scenes": 10
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "count",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0046022500000000004,
+    "low": 0.004212,
+    "high": 0.005252666666666667,
+    "n": 4,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 1892.25,
+    "low": 1891.6,
+    "high": 1893.3333333333333,
+    "n": 4,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 542.0,
+    "low": 464.0,
+    "high": 672.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 6.878989524964709,
+    "low": 6.244710760004819,
+    "high": 7.93612079989786,
+    "n": 4,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "distance_now",
+   "frames": 7,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005302285714285713,
+    "low": 0.005078666666666666,
+    "high": 0.0055548571428571435,
+    "n": 7,
+    "scenes": 6
+   },
+   "input_tokens": {
+    "mean": 1904.4285714285713,
+    "low": 1903.142857142857,
+    "high": 1905.375,
+    "n": 7,
+    "scenes": 6
+   },
+   "output_tokens": {
+    "mean": 679.5714285714286,
+    "low": 635.0,
+    "high": 730.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 7,
+    "scenes": 6
+   },
+   "seconds": {
+    "mean": 7.823255657185135,
+    "low": 7.47833735718658,
+    "high": 8.159651300005082,
+    "n": 7,
+    "scenes": 6
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "last_seen",
+   "frames": 5,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.004546,
+    "low": 0.004290749999999999,
+    "high": 0.004729666666666667,
+    "n": 5,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 1910.0,
+    "low": 1908.6666666666667,
+    "high": 1912.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 527.2,
+    "low": 476.0,
+    "high": 564.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 5,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 6.597845900058746,
+    "low": 6.165203399956226,
+    "high": 6.886274233460426,
+    "n": 5,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "vsi:object_abs_distance",
+   "frames": 2,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0052705,
+    "low": 0.00523,
+    "high": 0.005311,
+    "n": 2,
+    "scenes": 2
+   },
+   "input_tokens": {
+    "mean": 1910.5,
+    "low": 1910.0,
+    "high": 1911.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "output_tokens": {
+    "mean": 672.0,
+    "low": 664.0,
+    "high": 680.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "seconds": {
+    "mean": 8.138808199902996,
+    "low": 8.130628699902445,
+    "high": 8.146987699903548,
+    "n": 2,
+    "scenes": 2
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "vsi:object_counting",
+   "frames": 3,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005041999999999999,
+    "low": 0.004748,
+    "high": 0.005336,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 1893.6666666666667,
+    "low": 1892.3333333333333,
+    "high": 1895.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 629.6666666666666,
+    "low": 570.6666666666666,
+    "high": 688.6666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 7.80730723325784,
+    "low": 7.155762599936376,
+    "high": 8.458851866579304,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "vsi:object_rel_direction_easy",
+   "frames": 3,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0056630000000000005,
+    "low": 0.005384333333333334,
+    "high": 0.005941666666666667,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 1923.0,
+    "low": 1922.3333333333333,
+    "high": 1923.6666666666667,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 748.0,
+    "low": 692.3333333333334,
+    "high": 803.6666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 8.524069366666177,
+    "low": 7.938082099969809,
+    "high": 9.110056633362547,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "vsi:object_rel_direction_hard",
+   "frames": 1,
+   "score": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.006079,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 1979.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 820.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 8.928859099978581,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "family": "vsi:object_rel_direction_medium",
+   "frames": 1,
+   "score": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.005784,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 1949.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 767.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 8.516041099792346,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.2545454545454545,
+    "low": 0.07692307692307693,
+    "high": 0.5714285714285714,
+    "n": 11,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": 0.36363636363636365,
+    "low": 0.18181818181818182,
+    "high": 0.7142857142857143,
+    "n": 11,
+    "scenes": 5
+   },
+   "confidently_wrong": {
+    "mean": 0.2727272727272727,
+    "low": 0.0,
+    "high": 0.46153846153846156,
+    "n": 11,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.034515727272727274,
+    "low": 0.030597333333333334,
+    "high": 0.03734069230769231,
+    "n": 11,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 7172.181818181818,
+    "low": 6551.909090909091,
+    "high": 7749.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 4036.2727272727275,
+    "low": 3224.5555555555557,
+    "high": 4595.933333333333,
+    "n": 11,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 39.500723872735925,
+    "low": 32.53588529996988,
+    "high": 44.52235036927204,
+    "n": 11,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "distance_now",
+   "frames": 14,
+   "score": {
+    "mean": 0.5142857142857142,
+    "low": 0.3141964285714284,
+    "high": 0.6749999999999999,
+    "n": 14,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.35714285714285715,
+    "low": 0.1,
+    "high": 0.5,
+    "n": 14,
+    "scenes": 8
+   },
+   "confidently_wrong": {
+    "mean": 0.5714285714285714,
+    "low": 0.42857142857142855,
+    "high": 0.8,
+    "n": 14,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.04500257142857143,
+    "low": 0.0388091675,
+    "high": 0.049874779861111114,
+    "n": 14,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 7516.285714285715,
+    "low": 6688.3,
+    "high": 8095.4375,
+    "n": 14,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 5996.0,
+    "low": 4960.5,
+    "high": 6938.05,
+    "n": 14,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 55.57596731433711,
+    "low": 45.8616444378125,
+    "high": 64.6028295215053,
+    "n": 14,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "last_seen",
+   "frames": 13,
+   "score": {
+    "mean": 0.5615384615384615,
+    "low": 0.3923076923076923,
+    "high": 0.7294117647058823,
+    "n": 13,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": 0.38461538461538464,
+    "low": 0.2222222222222222,
+    "high": 0.5384615384615384,
+    "n": 13,
+    "scenes": 7
+   },
+   "confidently_wrong": {
+    "mean": 0.6153846153846154,
+    "low": 0.46153846153846156,
+    "high": 0.7777777777777778,
+    "n": 13,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.03401292307692308,
+    "low": 0.030171411764705888,
+    "high": 0.03858854545454546,
+    "n": 13,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 7426.846153846154,
+    "low": 6532.823529411765,
+    "high": 8359.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 3833.846153846154,
+    "low": 3318.3615384615377,
+    "high": 4452.636363636364,
+    "n": 13,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 36.987266592341115,
+    "low": 32.255611536394085,
+    "high": 42.60327273435503,
+    "n": 13,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_abs_distance",
+   "frames": 8,
+   "score": {
+    "mean": 0.4125,
+    "low": 0.225,
+    "high": 0.6000000000000001,
+    "n": 8,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.375,
+    "low": 0.125,
+    "high": 0.625,
+    "n": 8,
+    "scenes": 8
+   },
+   "confidently_wrong": {
+    "mean": 0.5,
+    "low": 0.25,
+    "high": 0.75,
+    "n": 8,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.053515875000000004,
+    "low": 0.046179187499999996,
+    "high": 0.060880875,
+    "n": 8,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 8739.5,
+    "low": 8738.25,
+    "high": 8740.75,
+    "n": 8,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 7209.375,
+    "low": 5742.162499999999,
+    "high": 8682.625,
+    "n": 8,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 65.18018128746189,
+    "low": 52.90489757494652,
+    "high": 78.1033559749194,
+    "n": 8,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_counting",
+   "frames": 4,
+   "score": {
+    "mean": 0.3,
+    "low": 0.0,
+    "high": 0.6000000000000001,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "confidently_wrong": {
+    "mean": 0.5,
+    "low": 0.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0329605,
+    "low": 0.0291435,
+    "high": 0.0373135,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 8722.75,
+    "low": 8721.0,
+    "high": 8724.25,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 3105.0,
+    "low": 2341.0,
+    "high": 3975.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 32.569297749956604,
+    "low": 25.21332047501346,
+    "high": 40.997227649902925,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_rel_direction_easy",
+   "frames": 7,
+   "score": {
+    "mean": 0.42857142857142855,
+    "low": 0.14285714285714285,
+    "high": 0.7142857142857143,
+    "n": 7,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.42857142857142855,
+    "low": 0.14285714285714285,
+    "high": 0.7142857142857143,
+    "n": 7,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.040236857142857144,
+    "low": 0.03651432857142857,
+    "high": 0.04510357142857142,
+    "n": 7,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 8751.285714285714,
+    "low": 8750.42857142857,
+    "high": 8752.142857142857,
+    "n": 7,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 4548.857142857143,
+    "low": 3804.4285714285716,
+    "high": 5522.142857142857,
+    "n": 7,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 43.6181140285584,
+    "low": 35.706029524326524,
+    "high": 53.5085173899524,
+    "n": 7,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_rel_direction_hard",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.054899,
+    "low": 0.04147524999999999,
+    "high": 0.06761325,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 8807.0,
+    "low": 8804.5,
+    "high": 8809.25,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 7459.0,
+    "low": 4773.75,
+    "high": 10002.75,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 71.82444052502979,
+    "low": 46.276737750158645,
+    "high": 97.50624062493443,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_rel_direction_medium",
+   "frames": 3,
+   "score": {
+    "mean": 0.6666666666666666,
+    "low": 0.3333333333333333,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.08759633333333333,
+    "low": 0.065168,
+    "high": 0.11002466666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 8777.333333333334,
+    "low": 8776.666666666666,
+    "high": 8778.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 14010.333333333334,
+    "low": 9524.666666666666,
+    "high": 18496.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 128.33597776666284,
+    "low": 82.26318813324906,
+    "high": 174.4087674000766,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "family": "vsi:object_size_estimation",
+   "frames": 1,
+   "score": {
+    "mean": 0.8,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.027734,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 8737.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 2054.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 22.888497800100595,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.14545454545454548,
+    "low": 0.03636363636363637,
+    "high": 0.2727272727272727,
+    "n": 11,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": 0.09090909090909091,
+    "low": 0.0,
+    "high": 0.2222222222222222,
+    "n": 11,
+    "scenes": 5
+   },
+   "confidently_wrong": {
+    "mean": 0.9090909090909091,
+    "low": 0.7777777777777778,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": 1.8181818181818181,
+    "low": 1.6923076923076923,
+    "high": 2.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "dollars": {
+    "mean": 0.02600672727272727,
+    "low": 0.02336661538461538,
+    "high": 0.029129000000000002,
+    "n": 11,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 12557.0,
+    "low": 11228.181818181818,
+    "high": 13777.454545454546,
+    "n": 11,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 1131.6363636363637,
+    "low": 915.6666666666666,
+    "high": 1297.5384615384614,
+    "n": 11,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 3.8181818181818183,
+    "low": 3.6923076923076925,
+    "high": 4.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 14.485582236369902,
+    "low": 12.71774941111087,
+    "high": 16.056520971118825,
+    "n": 11,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "distance_now",
+   "frames": 14,
+   "score": {
+    "mean": 0.34285714285714286,
+    "low": 0.16666666666666666,
+    "high": 0.53125,
+    "n": 14,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.5714285714285714,
+    "low": 0.2857142857142857,
+    "high": 0.8333333333333334,
+    "n": 7,
+    "scenes": 6
+   },
+   "confidently_wrong": {
+    "mean": 0.21428571428571427,
+    "low": 0.07142857142857142,
+    "high": 0.35714285714285715,
+    "n": 14,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.42857142857142855,
+    "low": 0.2,
+    "high": 0.5714285714285714,
+    "n": 14,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 0.9285714285714286,
+    "low": 0.75,
+    "high": 1.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": 8.642857142857142,
+    "low": 6.0,
+    "high": 10.833333333333334,
+    "n": 14,
+    "scenes": 8
+   },
+   "dollars": {
+    "mean": 0.06330914285714286,
+    "low": 0.0501298,
+    "high": 0.0734671875,
+    "n": 14,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 97226.28571428571,
+    "low": 61032.2,
+    "high": 128500.04999999994,
+    "n": 14,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 3099.785714285714,
+    "low": 2455.4,
+    "high": 3578.5,
+    "n": 14,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 10.571428571428571,
+    "low": 7.928571428571429,
+    "high": 12.714285714285714,
+    "n": 14,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 37.36412873571472,
+    "low": 29.44457062745234,
+    "high": 43.35981454000576,
+    "n": 14,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "last_seen",
+   "frames": 13,
+   "score": {
+    "mean": 0.6153846153846154,
+    "low": 0.47333333333333333,
+    "high": 0.8555555555555556,
+    "n": 13,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": 0.4166666666666667,
+    "low": 0.25,
+    "high": 0.6666666666666666,
+    "n": 12,
+    "scenes": 7
+   },
+   "confidently_wrong": {
+    "mean": 0.5384615384615384,
+    "low": 0.3333333333333333,
+    "high": 0.6666666666666666,
+    "n": 13,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.07692307692307693,
+    "low": 0.0,
+    "high": 0.18181818181818182,
+    "n": 13,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": 3.3846153846153846,
+    "low": 2.0,
+    "high": 4.947368421052632,
+    "n": 13,
+    "scenes": 7
+   },
+   "dollars": {
+    "mean": 0.03089015384615385,
+    "low": 0.02456044444444445,
+    "high": 0.036509117647058824,
+    "n": 13,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 27313.076923076922,
+    "low": 12499.333333333334,
+    "high": 44518.72727272727,
+    "n": 13,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 1665.1538461538462,
+    "low": 1407.719393939394,
+    "high": 1962.4444444444443,
+    "n": 13,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 5.461538461538462,
+    "low": 4.0,
+    "high": 7.157894736842105,
+    "n": 13,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 18.73930459999694,
+    "low": 15.990044172726233,
+    "high": 21.689908815404543,
+    "n": 13,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_abs_distance",
+   "frames": 8,
+   "score": {
+    "mean": 0.0875,
+    "low": 0.0,
+    "high": 0.26249999999999996,
+    "n": 8,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "confidently_wrong": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 8,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.625,
+    "low": 0.375,
+    "high": 0.875,
+    "n": 8,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 0.875,
+    "low": 0.625,
+    "high": 1.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": 18.5,
+    "low": 13.375,
+    "high": 24.25,
+    "n": 8,
+    "scenes": 8
+   },
+   "dollars": {
+    "mean": 0.128712625,
+    "low": 0.09448609375000001,
+    "high": 0.16718262499999997,
+    "n": 8,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 285579.875,
+    "low": 174553.125,
+    "high": 408545.7312499999,
+    "n": 8,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 4473.75,
+    "low": 3771.60625,
+    "high": 5261.125,
+    "n": 8,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 19.25,
+    "low": 14.25,
+    "high": 24.625,
+    "n": 8,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 53.56968215008965,
+    "low": 45.661849718826126,
+    "high": 62.36036930632981,
+    "n": 8,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_counting",
+   "frames": 4,
+   "score": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "confidently_wrong": {
+    "mean": 0.75,
+    "low": 0.5,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": 13.0,
+    "low": 9.5,
+    "high": 16.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "dollars": {
+    "mean": 0.07039524999999999,
+    "low": 0.06283225,
+    "high": 0.0783445,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 82084.0,
+    "low": 56336.0,
+    "high": 105203.25,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 4605.0,
+    "low": 3989.75,
+    "high": 5247.25,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 15.0,
+    "low": 11.5,
+    "high": 18.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 55.40124662494054,
+    "low": 48.01417912490433,
+    "high": 63.72450304997619,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_rel_direction_easy",
+   "frames": 7,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.2857142857142857,
+    "low": 0.0,
+    "high": 0.5714285714285714,
+    "n": 7,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.2857142857142857,
+    "low": 0.0,
+    "high": 0.5714285714285714,
+    "n": 7,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 0.7142857142857143,
+    "low": 0.42857142857142855,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": 18.857142857142858,
+    "low": 11.714285714285714,
+    "high": 27.428571428571427,
+    "n": 7,
+    "scenes": 7
+   },
+   "dollars": {
+    "mean": 0.1172145714285714,
+    "low": 0.09380842857142858,
+    "high": 0.1409595714285714,
+    "n": 7,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 219357.14285714287,
+    "low": 125791.57142857143,
+    "high": 321145.71428571426,
+    "n": 7,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 7019.285714285715,
+    "low": 4665.714285714285,
+    "high": 9651.835714285711,
+    "n": 7,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 18.857142857142858,
+    "low": 12.142857142857142,
+    "high": 27.428571428571427,
+    "n": 7,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 75.89436214284173,
+    "low": 57.31225475715473,
+    "high": 96.21676981640044,
+    "n": 7,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_rel_direction_hard",
+   "frames": 5,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.2,
+    "low": 0.0,
+    "high": 0.6,
+    "n": 5,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 0.8,
+    "low": 0.4,
+    "high": 1.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": 19.6,
+    "low": 11.0,
+    "high": 27.6,
+    "n": 5,
+    "scenes": 5
+   },
+   "dollars": {
+    "mean": 0.1411382,
+    "low": 0.11507159999999998,
+    "high": 0.16931759999999998,
+    "n": 5,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 218043.6,
+    "low": 122541.2,
+    "high": 316841.0,
+    "n": 5,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 11429.6,
+    "low": 7237.6,
+    "high": 16406.4,
+    "n": 5,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 18.2,
+    "low": 12.2,
+    "high": 24.2,
+    "n": 5,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 116.04606239991263,
+    "low": 79.63742158095815,
+    "high": 164.67955109993926,
+    "n": 5,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_rel_direction_medium",
+   "frames": 3,
+   "score": {
+    "mean": 0.3333333333333333,
+    "low": 0.0,
+    "high": 0.6666666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.3333333333333333,
+    "low": 0.0,
+    "high": 0.6666666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": 11.666666666666666,
+    "low": 7.666666666666667,
+    "high": 15.666666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "dollars": {
+    "mean": 0.14307,
+    "low": 0.108234,
+    "high": 0.177906,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 94783.33333333333,
+    "low": 55799.666666666664,
+    "high": 133767.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 15502.333333333334,
+    "low": 11241.666666666666,
+    "high": 19763.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 13.666666666666666,
+    "low": 9.666666666666666,
+    "high": 17.666666666666668,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 137.95686909998767,
+    "low": 105.6094184666872,
+    "high": 170.30431973328814,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "family": "vsi:object_size_estimation",
+   "frames": 1,
+   "score": {
+    "mean": 0.4,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": 13.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "dollars": {
+    "mean": 0.058561,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 120336.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 2962.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 15.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 35.471103199990466,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "confidently_wrong": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": 2.5454545454545454,
+    "low": 1.7142857142857142,
+    "high": 3.4444444444444446,
+    "n": 11,
+    "scenes": 5
+   },
+   "dollars": {
+    "mean": 0.027495636363636364,
+    "low": 0.02342311111111111,
+    "high": 0.031364533333333326,
+    "n": 11,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 19891.909090909092,
+    "low": 11427.333333333334,
+    "high": 29581.777777777777,
+    "n": 11,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 1160.2727272727273,
+    "low": 824.2857142857143,
+    "high": 1546.7777777777778,
+    "n": 11,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 4.545454545454546,
+    "low": 3.7142857142857144,
+    "high": 5.444444444444445,
+    "n": 11,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 15.307332181795077,
+    "low": 11.713191700068169,
+    "high": 19.411354855530792,
+    "n": 11,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "distance_now",
+   "frames": 14,
+   "score": {
+    "mean": 0.0071428571428571435,
+    "low": 0.0,
+    "high": 0.025,
+    "n": 14,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "confidently_wrong": {
+    "mean": 0.07142857142857142,
+    "low": 0.0,
+    "high": 0.25,
+    "n": 14,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.5714285714285714,
+    "low": 0.3333333333333333,
+    "high": 0.7857142857142857,
+    "n": 14,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 0.6428571428571429,
+    "low": 0.4166666666666667,
+    "high": 0.8571428571428571,
+    "n": 14,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": 15.142857142857142,
+    "low": 11.333333333333334,
+    "high": 18.94722222222218,
+    "n": 14,
+    "scenes": 8
+   },
+   "dollars": {
+    "mean": 0.08708385714285714,
+    "low": 0.07294366666666667,
+    "high": 0.09909681249999999,
+    "n": 14,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 175658.2857142857,
+    "low": 130289.2,
+    "high": 218512.42999999996,
+    "n": 14,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 3246.5,
+    "low": 2818.83875,
+    "high": 3712.277777777778,
+    "n": 14,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 13.928571428571429,
+    "low": 12.083333333333334,
+    "high": 15.357142857142858,
+    "n": 14,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 41.15570227855018,
+    "low": 35.709352392803076,
+    "high": 46.60799907499071,
+    "n": 14,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "last_seen",
+   "frames": 13,
+   "score": {
+    "mean": 0.5615384615384615,
+    "low": 0.4076923076923077,
+    "high": 0.7692307692307693,
+    "n": 13,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": 0.36363636363636365,
+    "low": 0.1111111111111111,
+    "high": 0.5625,
+    "n": 11,
+    "scenes": 7
+   },
+   "confidently_wrong": {
+    "mean": 0.5384615384615384,
+    "low": 0.38461538461538464,
+    "high": 0.7272727272727273,
+    "n": 13,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.15384615384615385,
+    "low": 0.0,
+    "high": 0.26666666666666666,
+    "n": 13,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": 3.923076923076923,
+    "low": 2.5555555555555554,
+    "high": 5.077622377622367,
+    "n": 13,
+    "scenes": 7
+   },
+   "dollars": {
+    "mean": 0.04122461538461538,
+    "low": 0.027766454545454546,
+    "high": 0.0522134,
+    "n": 13,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 54905.153846153844,
+    "low": 15083.888888888889,
+    "high": 90813.78666666662,
+    "n": 13,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 1898.8461538461538,
+    "low": 1556.909090909091,
+    "high": 2363.3636363636365,
+    "n": 13,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 6.0,
+    "low": 4.555555555555555,
+    "high": 7.153846153846154,
+    "n": 13,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 22.08485415380878,
+    "low": 17.97017012665359,
+    "high": 26.709405444407214,
+    "n": 13,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_abs_distance",
+   "frames": 8,
+   "score": {
+    "mean": 0.0625,
+    "low": 0.0,
+    "high": 0.1875,
+    "n": 8,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 2,
+    "scenes": 2
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.625,
+    "low": 0.375,
+    "high": 0.875,
+    "n": 8,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 0.875,
+    "low": 0.625,
+    "high": 1.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": 13.375,
+    "low": 10.375,
+    "high": 17.125,
+    "n": 8,
+    "scenes": 8
+   },
+   "dollars": {
+    "mean": 0.109780125,
+    "low": 0.08632259375000001,
+    "high": 0.1356088125,
+    "n": 8,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 217923.125,
+    "low": 142570.5,
+    "high": 300632.625,
+    "n": 8,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 3004.625,
+    "low": 2593.125,
+    "high": 3455.5,
+    "n": 8,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 13.875,
+    "low": 12.25,
+    "high": 15.625,
+    "n": 8,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 38.87964976247167,
+    "low": 34.056580727417895,
+    "high": 44.194240962475305,
+    "n": 8,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_counting",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "confidently_wrong": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": 10.5,
+    "low": 6.5,
+    "high": 14.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "dollars": {
+    "mean": 0.05465225,
+    "low": 0.0371685,
+    "high": 0.07267325,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 62446.75,
+    "low": 30761.5,
+    "high": 106201.75,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 3358.5,
+    "low": 2009.5,
+    "high": 4745.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 12.5,
+    "low": 8.5,
+    "high": 16.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 41.05054312502034,
+    "low": 25.17297095002141,
+    "high": 59.24149329995271,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_rel_direction_easy",
+   "frames": 7,
+   "score": {
+    "mean": 0.2857142857142857,
+    "low": 0.0,
+    "high": 0.5714285714285714,
+    "n": 7,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.14285714285714285,
+    "low": 0.0,
+    "high": 0.42857142857142855,
+    "n": 7,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 0.8571428571428571,
+    "low": 0.5714285714285714,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": 22.571428571428573,
+    "low": 16.142857142857142,
+    "high": 28.285714285714285,
+    "n": 7,
+    "scenes": 7
+   },
+   "dollars": {
+    "mean": 0.15604271428571428,
+    "low": 0.13467224285714283,
+    "high": 0.1767072857142857,
+    "n": 7,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 262677.14285714284,
+    "low": 185833.0,
+    "high": 334331.85714285716,
+    "n": 7,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 11131.0,
+    "low": 8411.142857142857,
+    "high": 13949.621428571429,
+    "n": 7,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 22.714285714285715,
+    "low": 16.428571428571427,
+    "high": 28.571428571428573,
+    "n": 7,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 114.17146289997201,
+    "low": 92.36440467142633,
+    "high": 136.93605187136149,
+    "n": 7,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_rel_direction_hard",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.5,
+    "low": 0.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 0.75,
+    "low": 0.5,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": 18.25,
+    "low": 9.25,
+    "high": 27.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "dollars": {
+    "mean": 0.1141835,
+    "low": 0.07466049999999999,
+    "high": 0.1517365,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 238178.25,
+    "low": 98327.5,
+    "high": 381428.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 4953.5,
+    "low": 3780.5,
+    "high": 6196.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 16.0,
+    "low": 10.0,
+    "high": 22.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 58.57798894995358,
+    "low": 40.78823679994093,
+    "high": 76.14923745003762,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_rel_direction_medium",
+   "frames": 3,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.3333333333333333,
+    "low": 0.0,
+    "high": 0.6666666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 0.6666666666666666,
+    "low": 0.3333333333333333,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": 21.0,
+    "low": 12.333333333333334,
+    "high": 29.666666666666668,
+    "n": 3,
+    "scenes": 3
+   },
+   "dollars": {
+    "mean": 0.12843266666666667,
+    "low": 0.10634499999999998,
+    "high": 0.15052033333333334,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 188426.66666666666,
+    "low": 90822.66666666667,
+    "high": 286030.6666666667,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 9209.333333333334,
+    "low": 7041.666666666667,
+    "high": 11377.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 17.666666666666668,
+    "low": 10.333333333333334,
+    "high": 25.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 97.64196453336626,
+    "low": 78.50901073333807,
+    "high": 116.77491833339445,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "family": "vsi:object_size_estimation",
+   "frames": 1,
+   "score": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": 23.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "dollars": {
+    "mean": 0.131991,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 317189.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 3552.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 17.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 47.41209949995391,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "count",
+   "frames": 11,
+   "score": {
+    "mean": 0.14545454545454548,
+    "low": 0.03636363636363637,
+    "high": 0.2727272727272727,
+    "n": 11,
+    "scenes": 5
+   },
+   "covered": {
+    "mean": 0.09090909090909091,
+    "low": 0.0,
+    "high": 0.2222222222222222,
+    "n": 11,
+    "scenes": 5
+   },
+   "confidently_wrong": {
+    "mean": 0.9090909090909091,
+    "low": 0.7777777777777778,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.02966136363636364,
+    "low": 0.027808363636363635,
+    "high": 0.032908285714285716,
+    "n": 11,
+    "scenes": 5
+   },
+   "input_tokens": {
+    "mean": 10494.09090909091,
+    "low": 9274.181818181818,
+    "high": 11714.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "output_tokens": {
+    "mean": 1736.6363636363637,
+    "low": 1530.4615384615386,
+    "high": 2068.5714285714284,
+    "n": 11,
+    "scenes": 5
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 11,
+    "scenes": 5
+   },
+   "seconds": {
+    "mean": 16.95034255453555,
+    "low": 14.860585766658186,
+    "high": 20.175219714242434,
+    "n": 11,
+    "scenes": 5
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "distance_now",
+   "frames": 14,
+   "score": {
+    "mean": 0.33571428571428574,
+    "low": 0.18333333333333335,
+    "high": 0.4666666666666666,
+    "n": 14,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.3333333333333333,
+    "low": 0.0,
+    "high": 0.6666666666666666,
+    "n": 9,
+    "scenes": 6
+   },
+   "confidently_wrong": {
+    "mean": 0.35714285714285715,
+    "low": 0.1,
+    "high": 0.5714285714285714,
+    "n": 14,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.35714285714285715,
+    "low": 0.21428571428571427,
+    "high": 0.5,
+    "n": 14,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.07298942857142857,
+    "low": 0.05842657714285714,
+    "high": 0.08364314285714285,
+    "n": 14,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 11232.214285714286,
+    "low": 10012.7425,
+    "high": 12435.41125,
+    "n": 14,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 10107.0,
+    "low": 7468.475,
+    "high": 12015.459444444443,
+    "n": 14,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 14,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 90.0042306572099,
+    "low": 67.67577246583484,
+    "high": 106.24487530635088,
+    "n": 14,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "last_seen",
+   "frames": 13,
+   "score": {
+    "mean": 0.6153846153846154,
+    "low": 0.47333333333333333,
+    "high": 0.8555555555555556,
+    "n": 13,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": 0.4166666666666667,
+    "low": 0.25,
+    "high": 0.6666666666666666,
+    "n": 12,
+    "scenes": 7
+   },
+   "confidently_wrong": {
+    "mean": 0.5384615384615384,
+    "low": 0.3333333333333333,
+    "high": 0.6666666666666666,
+    "n": 13,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.07692307692307693,
+    "low": 0.0,
+    "high": 0.18181818181818182,
+    "n": 13,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.030632769230769227,
+    "low": 0.026600230769230775,
+    "high": 0.035436727272727266,
+    "n": 13,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 11314.076923076924,
+    "low": 9655.533333333333,
+    "high": 13633.111111111111,
+    "n": 13,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 1602.923076923077,
+    "low": 1258.090909090909,
+    "high": 1938.5333333333333,
+    "n": 13,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 13,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 15.970570007679411,
+    "low": 12.951264030765742,
+    "high": 19.10431432665015,
+    "n": 13,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_abs_distance",
+   "frames": 8,
+   "score": {
+    "mean": 0.15,
+    "low": 0.0,
+    "high": 0.32499999999999996,
+    "n": 8,
+    "scenes": 8
+   },
+   "covered": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "confidently_wrong": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 8,
+    "scenes": 8
+   },
+   "unknown": {
+    "mean": 0.5,
+    "low": 0.25,
+    "high": 0.75,
+    "n": 8,
+    "scenes": 8
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.0674005,
+    "low": 0.05105306249999999,
+    "high": 0.08381794999999997,
+    "n": 8,
+    "scenes": 8
+   },
+   "input_tokens": {
+    "mean": 13622.125,
+    "low": 12524.46875,
+    "high": 14873.8875,
+    "n": 8,
+    "scenes": 8
+   },
+   "output_tokens": {
+    "mean": 8033.25,
+    "low": 4760.487499999999,
+    "high": 11378.375,
+    "n": 8,
+    "scenes": 8
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 8,
+    "scenes": 8
+   },
+   "seconds": {
+    "mean": 72.70020377496257,
+    "low": 44.9830971499905,
+    "high": 101.28180966246873,
+    "n": 8,
+    "scenes": 8
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_counting",
+   "frames": 4,
+   "score": {
+    "mean": 0.375,
+    "low": 0.0,
+    "high": 0.75,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": 0.25,
+    "low": 0.0,
+    "high": 0.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "confidently_wrong": {
+    "mean": 0.75,
+    "low": 0.5,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.040689249999999996,
+    "low": 0.034859249999999994,
+    "high": 0.046373750000000005,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 13134.0,
+    "low": 11902.75,
+    "high": 14450.5,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 2886.25,
+    "low": 2105.0,
+    "high": 3672.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 28.932369274902157,
+    "low": 22.043030249886215,
+    "high": 35.8217082999181,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_rel_direction_easy",
+   "frames": 7,
+   "score": {
+    "mean": 0.2857142857142857,
+    "low": 0.0,
+    "high": 0.5714285714285714,
+    "n": 7,
+    "scenes": 7
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "unknown": {
+    "mean": 0.5714285714285714,
+    "low": 0.2857142857142857,
+    "high": 0.8571428571428571,
+    "n": 7,
+    "scenes": 7
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.062209285714285724,
+    "low": 0.04682571428571429,
+    "high": 0.07773957142857144,
+    "n": 7,
+    "scenes": 7
+   },
+   "input_tokens": {
+    "mean": 13395.0,
+    "low": 12252.42857142857,
+    "high": 14775.42857142857,
+    "n": 7,
+    "scenes": 7
+   },
+   "output_tokens": {
+    "mean": 7085.857142857143,
+    "low": 4089.0,
+    "high": 10359.857142857143,
+    "n": 7,
+    "scenes": 7
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 7,
+    "scenes": 7
+   },
+   "seconds": {
+    "mean": 65.93604737141037,
+    "low": 39.963337471409304,
+    "high": 93.76480789998148,
+    "n": 7,
+    "scenes": 7
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_rel_direction_hard",
+   "frames": 4,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "unknown": {
+    "mean": 0.5,
+    "low": 0.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.07629949999999999,
+    "low": 0.03794575,
+    "high": 0.11303574999999999,
+    "n": 4,
+    "scenes": 4
+   },
+   "input_tokens": {
+    "mean": 13994.75,
+    "low": 12333.5,
+    "high": 15806.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "output_tokens": {
+    "mean": 9664.0,
+    "low": 2657.25,
+    "high": 16685.25,
+    "n": 4,
+    "scenes": 4
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 4,
+    "scenes": 4
+   },
+   "seconds": {
+    "mean": 92.4814920250792,
+    "low": 28.461763500177767,
+    "high": 156.20227107492974,
+    "n": 4,
+    "scenes": 4
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_rel_direction_medium",
+   "frames": 3,
+   "score": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.3333333333333333,
+    "low": 0.0,
+    "high": 0.6666666666666666,
+    "n": 3,
+    "scenes": 3
+   },
+   "unknown": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.093893,
+    "low": 0.07695400000000001,
+    "high": 0.110832,
+    "n": 3,
+    "scenes": 3
+   },
+   "input_tokens": {
+    "mean": 15297.333333333334,
+    "low": 13888.666666666666,
+    "high": 16706.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "output_tokens": {
+    "mean": 12661.666666666666,
+    "low": 9837.333333333334,
+    "high": 15486.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "n": 3,
+    "scenes": 3
+   },
+   "seconds": {
+    "mean": 121.47382816664565,
+    "low": 97.64419136662036,
+    "high": 145.30346496667093,
+    "n": 3,
+    "scenes": 3
+   }
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "family": "vsi:object_size_estimation",
+   "frames": 1,
+   "score": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "covered": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "confidently_wrong": {
+    "mean": 0.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "unknown": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "schema_valid": {
+    "mean": 1.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "loci_calls": {
+    "mean": null,
+    "low": null,
+    "high": null,
+    "n": 0,
+    "scenes": 0
+   },
+   "dollars": {
+    "mean": 0.050893,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "input_tokens": {
+    "mean": 15309.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "output_tokens": {
+    "mean": 4057.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "turns": {
+    "mean": 2.0,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   },
+   "seconds": {
+    "mean": 42.095739300129935,
+    "low": null,
+    "high": null,
+    "n": 1,
+    "scenes": 1
+   }
+  }
+ ],
+ "paired": [
+  {
+   "comparison": "loci:plain \u2212 log:plain",
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "log:plain",
+   "b": "loci:plain",
+   "difference": {
+    "mean": 0.08666666666666666,
+    "low": 0.028333333333333335,
+    "high": 0.15166666666666667,
+    "n": 60,
+    "scenes": 10
+   },
+   "b_better": 10,
+   "b_worse": 4,
+   "ties": 46,
+   "unpaired": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "comparison": "loci:plain \u2212 log:plain",
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "log:plain",
+   "b": "loci:plain",
+   "difference": {
+    "mean": -0.023076923076923085,
+    "low": -0.061111111111111116,
+    "high": 0.032692307692307694,
+    "n": 65,
+    "scenes": 8
+   },
+   "b_better": 6,
+   "b_worse": 6,
+   "ties": 53,
+   "unpaired": 1,
+   "verdict": "inconclusive"
+  },
+  {
+   "comparison": "recall \u2212 plain",
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "loci:plain",
+   "b": "loci:recall",
+   "difference": {
+    "mean": -0.009999999999999998,
+    "low": -0.08166666666666668,
+    "high": 0.05999999999999999,
+    "n": 60,
+    "scenes": 10
+   },
+   "b_better": 10,
+   "b_worse": 12,
+   "ties": 38,
+   "unpaired": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "comparison": "recall \u2212 plain",
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "loci:plain",
+   "b": "loci:recall",
+   "difference": {
+    "mean": -0.11692307692307692,
+    "low": -0.18166666666666664,
+    "high": -0.06602156334231829,
+    "n": 65,
+    "scenes": 8
+   },
+   "b_better": 5,
+   "b_worse": 15,
+   "ties": 45,
+   "unpaired": 1,
+   "verdict": "b worse"
+  },
+  {
+   "comparison": "loci:plain \u2212 frames",
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "frames",
+   "b": "loci:plain",
+   "difference": {
+    "mean": 0.05666666666666666,
+    "low": -0.035,
+    "high": 0.15666666666666668,
+    "n": 60,
+    "scenes": 10
+   },
+   "b_better": 14,
+   "b_worse": 14,
+   "ties": 32,
+   "unpaired": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "comparison": "loci:plain \u2212 frames",
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "frames",
+   "b": "loci:plain",
+   "difference": {
+    "mean": -0.1553846153846154,
+    "low": -0.2863636363636363,
+    "high": -0.05191312997347495,
+    "n": 65,
+    "scenes": 8
+   },
+   "b_better": 9,
+   "b_worse": 25,
+   "ties": 31,
+   "unpaired": 1,
+   "verdict": "b worse"
+  },
+  {
+   "comparison": "loci:recall \u2212 frames",
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "frames",
+   "b": "loci:recall",
+   "difference": {
+    "mean": 0.04666666666666666,
+    "low": -0.03333333333333335,
+    "high": 0.12666666666666665,
+    "n": 60,
+    "scenes": 10
+   },
+   "b_better": 11,
+   "b_worse": 11,
+   "ties": 38,
+   "unpaired": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "comparison": "loci:recall \u2212 frames",
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "metric": "score",
+   "a": "frames",
+   "b": "loci:recall",
+   "difference": {
+    "mean": -0.27230769230769236,
+    "low": -0.39848484848484844,
+    "high": -0.164784589892295,
+    "n": 65,
+    "scenes": 8
+   },
+   "b_better": 5,
+   "b_worse": 30,
+   "ties": 30,
+   "unpaired": 0,
+   "verdict": "b worse"
+  }
+ ],
+ "baselines": {
+  "count": {
+   "chance": 0.423
+  },
+  "distance_now": {
+   "chance": 0.384
+  },
+  "ground_distance_now": {
+   "chance": 0.485
+  },
+  "heading": {
+   "chance": 0.25,
+   "majority": 0.688
+  },
+  "last_seen": {
+   "chance": 0.195
+  },
+  "looked_back": {
+   "chance": 0.5,
+   "majority": 0.65
+  },
+  "speed": {
+   "chance": 0.603
+  },
+  "vsi:object_abs_distance": {
+   "chance": 0.371
+  },
+  "vsi:object_counting": {
+   "chance": 0.386
+  },
+  "vsi:object_rel_direction_easy": {
+   "chance": 0.5,
+   "majority": 0.5
+  },
+  "vsi:object_rel_direction_hard": {
+   "chance": 0.25,
+   "majority": 0.346
+  },
+  "vsi:object_rel_direction_medium": {
+   "chance": 0.333,
+   "majority": 0.4
+  },
+  "vsi:object_rel_distance": {
+   "chance": 0.25,
+   "majority": 0.279
+  },
+  "vsi:object_size_estimation": {
+   "chance": 0.367
+  },
+  "vsi:room_size_estimation": {
+   "chance": 0.637
+  },
+  "vsi:route_planning": {
+   "chance": 0.281,
+   "majority": 0.375
+  }
+ },
+ "costs": [
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "n": 20,
+   "things_median": 16.0,
+   "tokens_mean": 1911,
+   "bins": {
+    "0-99": [
+     1911,
+     20
+    ]
+   },
+   "tokens_per_thing": -0.3,
+   "tokens_base": 1918,
+   "r": -0.26
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "n": 60,
+   "things_median": 22.0,
+   "tokens_mean": 9635,
+   "bins": {
+    "0-99": [
+     9518,
+     59
+    ],
+    "100-199": [
+     16490,
+     1
+    ]
+   },
+   "tokens_per_thing": 126.4,
+   "tokens_base": 5852,
+   "r": 0.64
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "n": 60,
+   "things_median": 22.0,
+   "tokens_mean": 57991,
+   "bins": {
+    "0-99": [
+     53467,
+     59
+    ],
+    "100-199": [
+     324901,
+     1
+    ]
+   },
+   "tokens_per_thing": 847.7,
+   "tokens_base": 32632,
+   "r": 0.29
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "n": 60,
+   "things_median": 22.0,
+   "tokens_mean": 52045,
+   "bins": {
+    "0-99": [
+     53904,
+     57
+    ],
+    "100-199": [
+     16710,
+     3
+    ]
+   },
+   "tokens_per_thing": 320.5,
+   "tokens_base": 42008,
+   "r": 0.13
+  },
+  {
+   "scenario": "car",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "n": 60,
+   "things_median": 22.0,
+   "tokens_mean": 5838,
+   "bins": {
+    "0-99": [
+     5722,
+     59
+    ],
+    "100-199": [
+     12677,
+     1
+    ]
+   },
+   "tokens_per_thing": 82.8,
+   "tokens_base": 3359,
+   "r": 0.84
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "floor",
+   "n": 26,
+   "things_median": 114.0,
+   "tokens_mean": 1910,
+   "bins": {
+    "0-99": [
+     1903,
+     9
+    ],
+    "100-199": [
+     1914,
+     14
+    ],
+    "200-299": [
+     1907,
+     3
+    ]
+   },
+   "tokens_per_thing": 0.1,
+   "tokens_base": 1902,
+   "r": 0.17
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "frames",
+   "n": 65,
+   "things_median": 136,
+   "tokens_mean": 7954,
+   "bins": {
+    "0-99": [
+     6126,
+     17
+    ],
+    "100-199": [
+     8564,
+     38
+    ],
+    "200-299": [
+     8747,
+     10
+    ]
+   },
+   "tokens_per_thing": 18.0,
+   "tokens_base": 5554,
+   "r": 0.63
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:plain",
+   "n": 66,
+   "things_median": 129.0,
+   "tokens_mean": 113602,
+   "bins": {
+    "0-99": [
+     47472,
+     17
+    ],
+    "100-199": [
+     153582,
+     39
+    ],
+    "200-299": [
+     70102,
+     10
+    ]
+   },
+   "tokens_per_thing": 118.1,
+   "tokens_base": 97893,
+   "r": 0.04
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "loci:recall",
+   "n": 65,
+   "things_median": 128,
+   "tokens_mean": 139368,
+   "bins": {
+    "0-99": [
+     82784,
+     18
+    ],
+    "100-199": [
+     163502,
+     42
+    ],
+    "300+": [
+     140337,
+     5
+    ]
+   },
+   "tokens_per_thing": 120.6,
+   "tokens_base": 121780,
+   "r": 0.09
+  },
+  {
+   "scenario": "home",
+   "model": "claude-haiku-4-5",
+   "arm": "log:plain",
+   "n": 65,
+   "things_median": 136,
+   "tokens_mean": 12188,
+   "bins": {
+    "0-99": [
+     8384,
+     17
+    ],
+    "100-199": [
+     12665,
+     38
+    ],
+    "200-299": [
+     16844,
+     10
+    ]
+   },
+   "tokens_per_thing": 56.4,
+   "tokens_base": 4678,
+   "r": 0.93
+  }
+ ],
+ "gates": {
+  "floor": {
+   "count": {
+    "floor": 0.0,
+    "chance": 0.423,
+    "n": 9,
+    "near_chance": true
+   },
+   "distance_now": {
+    "floor": 0.0,
+    "chance": 0.384,
+    "n": 7,
+    "near_chance": true
+   },
+   "ground_distance_now": {
+    "floor": 0.0,
+    "chance": 0.485,
+    "n": 1,
+    "near_chance": true
+   },
+   "heading": {
+    "floor": 0.0,
+    "chance": 0.25,
+    "majority": 0.688,
+    "n": 4,
+    "near_chance": true
+   },
+   "last_seen": {
+    "floor": 0.0,
+    "chance": 0.195,
+    "n": 7,
+    "near_chance": true
+   },
+   "looked_back": {
+    "floor": 0.0,
+    "chance": 0.5,
+    "majority": 0.65,
+    "n": 2,
+    "near_chance": true
+   },
+   "speed": {
+    "floor": 0.0,
+    "chance": 0.603,
+    "n": 6,
+    "near_chance": true
+   },
+   "vsi:object_abs_distance": {
+    "floor": 0.0,
+    "chance": 0.371,
+    "n": 2,
+    "near_chance": true
+   },
+   "vsi:object_counting": {
+    "floor": 0.0,
+    "chance": 0.386,
+    "n": 3,
+    "near_chance": true
+   },
+   "vsi:object_rel_direction_easy": {
+    "floor": 0.0,
+    "chance": 0.5,
+    "majority": 0.5,
+    "n": 3,
+    "near_chance": true
+   },
+   "vsi:object_rel_direction_hard": {
+    "floor": 0.0,
+    "chance": 0.25,
+    "majority": 0.346,
+    "n": 1,
+    "near_chance": true
+   },
+   "vsi:object_rel_direction_medium": {
+    "floor": 0.0,
+    "chance": 0.333,
+    "majority": 0.4,
+    "n": 1,
+    "near_chance": true
+   }
+  },
+  "floor_near_chance": true,
+  "loci_answers_without_loci": [],
+  "schema_failure_share": 0.0347,
+  "schema_ok": true,
+  "leaks": [],
+  "no_leaks": true,
+  "t0_families_never_answered": [
+   "vsi:object_size_estimation",
+   "vsi:room_size_estimation"
+  ],
+  "t0_ok": false,
+  "pass": false
+ },
+ "tapes": [
+  {
+   "package": "car-seed1",
+   "tape": "e2e/results/missions/t1-haiku/car-seed1/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 29,
+   "matched": 6,
+   "recall": 0.032,
+   "precision": 0.207,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.725,
+   "range_share": 1.0
+  },
+  {
+   "package": "car-seed1",
+   "tape": "e2e/results/missions/t1-haiku/car-seed1/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 90,
+   "matched": 5,
+   "recall": 0.027,
+   "precision": 0.056,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.25,
+   "range_share": 0.289
+  },
+  {
+   "package": "car-seed10",
+   "tape": "e2e/results/missions/t1-haiku/car-seed10/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 88,
+   "matched": 4,
+   "recall": 0.022,
+   "precision": 0.045,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.2,
+   "range_share": 0.364
+  },
+  {
+   "package": "car-seed10",
+   "tape": "e2e/results/missions/t1-haiku/car-seed10/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 114,
+   "matched": 5,
+   "recall": 0.027,
+   "precision": 0.044,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.85,
+   "range_share": 0.263
+  },
+  {
+   "package": "car-seed11",
+   "tape": "e2e/results/missions/t1-haiku/car-seed11/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 72,
+   "matched": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "bcubed_precision": null,
+   "bcubed_recall": null,
+   "bcubed_f1": null,
+   "labels_per_object": null,
+   "things_per_frame": 1.8,
+   "range_share": 1.0
+  },
+  {
+   "package": "car-seed11",
+   "tape": "e2e/results/missions/t1-haiku/car-seed11/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 23,
+   "matched": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "bcubed_precision": null,
+   "bcubed_recall": null,
+   "bcubed_f1": null,
+   "labels_per_object": null,
+   "things_per_frame": 0.575,
+   "range_share": 0.957
+  },
+  {
+   "package": "car-seed2",
+   "tape": "e2e/results/missions/t1-haiku/car-seed2/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 32,
+   "matched": 7,
+   "recall": 0.042,
+   "precision": 0.219,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.8,
+   "range_share": 0.875
+  },
+  {
+   "package": "car-seed2",
+   "tape": "e2e/results/missions/t1-haiku/car-seed2/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 28,
+   "matched": 7,
+   "recall": 0.042,
+   "precision": 0.25,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.7,
+   "range_share": 0.0
+  },
+  {
+   "package": "car-seed3",
+   "tape": "e2e/results/missions/t1-haiku/car-seed3/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 49,
+   "matched": 2,
+   "recall": 0.011,
+   "precision": 0.041,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.225,
+   "range_share": 0.041
+  },
+  {
+   "package": "car-seed3",
+   "tape": "e2e/results/missions/t1-haiku/car-seed3/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 72,
+   "matched": 1,
+   "recall": 0.005,
+   "precision": 0.014,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.8,
+   "range_share": 0.667
+  },
+  {
+   "package": "car-seed4",
+   "tape": "e2e/results/missions/t1-haiku/car-seed4/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 154,
+   "matched": 39,
+   "recall": 0.181,
+   "precision": 0.253,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.256,
+   "bcubed_f1": 0.408,
+   "labels_per_object": 1.1,
+   "things_per_frame": 3.85,
+   "range_share": 0.461
+  },
+  {
+   "package": "car-seed4",
+   "tape": "e2e/results/missions/t1-haiku/car-seed4/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 29,
+   "matched": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "bcubed_precision": null,
+   "bcubed_recall": null,
+   "bcubed_f1": null,
+   "labels_per_object": null,
+   "things_per_frame": 0.725,
+   "range_share": 0.828
+  },
+  {
+   "package": "car-seed6",
+   "tape": "e2e/results/missions/t1-haiku/car-seed6/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 24,
+   "matched": 4,
+   "recall": 0.02,
+   "precision": 0.167,
+   "bcubed_precision": 0.625,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 0.769,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.6,
+   "range_share": 0.0
+  },
+  {
+   "package": "car-seed6",
+   "tape": "e2e/results/missions/t1-haiku/car-seed6/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 48,
+   "matched": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "bcubed_precision": null,
+   "bcubed_recall": null,
+   "bcubed_f1": null,
+   "labels_per_object": null,
+   "things_per_frame": 1.2,
+   "range_share": 1.0
+  },
+  {
+   "package": "car-seed7",
+   "tape": "e2e/results/missions/t1-haiku/car-seed7/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 38,
+   "matched": 5,
+   "recall": 0.029,
+   "precision": 0.132,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.95,
+   "range_share": 0.711
+  },
+  {
+   "package": "car-seed7",
+   "tape": "e2e/results/missions/t1-haiku/car-seed7/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 40,
+   "matched": 8,
+   "recall": 0.046,
+   "precision": 0.2,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.0,
+   "range_share": 0.725
+  },
+  {
+   "package": "car-seed8",
+   "tape": "e2e/results/missions/t1-haiku/car-seed8/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 49,
+   "matched": 4,
+   "recall": 0.03,
+   "precision": 0.082,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.225,
+   "range_share": 0.571
+  },
+  {
+   "package": "car-seed8",
+   "tape": "e2e/results/missions/t1-haiku/car-seed8/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 51,
+   "matched": 4,
+   "recall": 0.03,
+   "precision": 0.078,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.275,
+   "range_share": 0.745
+  },
+  {
+   "package": "car-seed9",
+   "tape": "e2e/results/missions/t1-haiku/car-seed9/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 27,
+   "matched": 6,
+   "recall": 0.043,
+   "precision": 0.222,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 0.675,
+   "range_share": 0.889
+  },
+  {
+   "package": "car-seed9",
+   "tape": "e2e/results/missions/t1-haiku/car-seed9/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 49,
+   "matched": 3,
+   "recall": 0.021,
+   "precision": 0.061,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 1.225,
+   "range_share": 1.0
+  },
+  {
+   "package": "home-42446103",
+   "tape": "e2e/results/missions/t1-haiku/home-42446103/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 162,
+   "matched": 12,
+   "recall": 0.076,
+   "precision": 0.074,
+   "bcubed_precision": 0.833,
+   "bcubed_recall": 0.833,
+   "bcubed_f1": 0.833,
+   "labels_per_object": 1.111,
+   "things_per_frame": 4.05,
+   "range_share": 0.253
+  },
+  {
+   "package": "home-42446103",
+   "tape": "e2e/results/missions/t1-haiku/home-42446103/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 128,
+   "matched": 7,
+   "recall": 0.045,
+   "precision": 0.055,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 3.2,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-42897538",
+   "tape": "e2e/results/missions/t1-haiku/home-42897538/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 114,
+   "matched": 20,
+   "recall": 0.317,
+   "precision": 0.175,
+   "bcubed_precision": 0.708,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 0.829,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.85,
+   "range_share": 0.518
+  },
+  {
+   "package": "home-42897538",
+   "tape": "e2e/results/missions/t1-haiku/home-42897538/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 118,
+   "matched": 9,
+   "recall": 0.143,
+   "precision": 0.076,
+   "bcubed_precision": 0.852,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 0.92,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.95,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-42897541",
+   "tape": "e2e/results/missions/t1-haiku/home-42897541/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 150,
+   "matched": 12,
+   "recall": 0.214,
+   "precision": 0.08,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.595,
+   "bcubed_f1": 0.746,
+   "labels_per_object": 1.4,
+   "things_per_frame": 3.75,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-42897541",
+   "tape": "e2e/results/missions/t1-haiku/home-42897541/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 170,
+   "matched": 7,
+   "recall": 0.125,
+   "precision": 0.041,
+   "bcubed_precision": 0.786,
+   "bcubed_recall": 0.786,
+   "bcubed_f1": 0.786,
+   "labels_per_object": 1.25,
+   "things_per_frame": 4.25,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-42899461",
+   "tape": "e2e/results/missions/t1-haiku/home-42899461/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 235,
+   "matched": 7,
+   "recall": 0.074,
+   "precision": 0.03,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.571,
+   "bcubed_f1": 0.727,
+   "labels_per_object": 1.5,
+   "things_per_frame": 5.875,
+   "range_share": 0.6
+  },
+  {
+   "package": "home-42899461",
+   "tape": "e2e/results/missions/t1-haiku/home-42899461/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 114,
+   "matched": 2,
+   "recall": 0.021,
+   "precision": 0.018,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.85,
+   "range_share": 0.491
+  },
+  {
+   "package": "home-45662924",
+   "tape": "e2e/results/missions/t1-haiku/home-45662924/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 204,
+   "matched": 13,
+   "recall": 0.073,
+   "precision": 0.064,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.577,
+   "bcubed_f1": 0.732,
+   "labels_per_object": 1.571,
+   "things_per_frame": 5.1,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-45662924",
+   "tape": "e2e/results/missions/t1-haiku/home-45662924/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 130,
+   "matched": 7,
+   "recall": 0.039,
+   "precision": 0.054,
+   "bcubed_precision": 0.81,
+   "bcubed_recall": 0.857,
+   "bcubed_f1": 0.833,
+   "labels_per_object": 1.2,
+   "things_per_frame": 3.25,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47204552",
+   "tape": "e2e/results/missions/t1-haiku/home-47204552/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 137,
+   "matched": 11,
+   "recall": 0.066,
+   "precision": 0.08,
+   "bcubed_precision": 0.773,
+   "bcubed_recall": 0.788,
+   "bcubed_f1": 0.78,
+   "labels_per_object": 1.25,
+   "things_per_frame": 3.425,
+   "range_share": 0.942
+  },
+  {
+   "package": "home-47204552",
+   "tape": "e2e/results/missions/t1-haiku/home-47204552/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 155,
+   "matched": 11,
+   "recall": 0.066,
+   "precision": 0.071,
+   "bcubed_precision": 0.773,
+   "bcubed_recall": 0.818,
+   "bcubed_f1": 0.795,
+   "labels_per_object": 1.25,
+   "things_per_frame": 3.875,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333452",
+   "tape": "e2e/results/missions/t1-haiku/home-47333452/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 182,
+   "matched": 17,
+   "recall": 0.102,
+   "precision": 0.093,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.671,
+   "bcubed_f1": 0.803,
+   "labels_per_object": 1.5,
+   "things_per_frame": 4.55,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333452",
+   "tape": "e2e/results/missions/t1-haiku/home-47333452/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 130,
+   "matched": 8,
+   "recall": 0.048,
+   "precision": 0.062,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 1.0,
+   "labels_per_object": 1.0,
+   "things_per_frame": 3.25,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333457",
+   "tape": "e2e/results/missions/t1-haiku/home-47333457/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 102,
+   "matched": 12,
+   "recall": 0.083,
+   "precision": 0.118,
+   "bcubed_precision": 0.708,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 0.829,
+   "labels_per_object": 1.0,
+   "things_per_frame": 2.55,
+   "range_share": 0.922
+  },
+  {
+   "package": "home-47333457",
+   "tape": "e2e/results/missions/t1-haiku/home-47333457/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 461,
+   "matched": 23,
+   "recall": 0.159,
+   "precision": 0.05,
+   "bcubed_precision": 0.638,
+   "bcubed_recall": 0.812,
+   "bcubed_f1": 0.714,
+   "labels_per_object": 1.235,
+   "things_per_frame": 11.525,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333898",
+   "tape": "e2e/results/missions/t1-haiku/home-47333898/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 92,
+   "matched": 7,
+   "recall": 0.067,
+   "precision": 0.076,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.857,
+   "bcubed_f1": 0.923,
+   "labels_per_object": 1.2,
+   "things_per_frame": 2.3,
+   "range_share": 0.87
+  },
+  {
+   "package": "home-47333898",
+   "tape": "e2e/results/missions/t1-haiku/home-47333898/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 136,
+   "matched": 5,
+   "recall": 0.048,
+   "precision": 0.037,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.8,
+   "bcubed_f1": 0.889,
+   "labels_per_object": 1.25,
+   "things_per_frame": 3.4,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333899",
+   "tape": "e2e/results/missions/t1-haiku/home-47333899/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 136,
+   "matched": 14,
+   "recall": 0.113,
+   "precision": 0.103,
+   "bcubed_precision": 0.929,
+   "bcubed_recall": 0.571,
+   "bcubed_f1": 0.707,
+   "labels_per_object": 1.25,
+   "things_per_frame": 3.4,
+   "range_share": 0.0
+  },
+  {
+   "package": "home-47333899",
+   "tape": "e2e/results/missions/t1-haiku/home-47333899/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 142,
+   "matched": 14,
+   "recall": 0.113,
+   "precision": 0.099,
+   "bcubed_precision": 0.929,
+   "bcubed_recall": 1.0,
+   "bcubed_f1": 0.963,
+   "labels_per_object": 1.0,
+   "things_per_frame": 3.55,
+   "range_share": 0.042
+  },
+  {
+   "package": "home-47334103",
+   "tape": "e2e/results/missions/t1-haiku/home-47334103/claude-haiku-4-5-default-metadata",
+   "frames": 40,
+   "sightings": 122,
+   "matched": 9,
+   "recall": 0.125,
+   "precision": 0.074,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.852,
+   "bcubed_f1": 0.92,
+   "labels_per_object": 1.2,
+   "things_per_frame": 3.05,
+   "range_share": 0.016
+  },
+  {
+   "package": "home-47334103",
+   "tape": "e2e/results/missions/t1-haiku/home-47334103/claude-haiku-4-5-default-metadata-recall",
+   "frames": 40,
+   "sightings": 83,
+   "matched": 5,
+   "recall": 0.069,
+   "precision": 0.06,
+   "bcubed_precision": 1.0,
+   "bcubed_recall": 0.8,
+   "bcubed_f1": 0.889,
+   "labels_per_object": 1.25,
+   "things_per_frame": 2.075,
+   "range_share": 1.0
+  }
+ ]
+}

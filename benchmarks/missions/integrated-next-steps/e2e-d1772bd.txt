@@ -1,0 +1,4 @@
+=========================== short test summary info ===========================
+FAILED e2e/test_ladder.py::test_the_t2_and_t3_acceptance_holds_at_seed_1[lookalike-2-left]
+FAILED e2e/test_ladder.py::test_the_t2_and_t3_acceptance_holds_at_seed_1[lookalike-3-left]
+2 failed, 247 passed, 2 skipped, 7 xfailed in 380.14s (0:06:20)

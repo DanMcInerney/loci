@@ -1,0 +1,4 @@
+# loci attached beside the field server as its own MCP server; context lost at the forced losses (BUILD-PLAN §5)
+name = "loci"
+loci = true
+loss = true

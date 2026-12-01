@@ -1,0 +1,164 @@
+[
+  {
+    "scene": "rooms",
+    "seed": 1,
+    "rung": null,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 1,
+    "rung": 0,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 1,
+    "rung": 1,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 1,
+    "rung": 2,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 1,
+    "rung": 3,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 1,
+    "rung": 0,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 1,
+    "rung": 1,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 1,
+    "rung": 2,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 1,
+    "rung": 3,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "rooms",
+    "seed": 2,
+    "rung": null,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 2,
+    "rung": 0,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 2,
+    "rung": 1,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 2,
+    "rung": 2,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike",
+    "seed": 2,
+    "rung": 3,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 2,
+    "rung": 0,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 2,
+    "rung": 1,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 2,
+    "rung": 2,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  },
+  {
+    "scene": "lookalike_unwatched",
+    "seed": 2,
+    "rung": 3,
+    "all_record_hashes_verified": true,
+    "all_claims_including_retracted_audited": true,
+    "truth_handles_or_names": 0,
+    "independent_metric_recalculation": true
+  }
+]

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="0" skipped="0" tests="2" time="0.510" timestamp="2026-09-27T17:33:24.802151-04:00" hostname="test-runner"><testcase classname="" name="tests.test_answers" time="0.000"><error message="collection failure">ImportError while importing test module 'e2e/results/interface/schema-guide-repair/candidate/tests/test_answers.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.9-windows-x86_64-none\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+e2e\results\interface\schema-guide-repair\candidate\tests\test_answers.py:10: in &lt;module&gt;
+    from scenes import Frame, add_photo, sight
+E   ModuleNotFoundError: No module named 'scenes'</error></testcase><testcase classname="" name="tests.test_views_and_queries" time="0.000"><error message="collection failure">ImportError while importing test module 'e2e/results/interface/schema-guide-repair/candidate/tests/test_views_and_queries.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.9-windows-x86_64-none\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+e2e\results\interface\schema-guide-repair\candidate\tests\test_views_and_queries.py:6: in &lt;module&gt;
+    from scenes import Frame, add_photo, sight
+E   ModuleNotFoundError: No module named 'scenes'</error></testcase></testsuite></testsuites>

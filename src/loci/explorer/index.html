@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>loci explorer</title>
+<link rel="stylesheet" href="/style.css">
+<!-- Unmodified modules from three@0.160.0. The upstream MIT notice is in vendor/LICENSE. -->
+<script type="importmap">
+{"imports": {
+  "three": "/vendor/three.module.min.js",
+  "three/addons/controls/OrbitControls.js": "/vendor/OrbitControls.js",
+  "three/addons/renderers/CSS2DRenderer.js": "/vendor/CSS2DRenderer.js"
+}}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark">loci</span><span class="sub">explorer</span></div>
+  <div class="place" id="place" title="the place being explored (read-only)">&nbsp;</div>
+  <form class="search" id="search-form" role="search">
+    <input id="search" type="search" placeholder="Search things: &quot;red mug&quot;, &quot;sofa&quot;" autocomplete="off" aria-label="Search things">
+    <button type="submit" class="btn">Search</button>
+  </form>
+  <div class="bar-end">
+    <span class="counts" id="counts"></span>
+    <label class="live" title="Follow the agent: keep the map at the latest time as new looks arrive. Moving the time yourself, or pressing play, turns this off">
+      <input type="checkbox" id="live"><span class="dot"></span>Live
+    </label>
+    <span class="readonly" title="The explorer reads the place and writes nothing">read-only</span>
+  </div>
+</header>
+
+<aside class="side" id="side" aria-label="Layers and filters">
+  <section id="results-section" hidden>
+    <h2>Search results</h2>
+    <div id="results"></div>
+  </section>
+  <section>
+    <h2>Layers</h2>
+    <div class="switches" id="layers"></div>
+  </section>
+  <section>
+    <h2>Filters</h2>
+    <label class="field">Kind
+      <select id="f-kind"><option value="">all kinds</option></select>
+    </label>
+    <div class="field">Dynamics
+      <div class="chips" id="f-dynamics"></div>
+    </div>
+    <label class="field">Doubt above
+      <span class="inline"><input id="f-doubt" type="number" min="0" step="0.05" value="0"> <em>m (95% radius)</em></span>
+    </label>
+    <label class="field">Last seen before
+      <span class="inline"><input id="f-stale" type="number" min="0" step="1" placeholder="any"><select id="f-stale-unit">
+        <option value="60">minutes</option><option value="3600" selected>hours</option><option value="86400">days</option></select> <em>ago</em></span>
+    </label>
+    <button type="button" class="btn ghost" id="f-reset">Reset filters</button>
+  </section>
+  <section>
+    <h2>Things <span class="n" id="things-n"></span></h2>
+    <div id="things" class="list"></div>
+  </section>
+  <section>
+    <h2>Key</h2>
+    <div id="key" class="key"></div>
+  </section>
+</aside>
+
+<main class="viewport" id="viewport">
+  <div class="stage" id="stage">
+    <img id="frame-under" alt="" hidden>
+    <div id="gl"></div>
+  </div>
+  <div class="hud tl" id="hud"></div>
+  <div class="hud bl" id="hud-help">drag to orbit &middot; right-drag to pan &middot; wheel to zoom &middot; WASD / QE to fly &middot; click to select &middot; where labels crowd, hover a thing to see its own</div>
+  <div class="framecard" id="framecard" hidden>
+    <div class="cap"><strong id="framecard-title"></strong><button type="button" class="btn small" id="back">Back to map</button></div>
+    <img id="framecard-img" alt="the stored frame of the look being viewed">
+    <label class="check"><input type="checkbox" id="overlay"> Overlay frame behind the boxes</label>
+    <p class="note" id="framecard-note">The frame is shown as stored; the overlay is drawn in this browser only.</p>
+  </div>
+  <div class="empty" id="empty" hidden></div>
+</main>
+
+<aside class="inspector" id="inspector" hidden aria-live="polite"></aside>
+
+<footer class="timeline" id="timeline">
+  <div class="row">
+    <button type="button" class="btn icon" id="prev" title="Previous look">&#9198;</button>
+    <button type="button" class="btn icon primary" id="play" title="Play or pause (space)">&#9654;</button>
+    <button type="button" class="btn icon" id="next" title="Next look">&#9197;</button>
+    <select id="speed" title="Playback speed" aria-label="Playback speed">
+      <option value="0.5">0.5&times;</option><option value="1" selected>1&times;</option><option value="2">2&times;</option><option value="4">4&times;</option>
+    </select>
+    <div class="scrub">
+      <canvas id="ticks" height="18"></canvas>
+      <input type="range" id="slider" min="0" max="1000" step="1" value="1000" aria-label="World time">
+    </div>
+    <output id="clock" class="clock" for="slider"></output>
+  </div>
+  <div class="row known">
+    <label class="check"><input type="checkbox" id="known-latest" checked> Believed at: latest</label>
+    <input type="range" id="known" min="0" max="1000" step="1" value="1000" disabled aria-label="Believed at (record time)">
+    <output id="known-clock" class="clock"></output>
+    <span class="hint" id="known-hint">what the agent had written by then</span>
+  </div>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

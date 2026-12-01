@@ -1,0 +1,22 @@
+# SpatiotemporalBench 0.11.0 (release-060): 16 cases for compaction tests, 4 per robot and environment, 45-140 frames, 2-12 min
+# each for Haiku xhigh without compaction; ~98 memory questions across the families (19 October 2026).
+# amr / warehouse_a
+4fbee92f0e7d7374
+0faea2c488af642c
+0893a917df5bbca0
+572cd29e31de5b44
+# drone / downtown_a
+138174cbd8cc5191
+127557fc175e314f
+0c18af66b9dacf70
+597d6cfc7deab222
+# helper / apartment_a
+2a3bdfd1e0fec093
+0b29b8dc4f4d5002
+0adaf8feb10a192b
+494174b100946ed8
+# vacuum / apartment_a
+4a34a45e429869d8
+01e43d7d095e9f76
+3d068aa1b0a20648
+400243f8f64f62ad

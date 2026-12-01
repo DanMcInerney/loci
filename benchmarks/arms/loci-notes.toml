@@ -1,0 +1,5 @@
+# loci with the look note: after each loss the loop marks the restart and carries loci's own reply line into the next packets
+name = "loci-notes"
+loci = true
+loss = true
+look_notes = true

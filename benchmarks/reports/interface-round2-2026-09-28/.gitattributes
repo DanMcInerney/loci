@@ -1,0 +1,2 @@
+# Preserve exact audit artifact bytes and their SHA-256 manifests on checkout.
+** -text whitespace=trailing-space,space-before-tab,cr-at-eol

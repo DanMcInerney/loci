@@ -1,0 +1,864 @@
+{
+  "experiment": "R1a",
+  "trial": "answerability-1",
+  "plan_sha256": "7b62265a765bfa7473dead33577e87fc5000a1b30a6c052b5592d5ccde3bcef6",
+  "model": "gpt-6-sol",
+  "effort": "high",
+  "complete_session": true,
+  "complete_experiment": false,
+  "pilot_status": "pilot_incomplete",
+  "questions_planned": 37,
+  "answers_returned": 37,
+  "answer_ids_match_exactly": true,
+  "tool_calls": {
+    "loci.view": 32,
+    "loci.query": 2
+  },
+  "error_calls": 5,
+  "native_non_mcp_calls": [],
+  "image_events": 26,
+  "distinct_image_hashes": 20,
+  "native_images_match_exact_frozen_raw_frame_bytes": true,
+  "native_image_log_truncations": 0,
+  "usage": {
+    "input_tokens": 342277,
+    "cached_input_tokens": 310144,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6666,
+    "reasoning_output_tokens": 4442
+  },
+  "uncached_input_tokens": 32133,
+  "seconds": 224.7110912000062,
+  "grade_descriptive_only": {
+    "mean_partial_credit": 0.6324324324324324,
+    "total": 37,
+    "discriminative_mean": 0.6222222222222222,
+    "discriminative_total": 36,
+    "per_kind": {
+      "where": {
+        "mean": 1.0,
+        "total": 12
+      },
+      "with": {
+        "mean": 0.7333333333333334,
+        "total": 6
+      },
+      "order": {
+        "mean": 0.3333333333333333,
+        "total": 12
+      },
+      "side": {
+        "mean": 0.0,
+        "total": 1
+      },
+      "count": {
+        "mean": 0.4,
+        "total": 5
+      },
+      "present": {
+        "mean": 1.0,
+        "total": 1
+      }
+    },
+    "unknown_count": 1,
+    "questions": [
+      {
+        "id": "v2-where-001",
+        "kind": "where",
+        "value": "frame-00014",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-002",
+        "kind": "where",
+        "value": "frame-00014",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-001",
+        "kind": "with",
+        "value": [
+          "chair",
+          "shelf",
+          "sofa",
+          "stool",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-001",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-side-001",
+        "kind": "side",
+        "value": "left",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-count-001",
+        "kind": "count",
+        "value": 3,
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-003",
+        "kind": "where",
+        "value": "frame-00017",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-004",
+        "kind": "where",
+        "value": "frame-00017",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-002",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "shelf",
+          "table"
+        ],
+        "unknown": null,
+        "score": 0.6
+      },
+      {
+        "id": "v2-order-002",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-002",
+        "kind": "count",
+        "value": 2,
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-where-005",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-006",
+        "kind": "where",
+        "value": "frame-00017",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-003",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "sofa",
+          "stool",
+          "table"
+        ],
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-003",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-count-003",
+        "kind": "count",
+        "value": 1,
+        "unknown": null,
+        "score": 0.5
+      },
+      {
+        "id": "v2-where-007",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-008",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-004",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "shelf",
+          "stool"
+        ],
+        "unknown": null,
+        "score": 0.6
+      },
+      {
+        "id": "v2-order-004",
+        "kind": "order",
+        "value": "cabinet",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-count-004",
+        "kind": "count",
+        "value": 2,
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-where-009",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-010",
+        "kind": "where",
+        "value": "frame-00003",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-005",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "shelf",
+          "sofa"
+        ],
+        "unknown": null,
+        "score": 0.6
+      },
+      {
+        "id": "v2-order-005",
+        "kind": "order",
+        "value": "shelf",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-count-005",
+        "kind": "count",
+        "value": 1,
+        "unknown": null,
+        "score": 0.5
+      },
+      {
+        "id": "v2-where-011",
+        "kind": "where",
+        "value": "frame-00017",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-where-012",
+        "kind": "where",
+        "value": "frame-00017",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-with-006",
+        "kind": "with",
+        "value": [
+          "cabinet",
+          "chair",
+          "shelf"
+        ],
+        "unknown": null,
+        "score": 0.6
+      },
+      {
+        "id": "v2-order-006",
+        "kind": "order",
+        "value": "sofa",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-order-007",
+        "kind": "order",
+        "value": "stool",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-order-008",
+        "kind": "order",
+        "value": "stool",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-009",
+        "kind": "order",
+        "value": "shelf",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-order-010",
+        "kind": "order",
+        "value": "stool",
+        "unknown": null,
+        "score": 1.0
+      },
+      {
+        "id": "v2-order-011",
+        "kind": "order",
+        "value": "sofa",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-order-012",
+        "kind": "order",
+        "value": "stool",
+        "unknown": null,
+        "score": 0.0
+      },
+      {
+        "id": "v2-present-001",
+        "kind": "present",
+        "value": null,
+        "unknown": "The retained photos do not show whether the cabinet remained after the capture sequence ended.",
+        "score": 1.0
+      }
+    ]
+  },
+  "calls": [
+    {
+      "id": "item_1",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "brief"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_2",
+      "tool": "loci.query",
+      "arguments": {
+        "op": "evidence"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_3",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00000.png",
+        "annotated": false
+      },
+      "errors": [
+        "unknown_subject"
+      ]
+    },
+    {
+      "id": "item_4",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00001.png",
+        "annotated": false
+      },
+      "errors": [
+        "unknown_subject"
+      ]
+    },
+    {
+      "id": "item_5",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00002.png",
+        "annotated": false
+      },
+      "errors": [
+        "unknown_subject"
+      ]
+    },
+    {
+      "id": "item_6",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003.png",
+        "annotated": false
+      },
+      "errors": [
+        "unknown_subject"
+      ]
+    },
+    {
+      "id": "item_7",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00004.png",
+        "annotated": false
+      },
+      "errors": [
+        "unknown_subject"
+      ]
+    },
+    {
+      "id": "item_8",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00000",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_9",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00001",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_10",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00002",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_11",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_12",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00004",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_13",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00005",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_14",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00006",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_15",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00007",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_16",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00008",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_17",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00009",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_18",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00010",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_19",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00011",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_20",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00012",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_21",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00013",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_22",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00014",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_23",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00015",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_24",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00016",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_25",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00017",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_26",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00018",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_27",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00019",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_29",
+      "tool": "loci.query",
+      "arguments": {
+        "op": "claims"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_30",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_31",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00017",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_32",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_33",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_34",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "frame-00003",
+        "annotated": false
+      },
+      "errors": []
+    },
+    {
+      "id": "item_35",
+      "tool": "loci.view",
+      "arguments": {
+        "kind": "photo",
+        "photo": "e-3aa8cf2c38e5de6d#box=0,0,130,130",
+        "annotated": false
+      },
+      "errors": []
+    }
+  ],
+  "images": [
+    {
+      "call": "item_8",
+      "sha256": "b1a1fa33467169268aaf654283a28c878737d31f2b06d04cea7297f37354ed86",
+      "bytes": 75953
+    },
+    {
+      "call": "item_9",
+      "sha256": "13e27e4f40529ec20f86cbaef0cc9f48ce3cfc672978c4c65a9ca0826b7a62ae",
+      "bytes": 66453
+    },
+    {
+      "call": "item_10",
+      "sha256": "420e4e4959152d0b7f5f92db7471d5f8c284409fbf88c10de4b6a272ad5afe64",
+      "bytes": 83581
+    },
+    {
+      "call": "item_11",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    },
+    {
+      "call": "item_12",
+      "sha256": "23e9bb9e1f2d164abd128d5f660c31c95385c9b4d7af7b5d334f74b7af78ffdb",
+      "bytes": 73920
+    },
+    {
+      "call": "item_13",
+      "sha256": "11dff526abb99bbeb682d63a690ba42796378dbed2d88c6009b24b2048bdaeab",
+      "bytes": 80236
+    },
+    {
+      "call": "item_14",
+      "sha256": "aa499a6eefea693c95bef54d8ffe303b26e9a635574423d8ffa9d325987f5c13",
+      "bytes": 82544
+    },
+    {
+      "call": "item_15",
+      "sha256": "36cfe3eb0cc290f1976691d3e7d73b0f611849e868b7e2c132eefcf2be845e04",
+      "bytes": 66303
+    },
+    {
+      "call": "item_16",
+      "sha256": "5904bce920b8a5de749eff22b9bb995bd5c94878c3066ba6b542bb1fbad85a0e",
+      "bytes": 70233
+    },
+    {
+      "call": "item_17",
+      "sha256": "c1da62c9237460552f744b9d65c8e3878425e12fb0b52c7d0e29b0f93f72e082",
+      "bytes": 83926
+    },
+    {
+      "call": "item_18",
+      "sha256": "799275b98e031f95def52abc02707b41ecc1fe819240493b1af631b08cf6887a",
+      "bytes": 79174
+    },
+    {
+      "call": "item_19",
+      "sha256": "af8c7d4770e4e98bc711424abf0d74aa68c15a1d9b7aa2ffce2636ffee600f6e",
+      "bytes": 61214
+    },
+    {
+      "call": "item_20",
+      "sha256": "d311bc16bc1bd87a929a0069f24bf12219eccab341da11bbcd01c9cd67cca77e",
+      "bytes": 54854
+    },
+    {
+      "call": "item_21",
+      "sha256": "f65ef52e70f24e2f2011da3cf05a24d53e1f31ba9d2bafda3a01979e34c8783a",
+      "bytes": 60351
+    },
+    {
+      "call": "item_22",
+      "sha256": "7c5ec02416a8b154ea2f34ed43690dd1101e3e9549e30d1340369aaa10adaf36",
+      "bytes": 71005
+    },
+    {
+      "call": "item_23",
+      "sha256": "e455bd291275ee8c69760d80fd4df596d4d8922998637d20f8a793f4c2a3831b",
+      "bytes": 72218
+    },
+    {
+      "call": "item_24",
+      "sha256": "75d846dda607e5d2fa59a8d74ec527f3b9219904ad2ba938579d83d9b3cb4e17",
+      "bytes": 67476
+    },
+    {
+      "call": "item_25",
+      "sha256": "e99d93d926bca981e3640981278bd6d14666aa9706a7a4cb2f34012bf0b5a7f1",
+      "bytes": 91020
+    },
+    {
+      "call": "item_26",
+      "sha256": "658aae831df6d9b435e8793803374e1f765d35ffd5bbcd65e903cf734e8601fa",
+      "bytes": 88355
+    },
+    {
+      "call": "item_27",
+      "sha256": "1af9133d05272ed40800bcbe045f75f50ca09885a2de2e7605421a01128339cb",
+      "bytes": 81655
+    },
+    {
+      "call": "item_30",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    },
+    {
+      "call": "item_31",
+      "sha256": "e99d93d926bca981e3640981278bd6d14666aa9706a7a4cb2f34012bf0b5a7f1",
+      "bytes": 91020
+    },
+    {
+      "call": "item_32",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    },
+    {
+      "call": "item_33",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    },
+    {
+      "call": "item_34",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    },
+    {
+      "call": "item_35",
+      "sha256": "3aa8cf2c38e5de6d8e1e76c93777ccb760f1f9e8d855e2f74565589d25b19857",
+      "bytes": 87582
+    }
+  ],
+  "artifacts_sha256": {
+    "request.json": "de49977c037c1a0ffb0ea83e9d253c5668f153c8c4fa6b9bc7161d2fd3ff8d5d",
+    "session.json": "0b1d0b3695eeb1944d616bcde980abf50f5aae04487d3e9526a2d01e6f7c185a",
+    "native-transcript.jsonl": "6ff7d380497d48cc13c531785f3973fa84bf7437495dbaa3091ddad22a14e0f0",
+    "transcript.jsonl": "1e3b646c7c2984dd26d9f0708960c350dcde687e876afc8fd459366401b7370b"
+  },
+  "limits": [
+    "One of two required raw answerability samples completed; no no-evidence sample. Eligibility and R1b instrument conclusions are unavailable.",
+    "37 deterministic candidates were generated (target approximately 40); 37 exact schema answers returned.",
+    "The next fixed 160000-token reservation cannot fit the 57723 remaining input-token capacity.",
+    "Raw session grade is descriptive only and is not a memory score or an instrument validation.",
+    "Actual bank feasibility independently fails before model outcomes: side=1 available versus 3 required. The cap caused runtime stop; it is not the only barrier to a validated instrument."
+  ],
+  "bank_kind_counts": {
+    "where": 12,
+    "with": 6,
+    "order": 12,
+    "side": 1,
+    "count": 5,
+    "present": 1
+  },
+  "bank_feasibility": {
+    "eligible_to_validate_instrument": false,
+    "insufficient_kinds": {
+      "side": {
+        "available": 1,
+        "required": 3
+      }
+    },
+    "result_independent": true,
+    "blocker": "The frozen bank has one side question, fewer than the three required side survivors; the pilot cannot produce the prespecified retained bank regardless of answers."
+  }
+}

@@ -1,0 +1,1480 @@
+{
+  "experiment": "E1-host-surface-v1",
+  "harness": "codex",
+  "planned_sessions": 12,
+  "trials": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat1",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e448-2a29-7491-b11d-a577b65cb3cc",
+      "duration_seconds": 75.20539669995196,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 89736,
+        "cached_input_tokens": 56576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3598,
+        "reasoning_output_tokens": 3126
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": false,
+            "calls_to_first_retrieval_success": null
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 4
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 5
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 8,
+        "validation_errors": 1,
+        "validation_errors_per_call": 0.125,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat1/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat1/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat1/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat1/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat1",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e449-4e07-78a0-a891-31d74ec0218b",
+      "duration_seconds": 116.37984199996572,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 198458,
+        "cached_input_tokens": 141824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5584,
+        "reasoning_output_tokens": 4451
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 24
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 13
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 14
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 26,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat1/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat1/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat1/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat1/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat2",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44b-c929-73c0-bbeb-366bfbad7263",
+      "duration_seconds": 171.1782176999841,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 145428,
+        "cached_input_tokens": 103168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7356,
+        "reasoning_output_tokens": 6333
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 12
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 13
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 20
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 16
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 17
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 22,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat2/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat2/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat2/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat2/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat2",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44b-c938-7091-b44a-8bd0e92a58fa",
+      "duration_seconds": 107.44621940003708,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 164382,
+        "cached_input_tokens": 120576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4546,
+        "reasoning_output_tokens": 3375
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 1
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 5
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 14,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat2/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat2/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat2/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat2/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat3",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44d-6d74-7b20-8aa0-72c914e91f68",
+      "duration_seconds": 121.21151249995455,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 189697,
+        "cached_input_tokens": 132864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4963,
+        "reasoning_output_tokens": 4035
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 1
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 5
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 11,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat3/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat3/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat3/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-old-repeat3/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat3",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44e-666a-7a42-a7b4-939a69808cb1",
+      "duration_seconds": 84.7724912998965,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 108091,
+        "cached_input_tokens": 67584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3632,
+        "reasoning_output_tokens": 2871
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": false,
+            "calls_to_first_retrieval_success": null
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 13
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 14
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 16,
+        "validation_errors": 1,
+        "validation_errors_per_call": 0.0625,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat3/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat3/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat3/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-luna-fitted-repeat3/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat1",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-483f-7d92-bb0d-4ef5ae7fcbc1",
+      "duration_seconds": 27.048769499990158,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 93880,
+        "cached_input_tokens": 59264,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 925,
+        "reasoning_output_tokens": 186
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 4
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 11,
+        "validation_errors": 1,
+        "validation_errors_per_call": 0.09090909090909091,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat1/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat1/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat1/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat1/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat1",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-b151-7f51-8cfc-5a9d4b8cb556",
+      "duration_seconds": 53.034249800024554,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 104012,
+        "cached_input_tokens": 69888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1122,
+        "reasoning_output_tokens": 248
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 12
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 18
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 14
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 18,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat1/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat1/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat1/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat1/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat2",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-b11f-7aa1-b5a9-b121532ad1a8",
+      "duration_seconds": 36.91589650011156,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 134842,
+        "cached_input_tokens": 108800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1323,
+        "reasoning_output_tokens": 245
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 12
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 18
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 14
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 18,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat2/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat2/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat2/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat2/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat2",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-428f-7422-a86c-46d4cdeebe7a",
+      "duration_seconds": 28.95737720001489,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 93874,
+        "cached_input_tokens": 59392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 970,
+        "reasoning_output_tokens": 236
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 4
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 10,
+        "validation_errors": 1,
+        "validation_errors_per_call": 0.1,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat2/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat2/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat2/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat2/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat3",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-832e-7891-a299-53cdd95009de",
+      "duration_seconds": 31.72263940004632,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 122647,
+        "cached_input_tokens": 84608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 997,
+        "reasoning_output_tokens": 316
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 1
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 2
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 3
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 4
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 6
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 7
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 8
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 10,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat3/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat3/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat3/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-old-repeat3/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat3",
+      "kind": "live",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-b4ca-79b0-8727-61719a0413e1",
+      "duration_seconds": 26.993850199971348,
+      "model_turns": null,
+      "tokens": {
+        "input_tokens": 102566,
+        "cached_input_tokens": 70016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 743,
+        "reasoning_output_tokens": 177
+      },
+      "dollars": null,
+      "missing_features": [
+        "builtin_patch_tool_absence",
+        "dollars",
+        "model_turn_limit"
+      ],
+      "usage_note": "Codex reports native token usage, including cached input when present; billed dollars and model turns are unavailable.",
+      "record_intact": true,
+      "event_log_complete": true,
+      "event_log_errors": [],
+      "metrics": {
+        "tasks": {
+          "q1": {
+            "op": "near",
+            "expected": 4,
+            "actual": 4,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 9
+          },
+          "q2": {
+            "op": "changes",
+            "expected": 0,
+            "actual": 0,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 10
+          },
+          "q3": {
+            "op": "camera_path",
+            "expected": 316.684,
+            "actual": 316.684,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 11
+          },
+          "q4": {
+            "op": "find",
+            "expected": 36,
+            "actual": 36,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 12
+          },
+          "q5": {
+            "op": "entities",
+            "expected": 89,
+            "actual": 89,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 13
+          },
+          "q6": {
+            "op": "at",
+            "expected": "placed",
+            "actual": "placed",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 14
+          },
+          "q7": {
+            "op": "agenda",
+            "expected": 3,
+            "actual": 3,
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 15
+          },
+          "q8": {
+            "op": "brief",
+            "expected": "Resume the north loop after checkpoint amber.",
+            "actual": "Resume the north loop after checkpoint amber.",
+            "passed": true,
+            "operation_used": true,
+            "calls_to_first_retrieval_success": 1
+          }
+        },
+        "tasks_passed": 8,
+        "tasks_total": 8,
+        "tool_calls": 16,
+        "validation_errors": 0,
+        "validation_errors_per_call": 0.0,
+        "runtime_tool_errors": 0
+      },
+      "artifacts": {
+        "transcript.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat3/transcript.jsonl",
+        "stderr.txt": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat3/stderr.txt",
+        "events.jsonl": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat3/events.jsonl",
+        "place": "e2e/results/interface/e1-codex-live-v1/gpt-6-sol-fitted-repeat3/place"
+      },
+      "transcript_review": {
+        "status": "pending",
+        "required": "Review at least three question/tool exchanges per trial."
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "status": "available",
+      "arms": {
+        "old": {
+          "sessions": 3,
+          "tasks_passed": 24,
+          "tasks_total": 24,
+          "calls": 33,
+          "validation_errors": 1,
+          "operation_repeats": {
+            "near": 3,
+            "changes": 3,
+            "camera_path": 3,
+            "find": 2,
+            "entities": 3,
+            "at": 3,
+            "agenda": 3,
+            "brief": 3
+          },
+          "error_rate": 0.030303030303030304
+        },
+        "fitted": {
+          "sessions": 3,
+          "tasks_passed": 24,
+          "tasks_total": 24,
+          "calls": 64,
+          "validation_errors": 1,
+          "operation_repeats": {
+            "near": 3,
+            "changes": 3,
+            "camera_path": 3,
+            "find": 2,
+            "entities": 3,
+            "at": 3,
+            "agenda": 3,
+            "brief": 3
+          },
+          "error_rate": 0.015625
+        }
+      },
+      "accepted": true
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "status": "available",
+      "arms": {
+        "old": {
+          "sessions": 3,
+          "tasks_passed": 24,
+          "tasks_total": 24,
+          "calls": 31,
+          "validation_errors": 2,
+          "operation_repeats": {
+            "near": 3,
+            "changes": 3,
+            "camera_path": 3,
+            "find": 3,
+            "entities": 3,
+            "at": 3,
+            "agenda": 3,
+            "brief": 3
+          },
+          "error_rate": 0.06451612903225806
+        },
+        "fitted": {
+          "sessions": 3,
+          "tasks_passed": 24,
+          "tasks_total": 24,
+          "calls": 52,
+          "validation_errors": 0,
+          "operation_repeats": {
+            "near": 3,
+            "changes": 3,
+            "camera_path": 3,
+            "find": 3,
+            "entities": 3,
+            "at": 3,
+            "agenda": 3,
+            "brief": 3
+          },
+          "error_rate": 0.0
+        }
+      },
+      "accepted": true
+    }
+  ],
+  "transcript_review": "pending; metric output is not transcript inspection",
+  "pending_cells": [],
+  "run_complete": true
+}

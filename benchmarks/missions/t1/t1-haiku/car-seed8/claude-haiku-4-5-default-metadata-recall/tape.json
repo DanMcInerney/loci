@@ -1,0 +1,1956 @@
+{
+ "package": "car-seed8",
+ "model": "claude-haiku-4-5",
+ "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+ "frames": [
+  {
+   "index": 0,
+   "frame_id": "frame-00000",
+   "photo": "e-0580a8149aff055a",
+   "time": "2026-09-29T12:00:00.004000Z",
+   "t_s": 0.004,
+   "pose": {
+    "position_m": [
+     -47.731,
+     -33.416,
+     13.508
+    ],
+    "rotation_xyzw": [
+     0.4979959999839366,
+     -0.5019959999840636,
+     0.5019959999840636,
+     -0.4979959999839366
+    ]
+   },
+   "recorded_at": "2026-09-29T23:40:40.574345Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        40,
+        240,
+        80,
+        280
+       ],
+       "kind": "car",
+       "range_m": 15,
+       "range_sigma_m": 3,
+       "ref": "new",
+       "handle": "car-0122",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "pedestrian",
+      "other-vehicle"
+     ],
+     "note": "Green marker on left side of road in urban environment with tall buildings. Camera elevated, looking down street.",
+     "recorded_at": "2026-09-29T23:40:40.574345Z"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "frame_id": "frame-00001",
+   "photo": "e-2530c473b8ad0946",
+   "time": "2026-09-29T12:00:01.500000Z",
+   "t_s": 1.5,
+   "pose": {
+    "position_m": [
+     -45.88,
+     -33.573,
+     13.954
+    ],
+    "rotation_xyzw": [
+     0.6097681944804927,
+     -0.6024951925591997,
+     0.3619391151387127,
+     -0.3663091167624777
+    ]
+   },
+   "recorded_at": "2026-09-29T23:40:48.058142Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        210,
+        160,
+        250,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 13.5,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car directly ahead on road, centered in frame. Camera has moved forward and closer to the car.",
+     "recorded_at": "2026-09-29T23:40:48.058142Z"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "frame_id": "frame-00002",
+   "photo": "e-e3a1d24acc0f4a9e",
+   "time": "2026-09-29T12:00:03.000000Z",
+   "t_s": 3.0,
+   "pose": {
+    "position_m": [
+     -31.627,
+     -33.305,
+     15.292
+    ],
+    "rotation_xyzw": [
+     -0.6747320914281226,
+     0.676083092156578,
+     -0.20955102840700665,
+     0.20913302838115402
+    ]
+   },
+   "recorded_at": "2026-09-29T23:40:55.657759Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        230,
+        55,
+        270,
+        95
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 22,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car viewed from angled perspective, camera has shifted to the right side of the road.",
+     "recorded_at": "2026-09-29T23:40:55.657759Z"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "frame_id": "frame-00003",
+   "photo": "e-ebd043b52f1198b3",
+   "time": "2026-09-29T12:00:04.500000Z",
+   "t_s": 4.5,
+   "pose": {
+    "position_m": [
+     -15.275,
+     -32.971,
+     14.753
+    ],
+    "rotation_xyzw": [
+     -0.6443480491607795,
+     0.7122330545544766,
+     -0.2064950156546699,
+     0.18681401424598304
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:00.877675Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        210,
+        120,
+        260,
+        170
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 26,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car centered in frame, camera continuing rightward motion around it.",
+     "recorded_at": "2026-09-29T23:41:00.877675Z"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "frame_id": "frame-00004",
+   "photo": "e-8e2ad068ccd669a7",
+   "time": "2026-09-29T12:00:06.000000Z",
+   "t_s": 6.0,
+   "pose": {
+    "position_m": [
+     -7.975,
+     -32.443,
+     15.08
+    ],
+    "rotation_xyzw": [
+     0.6792759696912588,
+     -0.6731899697671352,
+     0.20570699095024697,
+     -0.2075669908713015
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:05.619532Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        240,
+        130,
+        300,
+        180
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 27,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible to the right of center, camera moving rightward around the car.",
+     "recorded_at": "2026-09-29T23:41:05.619532Z"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "frame_id": "frame-00005",
+   "photo": "e-96babf2489c75bad",
+   "time": "2026-09-29T12:00:07.500000Z",
+   "t_s": 7.5,
+   "pose": {
+    "position_m": [
+     -7.943,
+     -35.137,
+     14.165
+    ],
+    "rotation_xyzw": [
+     -0.5816918920589059,
+     0.7013608700234139,
+     -0.31710794115527896,
+     0.26300195111233127
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:10.813387Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        140,
+        120,
+        200,
+        170
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 28,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible to the left-center, camera has shifted position, viewing car from different angle.",
+     "recorded_at": "2026-09-29T23:41:10.813387Z"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "frame_id": "frame-00006",
+   "photo": "e-df303ae67a20770f",
+   "time": "2026-09-29T12:00:09.000000Z",
+   "t_s": 9.0,
+   "pose": {
+    "position_m": [
+     3.838,
+     -32.643,
+     14.997
+    ],
+    "rotation_xyzw": [
+     0.6946267114429159,
+     -0.5831767578567847,
+     0.2708198873596866,
+     -0.3225758660137762
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:16.916665Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        150,
+        360,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 20,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible right-center in road. Camera has circled around to the right side of the car.",
+     "recorded_at": "2026-09-29T23:41:16.916665Z"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "frame_id": "frame-00007",
+   "photo": "e-fd9ed58f0a80d60a",
+   "time": "2026-09-29T12:00:10.500000Z",
+   "t_s": 10.5,
+   "pose": {
+    "position_m": [
+     18.65,
+     -34.217,
+     14.949
+    ],
+    "rotation_xyzw": [
+     -0.6390409160051312,
+     0.7113559063506818,
+     -0.217647971455339,
+     0.1955219746659895
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:21.622432Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        180,
+        90,
+        240,
+        150
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 25,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible left of center on road.",
+     "recorded_at": "2026-09-29T23:41:21.622432Z"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "frame_id": "frame-00008",
+   "photo": "e-4e4c733e7102be0b",
+   "time": "2026-09-29T12:00:12.000000Z",
+   "t_s": 12.0,
+   "pose": {
+    "position_m": [
+     32.493,
+     -32.06,
+     16.064
+    ],
+    "rotation_xyzw": [
+     0.9618085785383701,
+     -0.06395597198091117,
+     0.017658992266227146,
+     -0.26555988343143105
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:26.721770Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        210,
+        200,
+        290,
+        320
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 30,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible in lower-center portion of frame. Camera is now to the right and slightly elevated.",
+     "recorded_at": "2026-09-29T23:41:26.721770Z"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "frame_id": "frame-00009",
+   "photo": "e-f86f858a95bda12a",
+   "time": "2026-09-29T12:00:13.500000Z",
+   "t_s": 13.5,
+   "pose": {
+    "position_m": [
+     36.94,
+     -31.922,
+     16.37
+    ],
+    "rotation_xyzw": [
+     0.8974597875392524,
+     0.22734494607211153,
+     -0.09282197810601794,
+     -0.3664209132998253
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:31.317483Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        250,
+        120,
+        330,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 32,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car viewed from elevated angle, camera positioned right and above the car.",
+     "recorded_at": "2026-09-29T23:41:31.317483Z"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "frame_id": "frame-00010",
+   "photo": "e-9aaa66a7fc281768",
+   "time": "2026-09-29T12:00:15.000000Z",
+   "t_s": 15.0,
+   "pose": {
+    "position_m": [
+     35.284,
+     -27.76,
+     14.818
+    ],
+    "rotation_xyzw": [
+     0.8965898290188218,
+     0.13147597506097228,
+     -0.061356988133807126,
+     -0.4184209201442152
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:36.459614Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        260,
+        130,
+        340,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 28,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      },
+      {
+       "box": [
+        360,
+        20,
+        440,
+        100
+       ],
+       "kind": "sphere",
+       "ref": "new",
+       "handle": "sphere-549b",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible center-left. Green sphere visible in upper right - unfamiliar object.",
+     "recorded_at": "2026-09-29T23:41:36.459614Z"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "frame_id": "frame-00011",
+   "photo": "e-ff1c56115888c287",
+   "time": "2026-09-29T12:00:16.500000Z",
+   "t_s": 16.5,
+   "pose": {
+    "position_m": [
+     35.601,
+     -15.076,
+     15.239
+    ],
+    "rotation_xyzw": [
+     0.9156965563165562,
+     -0.023720014397969717,
+     0.010388006468282066,
+     -0.4010352438445229
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:42.208338Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        180,
+        180,
+        260,
+        250
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 26,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        80,
+        380,
+        180
+       ],
+       "kind": "sphere",
+       "p_same": 0.8,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in lower-left. Green sphere with pole support visible upper-center. Camera now viewing from right-front angle.",
+     "recorded_at": "2026-09-29T23:41:42.208338Z"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "frame_id": "frame-00012",
+   "photo": "e-87bc14393a2792c2",
+   "time": "2026-09-29T12:00:18.000000Z",
+   "t_s": 18.0,
+   "pose": {
+    "position_m": [
+     31.013,
+     -0.993,
+     15.368
+    ],
+    "rotation_xyzw": [
+     0.8200729866908189,
+     0.3997899934772605,
+     -0.17942299726728375,
+     -0.3680429942192352
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:47.420331Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Camera now focused on building structure, car is out of view. This appears to be close to a large structure/corner.",
+     "recorded_at": "2026-09-29T23:41:47.420331Z"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "frame_id": "frame-00013",
+   "photo": "e-aa8ca89cd114444c",
+   "time": "2026-09-29T12:00:19.500000Z",
+   "t_s": 19.5,
+   "pose": {
+    "position_m": [
+     28.118,
+     6.521,
+     18.765
+    ],
+    "rotation_xyzw": [
+     0.4929700401348445,
+     0.8102200660931571,
+     -0.2708590220533585,
+     -0.16480101343805478
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:51.947039Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Still no car visible. Camera is elevated and looking at architectural surfaces/structures.",
+     "recorded_at": "2026-09-29T23:41:51.947039Z"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "frame_id": "frame-00014",
+   "photo": "e-a7b2cc643bd2c74e",
+   "time": "2026-09-29T12:00:21.000000Z",
+   "t_s": 21.0,
+   "pose": {
+    "position_m": [
+     28.165,
+     7.387,
+     22.264
+    ],
+    "rotation_xyzw": [
+     -0.06221099654871342,
+     0.9426769462546541,
+     -0.32714498134835174,
+     0.021589998918359055
+    ]
+   },
+   "recorded_at": "2026-09-29T23:41:58.179063Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        60,
+        200,
+        140,
+        280
+       ],
+       "kind": "sphere",
+       "p_same": 0.9,
+       "range_m": 21.5,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        290,
+        100,
+        320,
+        140
+       ],
+       "kind": "car",
+       "p_same": 0.85,
+       "range_m": 37,
+       "range_sigma_m": 4,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Both objects visible again. Green sphere in foreground lower-left. Blue car visible far back on road. Camera is elevated, looking down the road.",
+     "recorded_at": "2026-09-29T23:41:58.179063Z"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "frame_id": "frame-00015",
+   "photo": "e-6f7cf4077dc83e15",
+   "time": "2026-09-29T12:00:22.500000Z",
+   "t_s": 22.5,
+   "pose": {
+    "position_m": [
+     27.515,
+     5.657,
+     26.021
+    ],
+    "rotation_xyzw": [
+     -0.5877927051657575,
+     0.7390386290648142,
+     -0.25758487075417114,
+     0.20486989724960847
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:03.492508Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        200,
+        380,
+        280
+       ],
+       "kind": "sphere",
+       "p_same": 0.9,
+       "range_m": 24,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Only green sphere visible. Car is out of view at this angle.",
+     "recorded_at": "2026-09-29T23:42:03.492508Z"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "frame_id": "frame-00016",
+   "photo": "e-ebb47d5954fe3348",
+   "time": "2026-09-29T12:00:24.000000Z",
+   "t_s": 24.0,
+   "pose": {
+    "position_m": [
+     28.249,
+     6.394,
+     29.912
+    ],
+    "rotation_xyzw": [
+     0.9004505183517859,
+     -0.28437216374610585,
+     0.09911505705317693,
+     -0.3138431807083423
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:09.472109Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        340,
+        280,
+        420,
+        360
+       ],
+       "kind": "sphere",
+       "p_same": 0.9,
+       "range_m": 20,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        0,
+        310,
+        50,
+        360
+       ],
+       "kind": "car",
+       "p_same": 0.7,
+       "range_m": 28,
+       "range_sigma_m": 4,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car barely visible at bottom-left corner. Green sphere in lower-right. Camera is highly elevated.",
+     "recorded_at": "2026-09-29T23:42:09.472109Z"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "frame_id": "frame-00017",
+   "photo": "e-78209a93890eb7dd",
+   "time": "2026-09-29T12:00:25.500000Z",
+   "t_s": 25.5,
+   "pose": {
+    "position_m": [
+     27.995,
+     9.389,
+     29.636
+    ],
+    "rotation_xyzw": [
+     0.8583633519669861,
+     0.2760011132897387,
+     -0.13238405418824373,
+     -0.41171616884639817
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:15.297483Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        120,
+        300,
+        200
+       ],
+       "kind": "sphere",
+       "p_same": 0.9,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        200,
+        210,
+        280,
+        280
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 24,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Both objects visible. Sphere above car. Architectural structures visible in background. Camera is elevated and looking down slightly.",
+     "recorded_at": "2026-09-29T23:42:15.297483Z"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "frame_id": "frame-00018",
+   "photo": "e-475c5d1eba9265ad",
+   "time": "2026-09-29T12:00:27.000000Z",
+   "t_s": 27.0,
+   "pose": {
+    "position_m": [
+     19.783,
+     20.991,
+     27.131
+    ],
+    "rotation_xyzw": [
+     0.7570609509808309,
+     0.5197149661335029,
+     -0.22407798543857976,
+     -0.32641097877237757
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:22.135340Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        60,
+        60,
+        140,
+        140
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "range_m": 15,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        60,
+        140,
+        140,
+        220
+       ],
+       "kind": "sphere",
+       "p_same": 0.8,
+       "ref": "new",
+       "handle": "sphere-dde8",
+       "joined": false
+      },
+      {
+       "box": [
+        380,
+        260,
+        460,
+        340
+       ],
+       "kind": "sphere",
+       "p_same": 0.8,
+       "ref": "new",
+       "handle": "sphere-37a2",
+       "joined": false
+      },
+      {
+       "box": [
+        240,
+        180,
+        320,
+        240
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 20,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Multiple green spheres visible around the car. Car in center of road. Elevated view showing intersection area.",
+     "recorded_at": "2026-09-29T23:42:22.135340Z"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "frame_id": "frame-00019",
+   "photo": "e-b2d5c9a5ca8c8cca",
+   "time": "2026-09-29T12:00:28.500000Z",
+   "t_s": 28.5,
+   "pose": {
+    "position_m": [
+     4.134,
+     24.355,
+     24.263
+    ],
+    "rotation_xyzw": [
+     0.6607179864304742,
+     0.6805659861468247,
+     -0.22720999527978164,
+     -0.22058399560922634
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:27.794162Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        40,
+        300,
+        120
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        220,
+        140,
+        300,
+        220
+       ],
+       "kind": "sphere",
+       "p_same": 0.8,
+       "range_m": 20,
+       "range_sigma_m": 2,
+       "ref": "sphere-dde8",
+       "handle": "sphere-dde8",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        200,
+        340,
+        260
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 22,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Two green spheres on left side of road. Blue car on right side. Clean road view with lane markings visible.",
+     "recorded_at": "2026-09-29T23:42:27.794162Z"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "frame_id": "frame-00020",
+   "photo": "e-5b9ee143a96ac68f",
+   "time": "2026-09-29T12:00:30.000000Z",
+   "t_s": 30.0,
+   "pose": {
+    "position_m": [
+     -9.558,
+     24.781,
+     20.497
+    ],
+    "rotation_xyzw": [
+     0.9595462049844187,
+     0.09056301931954501,
+     -0.02504900532683603,
+     -0.2654090565697515
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:32.696627Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        80,
+        140,
+        180,
+        220
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 15,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Close view of blue car from elevated angle. Car in left portion of frame. Architectural element visible above.",
+     "recorded_at": "2026-09-29T23:42:32.696627Z"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "frame_id": "frame-00021",
+   "photo": "e-10e699ebc5caa3f6",
+   "time": "2026-09-29T12:00:31.500000Z",
+   "t_s": 31.5,
+   "pose": {
+    "position_m": [
+     -11.151,
+     27.395,
+     16.937
+    ],
+    "rotation_xyzw": [
+     0.8182798841166755,
+     0.5391589235708174,
+     -0.10966198453829415,
+     -0.16643297622672754
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:37.911004Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        80,
+        280,
+        140
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 10,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      },
+      {
+       "box": [
+        20,
+        280,
+        100,
+        360
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "ref": "sphere-dde8",
+       "handle": "sphere-dde8",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible in upper area. Green sphere partially visible in lower-left corner. Road with lane markings.",
+     "recorded_at": "2026-09-29T23:42:37.911004Z"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "frame_id": "frame-00022",
+   "photo": "e-a0497586a44af1d5",
+   "time": "2026-09-29T12:00:33.000000Z",
+   "t_s": 33.0,
+   "pose": {
+    "position_m": [
+     -13.854,
+     25.93,
+     15.481
+    ],
+    "rotation_xyzw": [
+     0.7154611270013208,
+     0.4975000884979498,
+     -0.28003704979715843,
+     -0.40272607151648654
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:44.830959Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        180,
+        40,
+        260,
+        120
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      },
+      {
+       "box": [
+        280,
+        120,
+        360,
+        200
+       ],
+       "kind": "truck",
+       "ref": "new",
+       "handle": "truck-57c1",
+       "joined": false
+      },
+      {
+       "box": [
+        200,
+        220,
+        300,
+        300
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      },
+      {
+       "box": [
+        360,
+        220,
+        440,
+        300
+       ],
+       "kind": "truck",
+       "ref": "new",
+       "handle": "truck-4a1a",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Busy intersection view. Blue car in center. Green sphere upper-left. Two yellow/orange trucks visible. Multiple vehicles and lane markings.",
+     "recorded_at": "2026-09-29T23:42:44.830959Z"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "frame_id": "frame-00023",
+   "photo": "e-9830dbee01e24f63",
+   "time": "2026-09-29T12:00:34.500000Z",
+   "t_s": 34.5,
+   "pose": {
+    "position_m": [
+     -26.387,
+     27.637,
+     14.802
+    ],
+    "rotation_xyzw": [
+     0.39644800732086505,
+     0.879237016111128,
+     -0.24079600451357794,
+     -0.10857500196276344
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:49.771067Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        200,
+        80,
+        340,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 20,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible from elevated angle in parking or road area.",
+     "recorded_at": "2026-09-29T23:42:49.771067Z"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "frame_id": "frame-00024",
+   "photo": "e-a6ca9cfe74e98a4d",
+   "time": "2026-09-29T12:00:36.000000Z",
+   "t_s": 36.0,
+   "pose": {
+    "position_m": [
+     -32.912,
+     26.427,
+     14.724
+    ],
+    "rotation_xyzw": [
+     -0.1807730681136516,
+     0.945578355690315,
+     -0.2657470998969205,
+     0.05080501918313109
+    ]
+   },
+   "recorded_at": "2026-09-29T23:42:54.637721Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        100,
+        380,
+        160
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible right-center, parking area with lane markings.",
+     "recorded_at": "2026-09-29T23:42:54.637721Z"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "frame_id": "frame-00025",
+   "photo": "e-522277cb28260801",
+   "time": "2026-09-29T12:00:37.500000Z",
+   "t_s": 37.5,
+   "pose": {
+    "position_m": [
+     -31.944,
+     23.2,
+     14.145
+    ],
+    "rotation_xyzw": [
+     -0.010841998778585075,
+     0.8091938976537082,
+     -0.5873889260388465,
+     0.007869998795672229
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:00.372211Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        160,
+        240,
+        240,
+        320
+       ],
+       "kind": "sphere",
+       "ref": "new",
+       "handle": "sphere-5cf6",
+       "joined": false
+      },
+      {
+       "box": [
+        340,
+        120,
+        420,
+        200
+       ],
+       "kind": "object",
+       "ref": "new",
+       "handle": "object-e11e",
+       "joined": false
+      },
+      {
+       "box": [
+        280,
+        280,
+        360,
+        340
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 22,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car lower-center. Pink sphere on left, green object upper-center. Urban street with buildings on sides.",
+     "recorded_at": "2026-09-29T23:43:00.372211Z"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "frame_id": "frame-00026",
+   "photo": "e-2a1aee62a1d8107e",
+   "time": "2026-09-29T12:00:39.000000Z",
+   "t_s": 39.0,
+   "pose": {
+    "position_m": [
+     -34.115,
+     10.026,
+     13.794
+    ],
+    "rotation_xyzw": [
+     -0.1200879476572647,
+     0.9526255838470853,
+     -0.2772398788970526,
+     0.03494898474755242
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:05.336628Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        310,
+        40,
+        390,
+        100
+       ],
+       "kind": "car",
+       "p_same": 0.9,
+       "range_m": 20,
+       "range_sigma_m": 3,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible in upper area, parking space with lane markings.",
+     "recorded_at": "2026-09-29T23:43:05.336628Z"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "frame_id": "frame-00027",
+   "photo": "e-018d7ed3bd8b4a0d",
+   "time": "2026-09-29T12:00:40.500000Z",
+   "t_s": 40.5,
+   "pose": {
+    "position_m": [
+     -30.991,
+     -3.659,
+     15.998
+    ],
+    "rotation_xyzw": [
+     -0.5465660612569551,
+     0.769823086494553,
+     -0.26875403015269783,
+     0.19081202139426792
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:09.664073Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Architectural surfaces and road/pavement. Car is not visible in this frame.",
+     "recorded_at": "2026-09-29T23:43:09.664073Z"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "frame_id": "frame-00028",
+   "photo": "e-8d0640eea2e8bf66",
+   "time": "2026-09-29T12:00:42.000000Z",
+   "t_s": 42.0,
+   "pose": {
+    "position_m": [
+     -29.788,
+     -7.948,
+     18.657
+    ],
+    "rotation_xyzw": [
+     0.8573498171691647,
+     -0.38430791801870606,
+     0.14006697015053496,
+     -0.31247393349258795
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:14.987654Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        0,
+        80,
+        80
+       ],
+       "kind": "sphere",
+       "p_same": 0.6,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Building corner visible. Green sphere partially visible in upper-left. Car is not in view.",
+     "recorded_at": "2026-09-29T23:43:14.987654Z"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "frame_id": "frame-00029",
+   "photo": "e-df2d8bdd712e71d9",
+   "time": "2026-09-29T12:00:43.500000Z",
+   "t_s": 43.5,
+   "pose": {
+    "position_m": [
+     -30.227,
+     -7.911,
+     23.617
+    ],
+    "rotation_xyzw": [
+     0.9288173193637165,
+     0.17103405878437553,
+     -0.05952702038101105,
+     -0.3232681112209344
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:20.893418Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        450,
+        60,
+        490,
+        100
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 35,
+       "range_sigma_m": 5,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible far right, small in distance. Road with lane markings and buildings on sides.",
+     "recorded_at": "2026-09-29T23:43:20.893418Z"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "frame_id": "frame-00030",
+   "photo": "e-e1724087e373b89c",
+   "time": "2026-09-29T12:00:45.000000Z",
+   "t_s": 45.0,
+   "pose": {
+    "position_m": [
+     -29.863,
+     -8.289,
+     26.612
+    ],
+    "rotation_xyzw": [
+     0.6611389098960787,
+     0.6742209081599294,
+     -0.2349929679315399,
+     -0.23043396848076808
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:27.557599Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Architectural plaza with checkered pattern. Elevated perspective. Car is not visible.",
+     "recorded_at": "2026-09-29T23:43:27.557599Z"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "frame_id": "frame-00031",
+   "photo": "e-9899763f3a39353d",
+   "time": "2026-09-29T12:00:46.500000Z",
+   "t_s": 46.5,
+   "pose": {
+    "position_m": [
+     -30.244,
+     -7.201,
+     31.269
+    ],
+    "rotation_xyzw": [
+     -0.02977498681151893,
+     0.9955835560112472,
+     -0.08899296042511079,
+     0.00266199881868083
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:31.639521Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Architectural corridor or passage between buildings. Road/pavement with lane markings visible. No car in view.",
+     "recorded_at": "2026-09-29T23:43:31.639521Z"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "frame_id": "frame-00032",
+   "photo": "e-49c74d7bfbe873c2",
+   "time": "2026-09-29T12:00:48.000000Z",
+   "t_s": 48.0,
+   "pose": {
+    "position_m": [
+     -30.092,
+     -13.123,
+     29.512
+    ],
+    "rotation_xyzw": [
+     -0.2907739262640287,
+     0.919120766548118,
+     -0.2534529356516333,
+     0.08018197981401151
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:37.305094Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        220,
+        140,
+        300,
+        200
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      },
+      {
+       "box": [
+        340,
+        20,
+        420,
+        100
+       ],
+       "kind": "sphere",
+       "p_same": 0.7,
+       "ref": "sphere-5cf6",
+       "handle": "sphere-5cf6",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in center area. Pink spheres visible upper-right. Urban parking area with lane markings.",
+     "recorded_at": "2026-09-29T23:43:37.305094Z"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "frame_id": "frame-00033",
+   "photo": "e-e930722fadac9e51",
+   "time": "2026-09-29T12:00:49.500000Z",
+   "t_s": 49.5,
+   "pose": {
+    "position_m": [
+     -20.753,
+     -23.862,
+     25.791
+    ],
+    "rotation_xyzw": [
+     -0.5911127874862703,
+     0.7990887128473284,
+     -0.0882249684753956,
+     0.06526297664019665
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:42.314135Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        300,
+        20,
+        380,
+        80
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 16,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in upper area of parking/road space. Architectural elements and road markings visible.",
+     "recorded_at": "2026-09-29T23:43:42.314135Z"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "frame_id": "frame-00034",
+   "photo": "e-c5a12b0651a05755",
+   "time": "2026-09-29T12:00:51.000000Z",
+   "t_s": 51.0,
+   "pose": {
+    "position_m": [
+     -6.774,
+     -25.846,
+     23.382
+    ],
+    "rotation_xyzw": [
+     -0.5249380731909186,
+     0.8291641156912183,
+     -0.16236102262791857,
+     0.10279001422890771
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:47.791971Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        280,
+        120,
+        360,
+        180
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in right-center area. Road with lane markings and architectural elements on sides.",
+     "recorded_at": "2026-09-29T23:43:47.791971Z"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "frame_id": "frame-00035",
+   "photo": "e-107a332b2a62c1b5",
+   "time": "2026-09-29T12:00:52.500000Z",
+   "t_s": 52.5,
+   "pose": {
+    "position_m": [
+     -0.043,
+     -30.983,
+     20.46
+    ],
+    "rotation_xyzw": [
+     0.09671404955931805,
+     0.9301734769654528,
+     -0.35225318057759386,
+     -0.0366250187127893
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:52.146858Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "car"
+     ],
+     "note": "Checkered pattern architectural element above. Road/pavement below. No car visible.",
+     "recorded_at": "2026-09-29T23:43:52.146858Z"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "frame_id": "frame-00036",
+   "photo": "e-c1278816fc1fae19",
+   "time": "2026-09-29T12:00:54.000000Z",
+   "t_s": 54.0,
+   "pose": {
+    "position_m": [
+     0.366,
+     -33.934,
+     23.384
+    ],
+    "rotation_xyzw": [
+     0.57420396309359,
+     0.7512629518018309,
+     -0.25854298323130304,
+     -0.19760898749757594
+    ]
+   },
+   "recorded_at": "2026-09-29T23:43:57.565273Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        390,
+        260,
+        450,
+        310
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 16,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible lower-right area. Road with lane markings and architectural elements.",
+     "recorded_at": "2026-09-29T23:43:57.565273Z"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "frame_id": "frame-00037",
+   "photo": "e-11e095ce9f4ea82c",
+   "time": "2026-09-29T12:00:55.500000Z",
+   "t_s": 55.5,
+   "pose": {
+    "position_m": [
+     -0.383,
+     -33.455,
+     27.309
+    ],
+    "rotation_xyzw": [
+     0.8948512563549319,
+     0.3016200863922634,
+     -0.10509702990537872,
+     -0.31180308936095535
+    ]
+   },
+   "recorded_at": "2026-09-29T23:44:02.654007Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        140,
+        300,
+        200,
+        360
+       ],
+       "kind": "car",
+       "p_same": 0.8,
+       "range_m": 19,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible lower-left area. Road with lane markings and architectural elements.",
+     "recorded_at": "2026-09-29T23:44:02.654007Z"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "frame_id": "frame-00038",
+   "photo": "e-7ef9b5f9b4590850",
+   "time": "2026-09-29T12:00:57.000000Z",
+   "t_s": 57.0,
+   "pose": {
+    "position_m": [
+     0.398,
+     -34.206,
+     31.608
+    ],
+    "rotation_xyzw": [
+     0.9089598838782711,
+     -0.2558709673276922,
+     0.08918198859792147,
+     -0.3168099595015405
+    ]
+   },
+   "recorded_at": "2026-09-29T23:44:08.090792Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        340,
+        80,
+        420,
+        160
+       ],
+       "kind": "sphere",
+       "p_same": 0.6,
+       "ref": "sphere-549b",
+       "handle": "sphere-549b",
+       "joined": true
+      }
+     ],
+     "absent": [
+      "car"
+     ],
+     "note": "Green sphere visible upper-center. Road with lane markings and architectural elements. Car is not visible in this frame.",
+     "recorded_at": "2026-09-29T23:44:08.090792Z"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "frame_id": "frame-00039",
+   "photo": "e-1d4a8f35c12a14e2",
+   "time": "2026-09-29T12:00:58.500000Z",
+   "t_s": 58.5,
+   "pose": {
+    "position_m": [
+     2.723,
+     -31.617,
+     32.26
+    ],
+    "rotation_xyzw": [
+     0.8100860383317318,
+     -0.5196950247618027,
+     0.14656700724593782,
+     -0.2284640106020581
+    ]
+   },
+   "recorded_at": "2026-09-29T23:44:13.494889Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        290,
+        100,
+        370,
+        160
+       ],
+       "kind": "car",
+       "p_same": 0.95,
+       "range_m": 18,
+       "range_sigma_m": 2,
+       "ref": "car-0122",
+       "handle": "car-0122",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car visible in upper-center area. Road with lane markings and architectural elements on sides. Final observation frame.",
+     "recorded_at": "2026-09-29T23:44:13.494889Z"
+    }
+   ]
+  }
+ ],
+ "mission_evidence": "e-3b5f68c7f3158f6e"
+}

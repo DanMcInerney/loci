@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+# places made while trying things out hold personal photos; keep them out of the repository
+places/
+# end-to-end runs: transcripts, rendered scenes, and the agent's own Python
+e2e/results/
+e2e/.agent-venv/
+# benchmark runs: field_bench, vsi_bench and the stbench readers write here
+benchmarks/results/
+benchmarks/runs/

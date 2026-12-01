@@ -1,0 +1,829 @@
+{
+ "note": "home packages only, 40 keyframes, settings ideal and all, seed 0, home questions; answerable = T2's own filter (not pruned, every named kind seen)",
+ "overall_all_questions": {
+  "ideal": {
+   "old": {
+    "n": 321,
+    "score": 0.8003,
+    "cw": 0.0093
+   },
+   "new": {
+    "n": 319,
+    "score": 0.7113,
+    "cw": 0.0157
+   }
+  },
+  "all": {
+   "old": {
+    "n": 321,
+    "score": 0.6735,
+    "cw": 0.0343
+   },
+   "new": {
+    "n": 319,
+    "score": 0.5379,
+    "cw": 0.0282
+   }
+  }
+ },
+ "overall_answerable_questions": {
+  "ideal": {
+   "old": {
+    "n": 199,
+    "score": 0.9065,
+    "cw": 0.0101
+   },
+   "new": {
+    "n": 182,
+    "score": 0.8995,
+    "cw": 0.022
+   }
+  },
+  "all": {
+   "old": {
+    "n": 199,
+    "score": 0.7508,
+    "cw": 0.0452
+   },
+   "new": {
+    "n": 182,
+    "score": 0.6852,
+    "cw": 0.0385
+   }
+  }
+ },
+ "families": {
+  "all": {
+   "all/count": {
+    "old": {
+     "n": 18,
+     "score": 0.678,
+     "coverage": 0.714,
+     "cw": 0.222,
+     "unknown": 0.222
+    },
+    "new": {
+     "n": 17,
+     "score": 0.653,
+     "coverage": 0.769,
+     "cw": 0.176,
+     "unknown": 0.235
+    }
+   },
+   "all/distance_now": {
+    "old": {
+     "n": 44,
+     "score": 0.798,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.045
+    },
+    "new": {
+     "n": 43,
+     "score": 0.779,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.047
+    }
+   },
+   "all/last_seen": {
+    "old": {
+     "n": 39,
+     "score": 0.946,
+     "coverage": 0.949,
+     "cw": 0.026,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 39,
+     "score": 0.949,
+     "coverage": 0.949,
+     "cw": 0.026,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:object_abs_distance": {
+    "old": {
+     "n": 41,
+     "score": 0.537,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.195
+    },
+    "new": {
+     "n": 41,
+     "score": 0.371,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.341
+    }
+   },
+   "all/vsi:object_counting": {
+    "old": {
+     "n": 14,
+     "score": 0.729,
+     "coverage": 0.571,
+     "cw": 0.429,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 14,
+     "score": 0.686,
+     "coverage": 0.643,
+     "cw": 0.357,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:object_rel_direction_easy": {
+    "old": {
+     "n": 22,
+     "score": 0.818,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.136
+    },
+    "new": {
+     "n": 22,
+     "score": 0.545,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.409
+    }
+   },
+   "all/vsi:object_rel_direction_hard": {
+    "old": {
+     "n": 26,
+     "score": 0.731,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.192
+    },
+    "new": {
+     "n": 26,
+     "score": 0.538,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.423
+    }
+   },
+   "all/vsi:object_rel_direction_medium": {
+    "old": {
+     "n": 25,
+     "score": 0.8,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.16
+    },
+    "new": {
+     "n": 25,
+     "score": 0.56,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.4
+    }
+   },
+   "all/vsi:object_rel_distance": {
+    "old": {
+     "n": 43,
+     "score": 0.465,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.233
+    },
+    "new": {
+     "n": 43,
+     "score": 0.163,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.767
+    }
+   },
+   "all/vsi:object_size_estimation": {
+    "old": {
+     "n": 33,
+     "score": 0.5,
+     "coverage": 0.4,
+     "cw": 0.0,
+     "unknown": 0.091
+    },
+    "new": {
+     "n": 33,
+     "score": 0.394,
+     "coverage": 0.333,
+     "cw": 0.0,
+     "unknown": 0.182
+    }
+   },
+   "all/vsi:room_size_estimation": {
+    "old": {
+     "n": 8,
+     "score": 0.787,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.65,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:route_planning": {
+    "old": {
+     "n": 8,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    }
+   },
+   "ideal/count": {
+    "old": {
+     "n": 18,
+     "score": 0.761,
+     "coverage": 0.929,
+     "cw": 0.056,
+     "unknown": 0.222
+    },
+    "new": {
+     "n": 17,
+     "score": 0.729,
+     "coverage": 0.923,
+     "cw": 0.059,
+     "unknown": 0.235
+    }
+   },
+   "ideal/distance_now": {
+    "old": {
+     "n": 44,
+     "score": 0.973,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 43,
+     "score": 0.974,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/last_seen": {
+    "old": {
+     "n": 39,
+     "score": 1.0,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 39,
+     "score": 1.0,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_abs_distance": {
+    "old": {
+     "n": 41,
+     "score": 0.598,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.122
+    },
+    "new": {
+     "n": 41,
+     "score": 0.539,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.22
+    }
+   },
+   "ideal/vsi:object_counting": {
+    "old": {
+     "n": 14,
+     "score": 0.986,
+     "coverage": 0.929,
+     "cw": 0.071,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 14,
+     "score": 0.821,
+     "coverage": 0.714,
+     "cw": 0.286,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_rel_direction_easy": {
+    "old": {
+     "n": 22,
+     "score": 0.864,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.136
+    },
+    "new": {
+     "n": 22,
+     "score": 0.727,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.273
+    }
+   },
+   "ideal/vsi:object_rel_direction_hard": {
+    "old": {
+     "n": 26,
+     "score": 0.846,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.115
+    },
+    "new": {
+     "n": 26,
+     "score": 0.769,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.231
+    }
+   },
+   "ideal/vsi:object_rel_direction_medium": {
+    "old": {
+     "n": 25,
+     "score": 0.88,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.12
+    },
+    "new": {
+     "n": 25,
+     "score": 0.76,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.24
+    }
+   },
+   "ideal/vsi:object_rel_distance": {
+    "old": {
+     "n": 43,
+     "score": 0.767,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.186
+    },
+    "new": {
+     "n": 43,
+     "score": 0.442,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.558
+    }
+   },
+   "ideal/vsi:object_size_estimation": {
+    "old": {
+     "n": 33,
+     "score": 0.636,
+     "coverage": 0.419,
+     "cw": 0.03,
+     "unknown": 0.061
+    },
+    "new": {
+     "n": 33,
+     "score": 0.606,
+     "coverage": 0.414,
+     "cw": 0.0,
+     "unknown": 0.121
+    }
+   },
+   "ideal/vsi:room_size_estimation": {
+    "old": {
+     "n": 8,
+     "score": 0.762,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.75,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:route_planning": {
+    "old": {
+     "n": 8,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    }
+   }
+  },
+  "answerable": {
+   "all/count": {
+    "old": {
+     "n": 18,
+     "score": 0.678,
+     "coverage": 0.714,
+     "cw": 0.222,
+     "unknown": 0.222
+    },
+    "new": {
+     "n": 17,
+     "score": 0.653,
+     "coverage": 0.769,
+     "cw": 0.176,
+     "unknown": 0.235
+    }
+   },
+   "all/distance_now": {
+    "old": {
+     "n": 44,
+     "score": 0.798,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.045
+    },
+    "new": {
+     "n": 43,
+     "score": 0.779,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.047
+    }
+   },
+   "all/last_seen": {
+    "old": {
+     "n": 39,
+     "score": 0.946,
+     "coverage": 0.949,
+     "cw": 0.026,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 39,
+     "score": 0.949,
+     "coverage": 0.949,
+     "cw": 0.026,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:object_abs_distance": {
+    "old": {
+     "n": 19,
+     "score": 0.642,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 17,
+     "score": 0.476,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.059
+    }
+   },
+   "all/vsi:object_counting": {
+    "old": {
+     "n": 5,
+     "score": 0.64,
+     "coverage": 0.2,
+     "cw": 0.8,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 5,
+     "score": 0.44,
+     "coverage": 0.4,
+     "cw": 0.6,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:object_rel_direction_easy": {
+    "old": {
+     "n": 19,
+     "score": 0.947,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 16,
+     "score": 0.75,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.188
+    }
+   },
+   "all/vsi:object_rel_direction_hard": {
+    "old": {
+     "n": 9,
+     "score": 0.778,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.111
+    },
+    "new": {
+     "n": 8,
+     "score": 0.875,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.125
+    }
+   },
+   "all/vsi:object_rel_direction_medium": {
+    "old": {
+     "n": 7,
+     "score": 0.714,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.143
+    },
+    "new": {
+     "n": 6,
+     "score": 0.5,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.333
+    }
+   },
+   "all/vsi:object_rel_distance": {
+    "old": {
+     "n": 19,
+     "score": 0.474,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.105
+    },
+    "new": {
+     "n": 12,
+     "score": 0.25,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.583
+    }
+   },
+   "all/vsi:object_size_estimation": {
+    "old": {
+     "n": 9,
+     "score": 0.5,
+     "coverage": 0.75,
+     "cw": 0.0,
+     "unknown": 0.111
+    },
+    "new": {
+     "n": 8,
+     "score": 0.325,
+     "coverage": 0.571,
+     "cw": 0.0,
+     "unknown": 0.125
+    }
+   },
+   "all/vsi:room_size_estimation": {
+    "old": {
+     "n": 8,
+     "score": 0.787,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.65,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "all/vsi:route_planning": {
+    "old": {
+     "n": 3,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    },
+    "new": {
+     "n": 3,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    }
+   },
+   "ideal/count": {
+    "old": {
+     "n": 18,
+     "score": 0.761,
+     "coverage": 0.929,
+     "cw": 0.056,
+     "unknown": 0.222
+    },
+    "new": {
+     "n": 17,
+     "score": 0.729,
+     "coverage": 0.923,
+     "cw": 0.059,
+     "unknown": 0.235
+    }
+   },
+   "ideal/distance_now": {
+    "old": {
+     "n": 44,
+     "score": 0.973,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 43,
+     "score": 0.974,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/last_seen": {
+    "old": {
+     "n": 39,
+     "score": 1.0,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 39,
+     "score": 1.0,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_abs_distance": {
+    "old": {
+     "n": 19,
+     "score": 0.705,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 17,
+     "score": 0.706,
+     "coverage": 1.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_counting": {
+    "old": {
+     "n": 5,
+     "score": 0.96,
+     "coverage": 0.8,
+     "cw": 0.2,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 5,
+     "score": 0.7,
+     "coverage": 0.4,
+     "cw": 0.6,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_rel_direction_easy": {
+    "old": {
+     "n": 19,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 16,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_rel_direction_hard": {
+    "old": {
+     "n": 9,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_rel_direction_medium": {
+    "old": {
+     "n": 7,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 6,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_rel_distance": {
+    "old": {
+     "n": 19,
+     "score": 0.947,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 12,
+     "score": 1.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:object_size_estimation": {
+    "old": {
+     "n": 9,
+     "score": 0.844,
+     "coverage": 0.667,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.863,
+     "coverage": 0.625,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:room_size_estimation": {
+    "old": {
+     "n": 8,
+     "score": 0.762,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    },
+    "new": {
+     "n": 8,
+     "score": 0.75,
+     "coverage": 0.0,
+     "cw": 0.0,
+     "unknown": 0.0
+    }
+   },
+   "ideal/vsi:route_planning": {
+    "old": {
+     "n": 3,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    },
+    "new": {
+     "n": 3,
+     "score": 0.0,
+     "coverage": null,
+     "cw": 0.0,
+     "unknown": 1.0
+    }
+   }
+  }
+ }
+}

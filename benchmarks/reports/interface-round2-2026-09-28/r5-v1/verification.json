@@ -1,0 +1,574 @@
+{
+  "config_digest_matches": true,
+  "implementation_matches_prepared": true,
+  "frozen_source_matches_manifest": true,
+  "input_hashes_unchanged": {
+    "e2e/results/interface/e2-codex-live-v1/held-out.json": true,
+    "e2e/results/interface/e2-codex-live-v1/plan.json": true,
+    "e2e/results/round2/r0-v1/assignments.jsonl": true,
+    "e2e/results/round2/r0-v1/decisions.jsonl": true,
+    "e2e/results/round2/r0-v1/metrics.json": true
+  },
+  "original_stores_and_caches_unchanged": {
+    "A-cheap-repeat-1": true,
+    "A-cheap-repeat-2": true,
+    "A-decent-repeat-1": true,
+    "B-cheap-repeat-1": true,
+    "B-cheap-repeat-2": true,
+    "B-decent-repeat-1": true,
+    "B-decent-repeat-2": true,
+    "C-cheap-repeat-1": true,
+    "C-cheap-repeat-2": true,
+    "C-decent-repeat-1": true,
+    "C-decent-repeat-2": true
+  },
+  "coverage": {
+    "A-cheap-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 20,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 20,
+          "broad_region": 22,
+          "outside_truth": 78,
+          "overlap": 10
+        },
+        "decisions": 47,
+        "gradable_decisions": 5,
+        "handle_witness_basis": {},
+        "regions": 130,
+        "stated_p": 47,
+        "unassigned_regions": 110,
+        "unknown_stated_p": 0,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 2,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00007",
+            "frame-00008"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 16
+    },
+    "A-cheap-repeat-2": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 16,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 16,
+          "broad_region": 15,
+          "outside_truth": 60,
+          "overlap": 6
+        },
+        "decisions": 49,
+        "gradable_decisions": 6,
+        "handle_witness_basis": {
+          "run_start_conservative": 16
+        },
+        "regions": 97,
+        "stated_p": 49,
+        "unassigned_regions": 81,
+        "unknown_stated_p": 0,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 3,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00007",
+            "frame-00008"
+          ],
+          "sdQXDI7rc7zqycTT": [
+            "frame-00009",
+            "frame-00010"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 17
+    },
+    "A-decent-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 19,
+        "assigned_truth_objects": 9,
+        "assignment_reasons": {
+          "assigned": 19,
+          "broad_region": 7,
+          "outside_truth": 60,
+          "overlap": 7
+        },
+        "decisions": 63,
+        "gradable_decisions": 8,
+        "handle_witness_basis": {},
+        "regions": 93,
+        "stated_p": 63,
+        "unassigned_regions": 74,
+        "unknown_stated_p": 0,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 4,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00007",
+            "frame-00008"
+          ],
+          "Xal12wGk3KZ9TPZD": [
+            "frame-00015",
+            "frame-00016",
+            "frame-00018"
+          ],
+          "kQmgIgt6t1FvkDjX": [
+            "frame-00002",
+            "frame-00015"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 20
+    },
+    "B-cheap-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 18,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 18,
+          "broad_region": 3,
+          "outside_truth": 67,
+          "overlap": 8
+        },
+        "decisions": 61,
+        "gradable_decisions": 7,
+        "handle_witness_basis": {
+          "offered_cursor": 61
+        },
+        "regions": 96,
+        "stated_p": 0,
+        "unassigned_regions": 78,
+        "unknown_stated_p": 61,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 3,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00008"
+          ],
+          "sdQXDI7rc7zqycTT": [
+            "frame-00009",
+            "frame-00010"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003",
+            "frame-00017"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 10
+    },
+    "B-cheap-repeat-2": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 14,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 14,
+          "broad_region": 10,
+          "outside_truth": 72,
+          "overlap": 9
+        },
+        "decisions": 40,
+        "gradable_decisions": 4,
+        "handle_witness_basis": {
+          "offered_cursor": 40
+        },
+        "regions": 105,
+        "stated_p": 0,
+        "unassigned_regions": 91,
+        "unknown_stated_p": 40,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 1,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00008"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 10
+    },
+    "B-decent-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 16,
+        "assigned_truth_objects": 9,
+        "assignment_reasons": {
+          "assigned": 16,
+          "broad_region": 5,
+          "outside_truth": 59,
+          "overlap": 7
+        },
+        "decisions": 51,
+        "gradable_decisions": 5,
+        "handle_witness_basis": {
+          "offered_cursor": 51
+        },
+        "regions": 87,
+        "stated_p": 0,
+        "unassigned_regions": 71,
+        "unknown_stated_p": 51,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 4,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00004",
+            "frame-00005",
+            "frame-00008"
+          ],
+          "Xal12wGk3KZ9TPZD": [
+            "frame-00017",
+            "frame-00018"
+          ],
+          "cQGdFwVmkJuOHK3a": [
+            "frame-00005",
+            "frame-00006"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003",
+            "frame-00017"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 8
+    },
+    "B-decent-repeat-2": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 15,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 15,
+          "broad_region": 2,
+          "outside_truth": 49,
+          "overlap": 4
+        },
+        "decisions": 40,
+        "gradable_decisions": 7,
+        "handle_witness_basis": {
+          "offered_cursor": 40
+        },
+        "regions": 70,
+        "stated_p": 0,
+        "unassigned_regions": 55,
+        "unknown_stated_p": 40,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 5,
+        "photos_by_truth": {
+          "4gCQ0jvqdYri5TVT": [
+            "frame-00018",
+            "frame-00019"
+          ],
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00004",
+            "frame-00005",
+            "frame-00006"
+          ],
+          "Ws3BejyT3AUcE1Yd": [
+            "frame-00003",
+            "frame-00017"
+          ],
+          "Xal12wGk3KZ9TPZD": [
+            "frame-00017",
+            "frame-00018",
+            "frame-00019"
+          ],
+          "kQmgIgt6t1FvkDjX": [
+            "frame-00002",
+            "frame-00015"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 9
+    },
+    "C-cheap-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 22,
+        "assigned_truth_objects": 10,
+        "assignment_reasons": {
+          "assigned": 22,
+          "broad_region": 14,
+          "outside_truth": 63,
+          "overlap": 10
+        },
+        "decisions": 45,
+        "gradable_decisions": 6,
+        "handle_witness_basis": {
+          "offered_cursor": 27
+        },
+        "regions": 109,
+        "stated_p": 0,
+        "unassigned_regions": 87,
+        "unknown_stated_p": 45,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 3,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00008"
+          ],
+          "Xal12wGk3KZ9TPZD": [
+            "frame-00002",
+            "frame-00019"
+          ],
+          "kQmgIgt6t1FvkDjX": [
+            "frame-00013",
+            "frame-00015"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 12
+    },
+    "C-cheap-repeat-2": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 22,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 22,
+          "broad_region": 10,
+          "outside_truth": 51,
+          "overlap": 11
+        },
+        "decisions": 51,
+        "gradable_decisions": 6,
+        "handle_witness_basis": {
+          "offered_cursor": 16
+        },
+        "regions": 94,
+        "stated_p": 0,
+        "unassigned_regions": 72,
+        "unknown_stated_p": 51,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 4,
+        "photos_by_truth": {
+          "EGxZDNgOMqM1CmlU": [
+            "frame-00004",
+            "frame-00005"
+          ],
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00007",
+            "frame-00008"
+          ],
+          "sdQXDI7rc7zqycTT": [
+            "frame-00009",
+            "frame-00010"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 13
+    },
+    "C-decent-repeat-1": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 16,
+        "assigned_truth_objects": 8,
+        "assignment_reasons": {
+          "assigned": 16,
+          "broad_region": 3,
+          "outside_truth": 45,
+          "overlap": 7
+        },
+        "decisions": 32,
+        "gradable_decisions": 6,
+        "handle_witness_basis": {
+          "offered_cursor": 17
+        },
+        "regions": 71,
+        "stated_p": 0,
+        "unassigned_regions": 55,
+        "unknown_stated_p": 32,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 3,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006",
+            "frame-00008"
+          ],
+          "cQGdFwVmkJuOHK3a": [
+            "frame-00005",
+            "frame-00006"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 12
+    },
+    "C-decent-repeat-2": {
+      "policies": 5,
+      "coverage_identical": true,
+      "population_identical": true,
+      "raw_coverage": {
+        "assigned_regions": 16,
+        "assigned_truth_objects": 10,
+        "assignment_reasons": {
+          "assigned": 16,
+          "broad_region": 4,
+          "outside_truth": 47,
+          "overlap": 5
+        },
+        "decisions": 32,
+        "gradable_decisions": 6,
+        "handle_witness_basis": {
+          "offered_cursor": 18
+        },
+        "regions": 72,
+        "stated_p": 0,
+        "unassigned_regions": 56,
+        "unknown_stated_p": 32,
+        "unstated_p": 0
+      },
+      "fixed_population": {
+        "basis": "final ungated assignable sightings in at least two trial photos",
+        "objects": 4,
+        "photos_by_truth": {
+          "HVfMzO2IbXpHzJJ5": [
+            "frame-00003",
+            "frame-00004",
+            "frame-00005",
+            "frame-00006"
+          ],
+          "Xal12wGk3KZ9TPZD": [
+            "frame-00017",
+            "frame-00018"
+          ],
+          "cQGdFwVmkJuOHK3a": [
+            "frame-00005",
+            "frame-00006"
+          ],
+          "y5im07KHefpOkQbL": [
+            "frame-00002",
+            "frame-00003"
+          ]
+        }
+      },
+      "fixed_photo_pairs": 9
+    }
+  },
+  "artifact_sha256": {
+    "config.json": "a859584909b49e142c646f1b364b7c32c64024c3b5cd3158b9664eb36a961ff8",
+    "results.json": "d50113fd62145f0510fcfb97f7d88566c0d9d8da34848174cce8a4f84bc9f3ac",
+    "SUMMARY.md": "ead4df8f5d111c9a6c5565a900b8d1892881a58e938812b6f4923ceeb56696be",
+    "execution.log": "4771adf72abf711a6418eca53de96ebc114bf150655acdc6dee968a1642fd62e"
+  },
+  "source_manifest_sha256": "e50a490df84caa13fa6e5bc670e2e8848ede3bb9bda451c1986b472f9be28a00",
+  "source_snapshot_files": 216,
+  "outcomes": {
+    "replay": {
+      "completed": 55
+    },
+    "scripted": {
+      "completed": 140,
+      "calibration_unavailable": 70
+    },
+    "supplementary_twins": {
+      "completed": 60,
+      "calibration_unavailable": 30
+    }
+  }
+}

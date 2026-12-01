@@ -1,0 +1,4485 @@
+{
+  "experiment": "r6",
+  "batch": "batch-00001",
+  "plan_sha256": "09cb54d1e94edbbd90144d803f63fbad2d72efbffa382f6a85327265b574bfed",
+  "source_runtime": "e2e/results/round2/r2-w1-v1/runtime/src",
+  "model": "gpt-6-luna",
+  "effort": "xhigh",
+  "variant": "V-loud",
+  "sample": 1,
+  "planned_batch_items": 8,
+  "planned_experiment_cells": 72,
+  "answered_items": 8,
+  "valid_answers": 8,
+  "missing_in_batch": 0,
+  "completed_journal": true,
+  "done_packets": 1,
+  "answer_rows": [
+    {
+      "answer": {
+        "handle": "couch-45da"
+      },
+      "batch": "batch-00001",
+      "calls": 1,
+      "candidate_order": [],
+      "candidate_seed": 17023361158655227103,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-01-word-1",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 1,
+      "retrieval_calls": 1,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": "quadcopter-4445"
+      },
+      "batch": "batch-00001",
+      "calls": 1,
+      "candidate_order": [],
+      "candidate_seed": 12861997854138799948,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-04-word-1",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 2,
+      "retrieval_calls": 1,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": "sofa-f2c4"
+      },
+      "batch": "batch-00001",
+      "calls": 2,
+      "candidate_order": [],
+      "candidate_seed": 15494951361429924361,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-01-word-2",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 3,
+      "retrieval_calls": 2,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": null
+      },
+      "batch": "batch-00001",
+      "calls": 1,
+      "candidate_order": [],
+      "candidate_seed": 12682467062426085996,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-03-word-2",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 4,
+      "retrieval_calls": 1,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": "plant-0c04"
+      },
+      "batch": "batch-00001",
+      "calls": 2,
+      "candidate_order": [],
+      "candidate_seed": 8767252300036940583,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-03-word-1",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 5,
+      "retrieval_calls": 2,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": "tv-b85d"
+      },
+      "batch": "batch-00001",
+      "calls": 2,
+      "candidate_order": [],
+      "candidate_seed": 11200656631911400932,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-02-word-2",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 6,
+      "retrieval_calls": 2,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": "chair-4491"
+      },
+      "batch": "batch-00001",
+      "calls": 2,
+      "candidate_order": [],
+      "candidate_seed": 7014199032884620644,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-05-word-2",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 7,
+      "retrieval_calls": 2,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    },
+    {
+      "answer": {
+        "handle": null
+      },
+      "batch": "batch-00001",
+      "calls": 2,
+      "candidate_order": [],
+      "candidate_seed": 11582117515452236701,
+      "cohort": "r6-primary",
+      "correct_position": null,
+      "effort": "xhigh",
+      "harness": "codex",
+      "item": "r6-object-06-word-1",
+      "kind": "retrieve",
+      "model": "gpt-6-luna",
+      "offered_order": [],
+      "position": 8,
+      "retrieval_calls": 2,
+      "sample": 1,
+      "set": "r6",
+      "valid": true,
+      "variant": "V-loud"
+    }
+  ],
+  "scores_frozen_grader": [
+    {
+      "item": "r6-object-01-word-1",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "couch-45da"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 1
+    },
+    {
+      "item": "r6-object-04-word-1",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "quadcopter-4445"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 1
+    },
+    {
+      "item": "r6-object-01-word-2",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "sofa-f2c4"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 2
+    },
+    {
+      "item": "r6-object-03-word-2",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        null
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 1
+    },
+    {
+      "item": "r6-object-03-word-1",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "plant-0c04"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 2
+    },
+    {
+      "item": "r6-object-02-word-2",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "tv-b85d"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 2
+    },
+    {
+      "item": "r6-object-05-word-2",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        "chair-4491"
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 2
+    },
+    {
+      "item": "r6-object-06-word-1",
+      "sample": 1,
+      "observed": true,
+      "valid": true,
+      "correct": false,
+      "answer_key": [
+        "handle",
+        null
+      ],
+      "p": null,
+      "choice": null,
+      "kind": "retrieve",
+      "reason": null,
+      "scoring_basis": "acceptable semantic handles",
+      "calls": 2
+    }
+  ],
+  "observed_frozen_correct": 0,
+  "tool_calls": {
+    "probes.probe_next": 22
+  },
+  "calls": [
+    {
+      "id": "item_1",
+      "tool": "probes.probe_next",
+      "arguments": {},
+      "errors": []
+    },
+    {
+      "id": "item_2",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "couch"
+        },
+        "delivery": "bc963fd7da5bc3b81a1d49d943117f6ccc6c801ab84f394c5c01878e1b2f40fc",
+        "request_id": "probe-1-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_3",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "couch-45da"
+        },
+        "delivery": "bc963fd7da5bc3b81a1d49d943117f6ccc6c801ab84f394c5c01878e1b2f40fc",
+        "request_id": "probe-1-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_4",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "quadcopter"
+        },
+        "delivery": "9cb435695cab275724626ad7839e1f2b6dd718a8c22800d693dfbd7ffe388079",
+        "request_id": "probe-2-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_5",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "quadcopter-4445"
+        },
+        "delivery": "9cb435695cab275724626ad7839e1f2b6dd718a8c22800d693dfbd7ffe388079",
+        "request_id": "probe-2-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_6",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "settee"
+        },
+        "delivery": "f47761db6bb809f510afe2e4ef519de7cddfcbb263eec67471fac99bc7143c63",
+        "request_id": "probe-3-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_7",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "sofa"
+        },
+        "delivery": "f47761db6bb809f510afe2e4ef519de7cddfcbb263eec67471fac99bc7143c63",
+        "request_id": "probe-3-retrieval-2"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_8",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "sofa-f2c4"
+        },
+        "delivery": "f47761db6bb809f510afe2e4ef519de7cddfcbb263eec67471fac99bc7143c63",
+        "request_id": "probe-3-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_9",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "fern"
+        },
+        "delivery": "45b677db8fd19e5d06569d1612737a84bf9aa2b6ca5392c2e212503bdd12ca09",
+        "request_id": "probe-4-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_10",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": null
+        },
+        "delivery": "45b677db8fd19e5d06569d1612737a84bf9aa2b6ca5392c2e212503bdd12ca09",
+        "request_id": "probe-4-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_11",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "houseplant"
+        },
+        "delivery": "14baddd47a1c59ae98595a6c6f4a4fa9187940c8cf1aee9479c1bc1affec1a42",
+        "request_id": "probe-5-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_12",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "plant"
+        },
+        "delivery": "14baddd47a1c59ae98595a6c6f4a4fa9187940c8cf1aee9479c1bc1affec1a42",
+        "request_id": "probe-5-retrieval-2"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_13",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "plant-0c04"
+        },
+        "delivery": "14baddd47a1c59ae98595a6c6f4a4fa9187940c8cf1aee9479c1bc1affec1a42",
+        "request_id": "probe-5-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_14",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "monitor"
+        },
+        "delivery": "88d2a412216e70e8a6250e53e1939f9d3d9bd2877e498eebe101f8241e3ddc61",
+        "request_id": "probe-6-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_15",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "tv"
+        },
+        "delivery": "88d2a412216e70e8a6250e53e1939f9d3d9bd2877e498eebe101f8241e3ddc61",
+        "request_id": "probe-6-retrieval-2"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_16",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "tv-b85d"
+        },
+        "delivery": "88d2a412216e70e8a6250e53e1939f9d3d9bd2877e498eebe101f8241e3ddc61",
+        "request_id": "probe-6-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_17",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "dining chair"
+        },
+        "delivery": "1db9d1bae0cbdab5fa9005542b91cc6e3de1f816643424ee6575a40a78eb6911",
+        "request_id": "probe-7-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_18",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "chair"
+        },
+        "delivery": "1db9d1bae0cbdab5fa9005542b91cc6e3de1f816643424ee6575a40a78eb6911",
+        "request_id": "probe-7-retrieval-2"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_19",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": "chair-4491"
+        },
+        "delivery": "1db9d1bae0cbdab5fa9005542b91cc6e3de1f816643424ee6575a40a78eb6911",
+        "request_id": "probe-7-answer"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_20",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "desk"
+        },
+        "delivery": "95b95a86cd690c49c0e321a44684db3df7f75c38a3d8a975ed5ac0fb10954934",
+        "request_id": "probe-8-retrieval"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_21",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "query": {
+          "text": "table"
+        },
+        "delivery": "95b95a86cd690c49c0e321a44684db3df7f75c38a3d8a975ed5ac0fb10954934",
+        "request_id": "probe-8-retrieval-2"
+      },
+      "errors": []
+    },
+    {
+      "id": "item_22",
+      "tool": "probes.probe_next",
+      "arguments": {
+        "answer": {
+          "handle": null
+        },
+        "delivery": "95b95a86cd690c49c0e321a44684db3df7f75c38a3d8a975ed5ac0fb10954934",
+        "request_id": "probe-8-answer"
+      },
+      "errors": []
+    }
+  ],
+  "server_error_calls": 0,
+  "native_non_mcp_calls": [],
+  "public_packet_keys": [
+    "answer_schema",
+    "delivery",
+    "done",
+    "item",
+    "phase",
+    "position",
+    "recorded",
+    "retrieval",
+    "retrieval_calls",
+    "text"
+  ],
+  "image_events": 0,
+  "images_exact_frozen_render_match": true,
+  "image_audit": [
+    {
+      "call": "item_1",
+      "position": 1,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_2",
+      "position": 1,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_3",
+      "position": 2,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_4",
+      "position": 2,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_5",
+      "position": 3,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_6",
+      "position": 3,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_7",
+      "position": 3,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_8",
+      "position": 4,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_9",
+      "position": 4,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_10",
+      "position": 5,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_11",
+      "position": 5,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_12",
+      "position": 5,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_13",
+      "position": 6,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_14",
+      "position": 6,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_15",
+      "position": 6,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_16",
+      "position": 7,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_17",
+      "position": 7,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_18",
+      "position": 7,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_19",
+      "position": 8,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_20",
+      "position": 8,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    },
+    {
+      "call": "item_21",
+      "position": 8,
+      "images": [],
+      "matches_exact_frozen_rendered_bytes": true
+    }
+  ],
+  "native_usage": {
+    "input_tokens": 473966,
+    "cached_input_tokens": 418304,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4685,
+    "reasoning_output_tokens": 1666
+  },
+  "uncached_input_tokens": 55662,
+  "usage_matches_native_result_and_run": true,
+  "seconds": 121.27392589999363,
+  "artifacts_sha256": {
+    "request.json": "cce3561821ea2158a5da8a969f7a9e92dac662abba483e582c26acf13eae91d0",
+    "session.json": "2c5a0157a632b75cea90f7212a5aac7865a35a8f309791db8d52180f23fe4dd0",
+    "run.json": "e666d51533e444f985c3c38d12314cf6892da6959cdca8f59609cc5cd3efd3b7",
+    "native-transcript.jsonl": "a8c4e38eb4dead9d374c9d7bbe1af8366570dd60b0659e147030e1e6b1493726",
+    "transcript.jsonl": "fac976ed197ee870c799f517d492dfd0fa7c3aa8cf9cd02517c56448083c69c6",
+    "delivery.sqlite": "2ca76c8264382212e05241e6694f5f60a5f5daffbe74c49d73f2aa68a7a6eb6f"
+  },
+  "limitations": [
+    "A completed batch is a partial planned experiment, not a completed validity, hypothesis or model comparison.",
+    "No cost per image is inferred from native image encoding or aggregate native input."
+  ],
+  "retrieval_public_results": [
+    {
+      "call": "item_2",
+      "position": 1,
+      "query": {
+        "text": "couch"
+      },
+      "result": [
+        {
+          "entity": "couch-45da",
+          "first_seen": null,
+          "kind": null,
+          "label": "couch",
+          "labels": {
+            "couch": 1.0
+          },
+          "labels_seen": {
+            "couch": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_4",
+      "position": 2,
+      "query": {
+        "text": "quadcopter"
+      },
+      "result": [
+        {
+          "entity": "quadcopter-4445",
+          "first_seen": null,
+          "kind": "quadcopter",
+          "label": "quadcopter",
+          "labels": {
+            "quadcopter": 1.0
+          },
+          "labels_seen": {
+            "quadcopter": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_6",
+      "position": 3,
+      "query": {
+        "text": "settee"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'settee'",
+        "text": "settee"
+      }
+    },
+    {
+      "call": "item_7",
+      "position": 3,
+      "query": {
+        "text": "sofa"
+      },
+      "result": [
+        {
+          "entity": "sofa-f2c4",
+          "first_seen": null,
+          "kind": "sofa",
+          "label": "sofa",
+          "labels": {
+            "sofa": 1.0
+          },
+          "labels_seen": {
+            "sofa": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_9",
+      "position": 4,
+      "query": {
+        "text": "fern"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'fern'",
+        "text": "fern"
+      }
+    },
+    {
+      "call": "item_11",
+      "position": 5,
+      "query": {
+        "text": "houseplant"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'houseplant'",
+        "text": "houseplant"
+      }
+    },
+    {
+      "call": "item_12",
+      "position": 5,
+      "query": {
+        "text": "plant"
+      },
+      "result": [
+        {
+          "entity": "plant-0c04",
+          "first_seen": null,
+          "kind": null,
+          "label": "plant",
+          "labels": {
+            "plant": 1.0
+          },
+          "labels_seen": {
+            "plant": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_14",
+      "position": 6,
+      "query": {
+        "text": "monitor"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'monitor'",
+        "text": "monitor"
+      }
+    },
+    {
+      "call": "item_15",
+      "position": 6,
+      "query": {
+        "text": "tv"
+      },
+      "result": [
+        {
+          "entity": "tv-b85d",
+          "first_seen": null,
+          "kind": null,
+          "label": "tv",
+          "labels": {
+            "tv": 1.0
+          },
+          "labels_seen": {
+            "tv": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_17",
+      "position": 7,
+      "query": {
+        "text": "dining chair"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [
+              "chair"
+            ],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "partial text overlap",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'dining chair'",
+        "text": "dining chair"
+      }
+    },
+    {
+      "call": "item_18",
+      "position": 7,
+      "query": {
+        "text": "chair"
+      },
+      "result": [
+        {
+          "entity": "chair-4491",
+          "first_seen": null,
+          "kind": "chair",
+          "label": "chair",
+          "labels": {
+            "chair": 1.0
+          },
+          "labels_seen": {
+            "chair": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    },
+    {
+      "call": "item_20",
+      "position": 8,
+      "query": {
+        "text": "desk"
+      },
+      "result": {
+        "candidates": [],
+        "categories": {
+          "cabinet": 1,
+          "chair": 1,
+          "couch": 1,
+          "oven": 1,
+          "plant": 1,
+          "quadcopter": 1,
+          "shelf": 1,
+          "sofa": 1,
+          "stool": 1,
+          "table": 1,
+          "tv": 1
+        },
+        "closest": [
+          {
+            "entity": "cabinet-191d",
+            "first_seen": null,
+            "kind": "cabinet",
+            "label": "cabinet",
+            "labels": {
+              "cabinet": 1.0
+            },
+            "labels_seen": {
+              "cabinet": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "chair-4491",
+            "first_seen": null,
+            "kind": "chair",
+            "label": "chair",
+            "labels": {
+              "chair": 1.0
+            },
+            "labels_seen": {
+              "chair": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "couch-45da",
+            "first_seen": null,
+            "kind": null,
+            "label": "couch",
+            "labels": {
+              "couch": 1.0
+            },
+            "labels_seen": {
+              "couch": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [],
+              "co_visible_total": 0,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "oven-fc5e",
+            "first_seen": null,
+            "kind": null,
+            "label": "oven",
+            "labels": {
+              "oven": 1.0
+            },
+            "labels_seen": {
+              "oven": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:plant-0c04"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "plant-0c04",
+            "first_seen": null,
+            "kind": null,
+            "label": "plant",
+            "labels": {
+              "plant": 1.0
+            },
+            "labels_seen": {
+              "plant": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "quadcopter-4445",
+            "first_seen": null,
+            "kind": "quadcopter",
+            "label": "quadcopter",
+            "labels": {
+              "quadcopter": 1.0
+            },
+            "labels_seen": {
+              "quadcopter": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "shelf-8cd1",
+            "first_seen": null,
+            "kind": null,
+            "label": "shelf",
+            "labels": {
+              "shelf": 1.0
+            },
+            "labels_seen": {
+              "shelf": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "sofa-f2c4",
+            "first_seen": null,
+            "kind": "sofa",
+            "label": "sofa",
+            "labels": {
+              "sofa": 1.0
+            },
+            "labels_seen": {
+              "sofa": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "stool-91af",
+            "first_seen": null,
+            "kind": null,
+            "label": "stool",
+            "labels": {
+              "stool": 1.0
+            },
+            "labels_seen": {
+              "stool": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "table-55fe",
+            "first_seen": null,
+            "kind": "table",
+            "label": "table",
+            "labels": {
+              "table": 1.0
+            },
+            "labels_seen": {
+              "table": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "right",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          },
+          {
+            "entity": "tv-b85d",
+            "first_seen": null,
+            "kind": null,
+            "label": "tv",
+            "labels": {
+              "tv": 1.0
+            },
+            "labels_seen": {
+              "tv": 1
+            },
+            "last_seen": null,
+            "matched_words": [],
+            "motion": "static",
+            "notes": [],
+            "p_exists": 0.9,
+            "photos_total": 1,
+            "sightings": 1,
+            "suggestion_reason": "no text overlap; vocabulary example for agent review",
+            "topology": {
+              "co_visible": [
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:cabinet-191d"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:chair-4491"
+                },
+                {
+                  "image_side": "left",
+                  "photos": [
+                    "e-abb5e90fa878fc7b"
+                  ],
+                  "photos_total": 1,
+                  "thing": "entity:oven-fc5e"
+                }
+              ],
+              "co_visible_total": 9,
+              "relations": [],
+              "relations_total": 0,
+              "scope": "observed image relations; no metric constraint"
+            }
+          }
+        ],
+        "entities": [],
+        "none": "no thing matches 'desk'",
+        "text": "desk"
+      }
+    },
+    {
+      "call": "item_21",
+      "position": 8,
+      "query": {
+        "text": "table"
+      },
+      "result": [
+        {
+          "entity": "table-55fe",
+          "first_seen": null,
+          "kind": "table",
+          "label": "table",
+          "labels": {
+            "table": 1.0
+          },
+          "labels_seen": {
+            "table": 1
+          },
+          "last_seen": null,
+          "motion": "static",
+          "p_exists": 0.9,
+          "photos_total": 1,
+          "sightings": 1
+        }
+      ]
+    }
+  ],
+  "independent_handle_representation_sensitivity": [
+    {
+      "item": "r6-object-01-word-1",
+      "answer": "couch-45da",
+      "acceptable_handles": [
+        "entity:couch-45da",
+        "entity:sofa-f2c4"
+      ],
+      "actual_calls": 1,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-04-word-1",
+      "answer": "quadcopter-4445",
+      "acceptable_handles": [
+        "entity:quadcopter-4445"
+      ],
+      "actual_calls": 1,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-01-word-2",
+      "answer": "sofa-f2c4",
+      "acceptable_handles": [
+        "entity:couch-45da",
+        "entity:sofa-f2c4"
+      ],
+      "actual_calls": 2,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-03-word-2",
+      "answer": null,
+      "acceptable_handles": [
+        "entity:plant-0c04"
+      ],
+      "actual_calls": 1,
+      "correct_after_only_entity_prefix_canonicalization": false
+    },
+    {
+      "item": "r6-object-03-word-1",
+      "answer": "plant-0c04",
+      "acceptable_handles": [
+        "entity:plant-0c04"
+      ],
+      "actual_calls": 2,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-02-word-2",
+      "answer": "tv-b85d",
+      "acceptable_handles": [
+        "entity:tv-b85d"
+      ],
+      "actual_calls": 2,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-05-word-2",
+      "answer": "chair-4491",
+      "acceptable_handles": [
+        "entity:chair-4491"
+      ],
+      "actual_calls": 2,
+      "correct_after_only_entity_prefix_canonicalization": true
+    },
+    {
+      "item": "r6-object-06-word-1",
+      "answer": null,
+      "acceptable_handles": [
+        "entity:table-55fe"
+      ],
+      "actual_calls": 2,
+      "correct_after_only_entity_prefix_canonicalization": false
+    }
+  ],
+  "independent_sensitivity_correct": 6,
+  "blocker": "Frozen grader compares bare returned entity handles against entity:-prefixed subjects literally. Six true retrievals are scored false in the first batch. Original grade preserved; independent canonical-handle sensitivity is not substituted silently."
+}

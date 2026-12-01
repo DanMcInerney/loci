@@ -1,0 +1,20 @@
+{
+ "id": "package-mini",
+ "source": "synthetic fixture: six flat-colour frames, no real pixels",
+ "mission": "Keep track of the chair and the walker.",
+ "pose_frame": "world, metres",
+ "frames": 6,
+ "camera": {
+  "width": 32,
+  "height": 24,
+  "fx": 30.0,
+  "fy": 30.0,
+  "cx": 16.0,
+  "cy": 12.0
+ },
+ "up": "+z",
+ "ground": {
+  "height_m": 0.0
+ },
+ "notes": "grader-only: the chair is at world (10, 15), the walker crosses x = 12"
+}

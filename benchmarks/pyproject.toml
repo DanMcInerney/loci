@@ -1,0 +1,20 @@
+[project]
+name = "loci-bench"
+version = "0.1.0"
+description = "Benchmarks that measure an agent with and without loci, talking to it only through `loci serve`"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# loci-bench does not declare loci: it runs the `loci` installed beside it (the workspace environment, or a user's)
+dependencies = ["numpy>=1.26", "pillow>=10", "scipy>=1.11", "mcp>=2.2,<3"]
+
+[project.optional-dependencies]
+sim = ["mujoco>=3.2"]   # the field simulator renders with MuJoCo (loci_bench.field_world)
+vsi = ["av>=14"]        # loci_bench.vsi_video: PyAV decodes the VSI-Bench videos (a keyframe source for vsi_package)
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["loci_bench"]

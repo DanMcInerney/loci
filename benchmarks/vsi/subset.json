@@ -1,0 +1,449 @@
+{
+ "version": 1,
+ "seed": "vsi-subset-1",
+ "rule": "see loci_bench.vsi_subset (module docstring)",
+ "debiased_only": true,
+ "evidence": "e2e/bench/vsi/t0.json",
+ "carried": {
+  "floor": [
+   "obj_appearance_order",
+   "object_counting"
+  ],
+  "posed": [
+   "obj_appearance_order",
+   "object_counting"
+  ]
+ },
+ "constant_below": 0.4,
+ "constant_scores": {
+  "obj_appearance_order": 0.0,
+  "object_abs_distance": 0.191,
+  "object_counting": 0.385,
+  "object_rel_direction_easy": 0.325,
+  "object_rel_direction_hard": 0.0,
+  "object_rel_direction_medium": 0.0,
+  "object_rel_distance": 0.352,
+  "object_size_estimation": 0.291,
+  "room_size_estimation": 0.318,
+  "route_planning": 0.298
+ },
+ "floor_excluded_types": {
+  "object_abs_distance": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.43 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_size_estimation": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.54 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "room_size_estimation": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.69 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_distance": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.26 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_easy": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.46 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_medium": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.52 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_hard": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.54 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "route_planning": "no loci query by design: the agent plans the route from what loci remembers (VISION \u00a72)"
+ },
+ "posed_extended_types": [
+  "object_abs_distance",
+  "object_rel_direction_easy",
+  "object_rel_direction_hard",
+  "object_rel_direction_medium",
+  "object_rel_distance",
+  "object_size_estimation",
+  "room_size_estimation",
+  "route_planning"
+ ],
+ "videos": 14,
+ "questions": 158,
+ "by_split": {
+  "dev": {
+   "videos": 12,
+   "questions": 142
+  },
+  "held-out": {
+   "videos": 2,
+   "questions": 16
+  }
+ },
+ "core_questions": 53,
+ "by_type": {
+  "all": {
+   "obj_appearance_order": 34,
+   "object_abs_distance": 21,
+   "object_counting": 19,
+   "object_rel_direction_easy": 22,
+   "object_rel_direction_hard": 11,
+   "object_rel_direction_medium": 7,
+   "object_rel_distance": 23,
+   "object_size_estimation": 9,
+   "room_size_estimation": 8,
+   "route_planning": 4
+  },
+  "core": {
+   "obj_appearance_order": 34,
+   "object_counting": 19
+  }
+ },
+ "by_dataset": {
+  "arkitscenes": 110,
+  "scannet": 24,
+  "scannetpp": 24
+ },
+ "tasks": [
+  {
+   "id": "vsi-posed-42446103",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "42446103",
+   "question_ids": [
+    227,
+    558,
+    725,
+    1132,
+    1259,
+    1260,
+    1261,
+    1334,
+    1335,
+    1337,
+    1338,
+    1340,
+    5082
+   ],
+   "core": []
+  },
+  {
+   "id": "vsi-posed-42897538",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "42897538",
+   "question_ids": [
+    252,
+    567,
+    743,
+    994,
+    996,
+    1145,
+    1268,
+    1269,
+    1270,
+    1343
+   ],
+   "core": []
+  },
+  {
+   "id": "vsi-posed-42899461",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "42899461",
+   "question_ids": [
+    290,
+    583,
+    771,
+    773,
+    774,
+    775,
+    1007,
+    1153,
+    1274,
+    1275,
+    1276,
+    1379,
+    1380,
+    1381,
+    1382,
+    1383,
+    1385,
+    1387,
+    1388,
+    4964
+   ],
+   "core": []
+  },
+  {
+   "id": "vsi-posed-45662924",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "45662924",
+   "question_ids": [
+    87,
+    88,
+    354,
+    613,
+    815,
+    816,
+    1028,
+    1030,
+    1280,
+    1281,
+    1282
+   ],
+   "core": [
+    87,
+    88
+   ]
+  },
+  {
+   "id": "vsi-posed-47204552",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "47204552",
+   "question_ids": [
+    101,
+    381,
+    625,
+    839,
+    1036,
+    1179,
+    1180,
+    1286,
+    1424,
+    1425
+   ],
+   "core": [
+    101
+   ]
+  },
+  {
+   "id": "vsi-posed-47333457",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "47333457",
+   "question_ids": [
+    128,
+    453,
+    454,
+    650,
+    887,
+    889,
+    890,
+    891,
+    1056,
+    1193,
+    1296,
+    1297,
+    1298,
+    1449,
+    5011
+   ],
+   "core": [
+    128
+   ]
+  },
+  {
+   "id": "vsi-posed-47333899",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "47333899",
+   "question_ids": [
+    457,
+    458,
+    651,
+    896,
+    897,
+    898,
+    899,
+    1058,
+    1059,
+    1060,
+    1299,
+    1300,
+    1301,
+    1455
+   ],
+   "core": []
+  },
+  {
+   "id": "vsi-posed-47334103",
+   "rung": "posed",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "47334103",
+   "question_ids": [
+    138,
+    657,
+    908,
+    909,
+    911,
+    914,
+    1070,
+    1208,
+    1305,
+    1306,
+    1307,
+    1466,
+    1467,
+    1470,
+    1471,
+    1472,
+    5141
+   ],
+   "core": [
+    138
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0699_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0699_00",
+   "question_ids": [
+    4037,
+    4038,
+    4039,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045
+   ],
+   "core": [
+    4037,
+    4038,
+    4039,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0231_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0231_00",
+   "question_ids": [
+    4226,
+    4228,
+    4232,
+    4233,
+    4237,
+    4601,
+    4602,
+    4603
+   ],
+   "core": [
+    4226,
+    4228,
+    4232,
+    4233,
+    4237,
+    4601,
+    4602,
+    4603
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0207_02",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0207_02",
+   "question_ids": [
+    4190,
+    4192,
+    4198,
+    4199,
+    4208,
+    4211,
+    4213,
+    4582
+   ],
+   "core": [
+    4190,
+    4192,
+    4198,
+    4199,
+    4208,
+    4211,
+    4213,
+    4582
+   ]
+  },
+  {
+   "id": "vsi-floor-5942004064",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "5942004064",
+   "question_ids": [
+    2586,
+    2587,
+    2589,
+    2723,
+    2731,
+    2733,
+    2735,
+    2736
+   ],
+   "core": [
+    2586,
+    2587,
+    2589,
+    2723,
+    2731,
+    2733,
+    2735,
+    2736
+   ]
+  },
+  {
+   "id": "vsi-floor-d755b3d9d8",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "d755b3d9d8",
+   "question_ids": [
+    2630,
+    2631,
+    2632,
+    2633,
+    2843,
+    2853,
+    2862,
+    2863
+   ],
+   "core": [
+    2630,
+    2631,
+    2632,
+    2633,
+    2843,
+    2853,
+    2862,
+    2863
+   ]
+  },
+  {
+   "id": "vsi-floor-09c1414f1b",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "09c1414f1b",
+   "question_ids": [
+    2636,
+    2639,
+    2640,
+    2875,
+    2878,
+    2882,
+    2890,
+    2894
+   ],
+   "core": [
+    2636,
+    2639,
+    2640,
+    2875,
+    2878,
+    2882,
+    2890,
+    2894
+   ]
+  }
+ ]
+}

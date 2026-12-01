@@ -1,0 +1,327 @@
+{
+  "basis": "Offline application of frozen independent best-region IoU>=0.10 policy to accepted claims; these are geometric matches, not correct semantic detections. Final postgrade membership may have additional joins.",
+  "examples": [
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 14,
+      "subject": "e-b1a1fa3346716926#box=88,111,253,192",
+      "predicted_label": "floor",
+      "truth_label": "table",
+      "truth_id": "Xal12wGk3KZ9TPZD",
+      "frame": "frame-00000",
+      "iou": 0.1449960598896769,
+      "prediction_box": [
+        88.0,
+        111.0,
+        253.0,
+        192.0
+      ],
+      "truth_box": [
+        75.0,
+        90.0,
+        134.0,
+        159.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 23,
+      "subject": "e-420e4e4959152d0b#box=0,0,256,192",
+      "predicted_label": "room",
+      "truth_label": "table",
+      "truth_id": "Xal12wGk3KZ9TPZD",
+      "frame": "frame-00002",
+      "iou": 0.18831380208333334,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        167.0,
+        17.0,
+        256.0,
+        121.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 23,
+      "subject": "e-420e4e4959152d0b#box=108,110,256,192",
+      "predicted_label": "floor",
+      "truth_label": "chair",
+      "truth_id": "y5im07KHefpOkQbL",
+      "frame": "frame-00002",
+      "iou": 0.25350746268656715,
+      "prediction_box": [
+        108.0,
+        110.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        177.0,
+        94.0,
+        256.0,
+        153.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 27,
+      "subject": "e-3aa8cf2c38e5de6d#box=0,0,256,192",
+      "predicted_label": "living-room",
+      "truth_label": "chair",
+      "truth_id": "y5im07KHefpOkQbL",
+      "frame": "frame-00003",
+      "iou": 0.1597900390625,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        143.0,
+        0.0,
+        245.0,
+        77.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 27,
+      "subject": "e-3aa8cf2c38e5de6d#box=117,88,256,192",
+      "predicted_label": "floor",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00003",
+      "iou": 0.17942223026355467,
+      "prediction_box": [
+        117.0,
+        88.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        92.0,
+        107.0,
+        152.0,
+        192.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 32,
+      "subject": "e-23e9bb9e1f2d164a#box=138,39,256,145",
+      "predicted_label": "counter",
+      "truth_label": "cabinet",
+      "truth_id": "tmHCq2jWkj4fk8Hh",
+      "frame": "frame-00004",
+      "iou": 0.1538215542053086,
+      "prediction_box": [
+        138.0,
+        39.0,
+        256.0,
+        145.0
+      ],
+      "truth_box": [
+        200.0,
+        80.0,
+        252.0,
+        117.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 36,
+      "subject": "e-11dff526abb99bbe#box=0,0,256,192",
+      "predicted_label": "living-room",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00005",
+      "iou": 0.1275634765625,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        148.0,
+        126.0,
+        243.0,
+        192.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 36,
+      "subject": "e-11dff526abb99bbe#box=116,0,256,102",
+      "predicted_label": "counter",
+      "truth_label": "cabinet",
+      "truth_id": "wR1PhZeVCCoXWbkq",
+      "frame": "frame-00005",
+      "iou": 0.23109243697478993,
+      "prediction_box": [
+        116.0,
+        0.0,
+        256.0,
+        102.0
+      ],
+      "truth_box": [
+        161.0,
+        2.0,
+        236.0,
+        46.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 36,
+      "subject": "e-11dff526abb99bbe#box=172,102,256,192",
+      "predicted_label": "floor",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00005",
+      "iou": 0.5124671916010499,
+      "prediction_box": [
+        172.0,
+        102.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        148.0,
+        126.0,
+        243.0,
+        192.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 41,
+      "subject": "e-aa499a6eefea693c#box=0,0,256,192",
+      "predicted_label": "living-room",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00006",
+      "iou": 0.3854166666666667,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        109.0,
+        44.0,
+        237.0,
+        192.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 41,
+      "subject": "e-aa499a6eefea693c#box=67,0,157,56",
+      "predicted_label": "counter",
+      "truth_label": "cabinet",
+      "truth_id": "tmHCq2jWkj4fk8Hh",
+      "frame": "frame-00006",
+      "iou": 0.20615744349181606,
+      "prediction_box": [
+        67.0,
+        0.0,
+        157.0,
+        56.0
+      ],
+      "truth_box": [
+        111.0,
+        0.0,
+        161.0,
+        23.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 41,
+      "subject": "e-aa499a6eefea693c#box=198,98,256,192",
+      "predicted_label": "floor",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00006",
+      "iou": 0.1768451519536903,
+      "prediction_box": [
+        198.0,
+        98.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        109.0,
+        44.0,
+        237.0,
+        192.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 50,
+      "subject": "e-5904bce920b8a5de#box=0,0,256,192",
+      "predicted_label": "room",
+      "truth_label": "sofa",
+      "truth_id": "HVfMzO2IbXpHzJJ5",
+      "frame": "frame-00008",
+      "iou": 0.153564453125,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        205.0,
+        0.0,
+        256.0,
+        148.0
+      ]
+    },
+    {
+      "trial": "A-cheap-repeat-1",
+      "session": "mapping-1",
+      "line": 55,
+      "subject": "e-c1da62c923746055#box=0,0,256,192",
+      "predicted_label": "living-room",
+      "truth_label": "sofa",
+      "truth_id": "sdQXDI7rc7zqycTT",
+      "frame": "frame-00009",
+      "iou": 0.42041015625,
+      "prediction_box": [
+        0.0,
+        0.0,
+        256.0,
+        192.0
+      ],
+      "truth_box": [
+        90.0,
+        66.0,
+        254.0,
+        192.0
+      ]
+    }
+  ]
+}

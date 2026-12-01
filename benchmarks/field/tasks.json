@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "scout_follow-s1",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 1,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.5,
+   "context": 0.25,
+   "loci_no_loss": 0.5,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8888888888888888,
+   "none_forced": 0.06666666666666667,
+   "constant": 0.2777777777777778,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.50 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s2",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 2,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 1.0,
+   "none_forced": 0.0,
+   "constant": 0.0,
+   "memory_questions": 8
+  },
+  "reasons": []
+ },
+ {
+  "id": "scout_follow-s3",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 3,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.2,
+   "context": 0.2,
+   "loci_no_loss": 0.2,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8333333333333334,
+   "none_forced": 0.044444444444444446,
+   "constant": 0.4,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.20 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s4",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 4,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length",
+    "target_distance"
+   ],
+   "loci_forced": 0.9333333333333333,
+   "none_forced": 0.0,
+   "constant": 0.07777777777777778,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "scout_follow-s5",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 5,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.2,
+   "context": 0.0,
+   "loci_no_loss": 0.2,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.7555555555555555,
+   "none_forced": 0.0,
+   "constant": 0.2111111111111111,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.20 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s6",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 6,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.25,
+   "context": 0.0,
+   "loci_no_loss": 0.25,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8555555555555556,
+   "none_forced": 0.0,
+   "constant": 0.2777777777777778,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.25 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s7",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 7,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.0,
+   "context": 0.0,
+   "loci_no_loss": 0.0,
+   "thin_families": [
+    "path_length",
+    "target_distance",
+    "target_heading"
+   ],
+   "loci_forced": 0.7000000000000001,
+   "none_forced": 0.007692307692307693,
+   "constant": 0.2785714285714286,
+   "memory_questions": 14
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.00 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s8",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 8,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.2,
+   "context": 0.0,
+   "loci_no_loss": 0.2,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8444444444444444,
+   "none_forced": 0.0,
+   "constant": 0.2111111111111111,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.20 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s9",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 9,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.5,
+   "context": 0.0,
+   "loci_no_loss": 0.5,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8222222222222223,
+   "none_forced": 0.0,
+   "constant": 0.17777777777777778,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.50 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s10",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 10,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length",
+    "target_distance"
+   ],
+   "loci_forced": 0.9727272727272727,
+   "none_forced": 0.0,
+   "constant": 0.09090909090909091,
+   "memory_questions": 11
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s1",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 1,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.9,
+   "context": 0.85,
+   "loci_no_loss": 0.9,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9636363636363636,
+   "none_forced": 0.015384615384615385,
+   "constant": 0.24545454545454548,
+   "memory_questions": 11
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s2",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 2,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 0.5,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8363636363636363,
+   "none_forced": 0.0,
+   "constant": 0.24545454545454548,
+   "memory_questions": 11
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s3",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 3,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.8,
+   "context": 0.8,
+   "loci_no_loss": 0.6,
+   "thin_families": [
+    "goal_distance",
+    "path_length"
+   ],
+   "loci_forced": 0.8090909090909091,
+   "none_forced": 0.0,
+   "constant": 0.22727272727272727,
+   "memory_questions": 11
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s4",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 4,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.4,
+   "context": 0.4,
+   "loci_no_loss": 0.4,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.825,
+   "none_forced": 0.0,
+   "constant": 0.4375,
+   "memory_questions": 8
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.40 on the weakest primary family, below 0.8",
+   "unearned by inaction: a constant answer scores 0.44, above 0.4"
+  ]
+ },
+ {
+  "id": "fetch_return-s5",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 5,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.95,
+   "context": 0.85,
+   "loci_no_loss": 0.95,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9266666666666666,
+   "none_forced": 0.0,
+   "constant": 0.18000000000000002,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s6",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 6,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.6,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9666666666666666,
+   "none_forced": 0.07272727272727274,
+   "constant": 0.16666666666666666,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s7",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 7,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 0.8,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8666666666666667,
+   "none_forced": 0.0,
+   "constant": 0.13333333333333333,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s8",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 8,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.9,
+   "context": 0.6,
+   "loci_no_loss": 0.9,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9615384615384616,
+   "none_forced": 0.0,
+   "constant": 0.14615384615384613,
+   "memory_questions": 13
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s9",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 9,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.6,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9666666666666666,
+   "none_forced": 0.0,
+   "constant": 0.13333333333333333,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s10",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 10,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.8,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.8615384615384615,
+   "none_forced": 0.03636363636363637,
+   "constant": 0.16923076923076924,
+   "memory_questions": 13
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s1",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 1,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9933333333333334,
+   "none_forced": 0.0,
+   "constant": 0.24666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s2",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 2,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.2,
+   "loci_no_loss": 0.7,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9615384615384616,
+   "none_forced": 0.0,
+   "constant": 0.08461538461538462,
+   "memory_questions": 13
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "inspect_rounds-s3",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 3,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.8,
+   "context": 0.6499999999999999,
+   "loci_no_loss": 0.8,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9133333333333333,
+   "none_forced": 0.0,
+   "constant": 0.30666666666666664,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s4",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 4,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.7,
+   "loci_no_loss": 0.7,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9133333333333333,
+   "none_forced": 0.12666666666666665,
+   "constant": 0.36000000000000004,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "inspect_rounds-s5",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 5,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "goal_distance",
+    "path_length"
+   ],
+   "loci_forced": 0.86,
+   "none_forced": 0.0,
+   "constant": 0.27999999999999997,
+   "memory_questions": 10
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s6",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 6,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.8500000000000001,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9866666666666667,
+   "none_forced": 0.0,
+   "constant": 0.08666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s7",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 7,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.8,
+   "context": 0.8,
+   "loci_no_loss": 0.8,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9600000000000001,
+   "none_forced": 0.0,
+   "constant": 0.20666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s8",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 8,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.9,
+   "context": 0.8500000000000001,
+   "loci_no_loss": 0.9,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9933333333333334,
+   "none_forced": 0.0,
+   "constant": 0.04666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s9",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 9,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9857142857142858,
+   "none_forced": 0.0,
+   "constant": 0.3071428571428571,
+   "memory_questions": 14
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s10",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 10,
+  "split": "dev",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.95,
+   "context": 0.4,
+   "loci_no_loss": 0.95,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9538461538461539,
+   "none_forced": 0.0,
+   "constant": 0.11538461538461539,
+   "memory_questions": 13
+  },
+  "reasons": []
+ },
+ {
+  "id": "trail_patrol-s1",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 1,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9266666666666666,
+   "none_forced": 0.0,
+   "constant": 0.5933333333333334,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.59, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s2",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 2,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.4,
+   "context": 0.0,
+   "loci_no_loss": 0.4,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.7799999999999999,
+   "none_forced": 0.0,
+   "constant": 0.5399999999999999,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.40 on the weakest primary family, below 0.8",
+   "unearned by inaction: a constant answer scores 0.54, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s3",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 3,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.0,
+   "loci_no_loss": 0.7,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.86,
+   "none_forced": 0.0,
+   "constant": 0.5266666666666667,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8",
+   "unearned by inaction: a constant answer scores 0.53, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s4",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 4,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8533333333333334,
+   "none_forced": 0.0,
+   "constant": 0.6,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.60, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s5",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 5,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.92,
+   "none_forced": 0.0,
+   "constant": 0.46,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.46, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s6",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 6,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.95,
+   "context": 0.0,
+   "loci_no_loss": 0.9,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8933333333333333,
+   "none_forced": 0.06666666666666667,
+   "constant": 0.4666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.47, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s7",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 7,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9266666666666666,
+   "none_forced": 0.06666666666666667,
+   "constant": 0.4666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.47, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s8",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 8,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.95,
+   "context": 0.0,
+   "loci_no_loss": 0.95,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9266666666666666,
+   "none_forced": 0.0,
+   "constant": 0.44666666666666666,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.45, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s9",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 9,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.9,
+   "context": 0.0,
+   "loci_no_loss": 0.9,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9266666666666666,
+   "none_forced": 0.12666666666666665,
+   "constant": 0.5466666666666666,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.55, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s10",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 10,
+  "split": "dev",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.0,
+   "loci_no_loss": 0.7,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.92,
+   "none_forced": 0.0,
+   "constant": 0.5399999999999999,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8",
+   "unearned by inaction: a constant answer scores 0.54, above 0.4"
+  ]
+ },
+ {
+  "id": "scout_follow-s11",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 11,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.6,
+   "context": 0.6,
+   "loci_no_loss": 0.6,
+   "thin_families": [
+    "path_length",
+    "target_distance"
+   ],
+   "loci_forced": 0.9923076923076923,
+   "none_forced": 0.038461538461538464,
+   "constant": 0.24615384615384617,
+   "memory_questions": 13
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.60 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s12",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 12,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 1.0,
+   "none_forced": 0.1,
+   "constant": 0.2777777777777778,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "scout_follow-s13",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 13,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 0.0,
+   "thin_families": [
+    "path_length",
+    "target_distance"
+   ],
+   "loci_forced": 0.7615384615384616,
+   "none_forced": 0.1846153846153846,
+   "constant": 0.2076923076923077,
+   "memory_questions": 13
+  },
+  "reasons": []
+ },
+ {
+  "id": "scout_follow-s14",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 14,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.5,
+   "context": 0.5,
+   "loci_no_loss": 0.5,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8333333333333334,
+   "none_forced": 0.05555555555555555,
+   "constant": 0.2222222222222222,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.50 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "scout_follow-s15",
+  "source": "sim",
+  "template": "scout_follow",
+  "seed": 15,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8888888888888888,
+   "none_forced": 0.05555555555555555,
+   "constant": 0.3222222222222222,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s11",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 11,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.8,
+   "context": 0.8,
+   "loci_no_loss": 0.8,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9444444444444444,
+   "none_forced": 0.018181818181818184,
+   "constant": 0.2,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s12",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 12,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.55,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9555555555555555,
+   "none_forced": 0.03636363636363637,
+   "constant": 0.3333333333333333,
+   "memory_questions": 9
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s13",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 13,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9727272727272727,
+   "none_forced": 0.0,
+   "constant": 0.17272727272727273,
+   "memory_questions": 11
+  },
+  "reasons": []
+ },
+ {
+  "id": "fetch_return-s14",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 14,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.7,
+   "loci_no_loss": 0.5,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9090909090909091,
+   "none_forced": 0.2,
+   "constant": 0.2818181818181818,
+   "memory_questions": 11
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "fetch_return-s15",
+  "source": "sim",
+  "template": "fetch_return",
+  "seed": 15,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 0.95,
+   "context": 0.8,
+   "loci_no_loss": 0.95,
+   "thin_families": [
+    "goal_side",
+    "path_length"
+   ],
+   "loci_forced": 0.9384615384615385,
+   "none_forced": 0.0,
+   "constant": 0.1769230769230769,
+   "memory_questions": 13
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s11",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 11,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.4,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 1.0,
+   "none_forced": 0.0,
+   "constant": 0.31333333333333335,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s12",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 12,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 1.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.98,
+   "none_forced": 0.04666666666666666,
+   "constant": 0.26,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s13",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 13,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.2,
+   "context": 0.2,
+   "loci_no_loss": 0.2,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9230769230769231,
+   "none_forced": 0.0,
+   "constant": 0.34615384615384615,
+   "memory_questions": 13
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.20 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "inspect_rounds-s14",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 14,
+  "split": "held-out",
+  "admitted": true,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.95,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.9733333333333333,
+   "none_forced": 0.0,
+   "constant": 0.3266666666666667,
+   "memory_questions": 15
+  },
+  "reasons": []
+ },
+ {
+  "id": "inspect_rounds-s15",
+  "source": "sim",
+  "template": "inspect_rounds",
+  "seed": 15,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 0.7,
+   "context": 0.4,
+   "loci_no_loss": 0.7,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 1.0,
+   "none_forced": 0.0,
+   "constant": 0.4,
+   "memory_questions": 9
+  },
+  "reasons": [
+   "solvable: the best scripted reference without a loss (whole context, or loci) scores 0.70 on the weakest primary family, below 0.8"
+  ]
+ },
+ {
+  "id": "trail_patrol-s11",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 11,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.86,
+   "none_forced": 0.0,
+   "constant": 0.5399999999999999,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.54, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s12",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 12,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8533333333333334,
+   "none_forced": 0.06666666666666667,
+   "constant": 0.5466666666666666,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.55, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s13",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 13,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.94,
+   "none_forced": 0.0,
+   "constant": 0.5466666666666666,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.55, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s14",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 14,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8666666666666667,
+   "none_forced": 0.0,
+   "constant": 0.46,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.46, above 0.4"
+  ]
+ },
+ {
+  "id": "trail_patrol-s15",
+  "source": "sim",
+  "template": "trail_patrol",
+  "seed": 15,
+  "split": "held-out",
+  "admitted": false,
+  "evidence": {
+   "reference": 1.0,
+   "context": 0.0,
+   "loci_no_loss": 1.0,
+   "thin_families": [
+    "path_length"
+   ],
+   "loci_forced": 0.8533333333333334,
+   "none_forced": 0.06666666666666667,
+   "constant": 0.4666666666666667,
+   "memory_questions": 15
+  },
+  "reasons": [
+   "unearned by inaction: a constant answer scores 0.47, above 0.4"
+  ]
+ }
+]

@@ -1,0 +1,1592 @@
+{
+  "run": "e2e/results/interface/e1-codex-live-v1",
+  "scope": "Eight fixed retrieval questions about recorded beliefs on one rendered patrol; not physical truth accuracy.",
+  "host_limit": "Codex exposes the full old surface. This adaptation cannot establish H13's original Claude-specific truncation claim.",
+  "planned_sessions": 12,
+  "observed_sessions": 12,
+  "all_sessions_complete": true,
+  "all_records_intact": true,
+  "input_checks": {
+    "fixture_hash_matches": true,
+    "oracle_hash_matches": true,
+    "expected_matches_oracle": true,
+    "oracle_passed": true,
+    "fixture_record_intact": true,
+    "runtime_matches_fixture": true,
+    "old_surface_intact": true
+  },
+  "consistency_issues": [],
+  "groups": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "arm": "old",
+      "sessions": 3,
+      "complete_sessions": 3,
+      "tasks_total": 24,
+      "tasks_passed": 24,
+      "tool_calls": 33,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "validation_error_rate": 0.030303030303030304,
+      "duration_seconds": {
+        "known_sessions": 3,
+        "total": 303.8631285999436,
+        "observed_sum": 303.8631285999436,
+        "mean": 101.28770953331453,
+        "median": 107.44621940003708
+      },
+      "tokens": {
+        "input_tokens": {
+          "known_sessions": 3,
+          "total": 443815,
+          "observed_sum": 443815
+        },
+        "cached_input_tokens": {
+          "known_sessions": 3,
+          "total": 310016,
+          "observed_sum": 310016
+        },
+        "uncached_input_tokens": {
+          "known_sessions": 3,
+          "total": 133799,
+          "observed_sum": 133799
+        },
+        "output_tokens": {
+          "known_sessions": 3,
+          "total": 13107,
+          "observed_sum": 13107
+        },
+        "reasoning_output_tokens_subset": {
+          "known_sessions": 3,
+          "total": 10536,
+          "observed_sum": 10536
+        }
+      },
+      "operation_repeats": {
+        "near": 3,
+        "changes": 3,
+        "camera_path": 3,
+        "find": 2,
+        "entities": 3,
+        "at": 3,
+        "agenda": 3,
+        "brief": 3
+      },
+      "first_retrieval_call_sequences": {
+        "near": [
+          8,
+          1,
+          1
+        ],
+        "changes": [
+          2,
+          2,
+          2
+        ],
+        "camera_path": [
+          3,
+          3,
+          3
+        ],
+        "find": [
+          null,
+          5,
+          10
+        ],
+        "entities": [
+          4,
+          10,
+          9
+        ],
+        "at": [
+          7,
+          6,
+          5
+        ],
+        "agenda": [
+          5,
+          7,
+          6
+        ],
+        "brief": [
+          6,
+          8,
+          7
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "arm": "fitted",
+      "sessions": 3,
+      "complete_sessions": 3,
+      "tasks_total": 24,
+      "tasks_passed": 24,
+      "tool_calls": 64,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "validation_error_rate": 0.015625,
+      "duration_seconds": {
+        "known_sessions": 3,
+        "total": 372.3305509998463,
+        "observed_sum": 372.3305509998463,
+        "mean": 124.11018366661544,
+        "median": 116.37984199996572
+      },
+      "tokens": {
+        "input_tokens": {
+          "known_sessions": 3,
+          "total": 451977,
+          "observed_sum": 451977
+        },
+        "cached_input_tokens": {
+          "known_sessions": 3,
+          "total": 312576,
+          "observed_sum": 312576
+        },
+        "uncached_input_tokens": {
+          "known_sessions": 3,
+          "total": 139401,
+          "observed_sum": 139401
+        },
+        "output_tokens": {
+          "known_sessions": 3,
+          "total": 16572,
+          "observed_sum": 16572
+        },
+        "reasoning_output_tokens_subset": {
+          "known_sessions": 3,
+          "total": 13655,
+          "observed_sum": 13655
+        }
+      },
+      "operation_repeats": {
+        "near": 3,
+        "changes": 3,
+        "camera_path": 3,
+        "find": 2,
+        "entities": 3,
+        "at": 3,
+        "agenda": 3,
+        "brief": 3
+      },
+      "first_retrieval_call_sequences": {
+        "near": [
+          8,
+          11,
+          9
+        ],
+        "changes": [
+          9,
+          12,
+          10
+        ],
+        "camera_path": [
+          10,
+          13,
+          11
+        ],
+        "find": [
+          11,
+          15,
+          null
+        ],
+        "entities": [
+          24,
+          20,
+          15
+        ],
+        "at": [
+          13,
+          16,
+          13
+        ],
+        "agenda": [
+          14,
+          17,
+          14
+        ],
+        "brief": [
+          15,
+          9,
+          7
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "arm": "old",
+      "sessions": 3,
+      "complete_sessions": 3,
+      "tasks_total": 24,
+      "tasks_passed": 24,
+      "tool_calls": 31,
+      "validation_errors": 2,
+      "runtime_tool_errors": 0,
+      "validation_error_rate": 0.06451612903225806,
+      "duration_seconds": {
+        "known_sessions": 3,
+        "total": 87.72878610005137,
+        "observed_sum": 87.72878610005137,
+        "mean": 29.24292870001712,
+        "median": 28.95737720001489
+      },
+      "tokens": {
+        "input_tokens": {
+          "known_sessions": 3,
+          "total": 310401,
+          "observed_sum": 310401
+        },
+        "cached_input_tokens": {
+          "known_sessions": 3,
+          "total": 203264,
+          "observed_sum": 203264
+        },
+        "uncached_input_tokens": {
+          "known_sessions": 3,
+          "total": 107137,
+          "observed_sum": 107137
+        },
+        "output_tokens": {
+          "known_sessions": 3,
+          "total": 2892,
+          "observed_sum": 2892
+        },
+        "reasoning_output_tokens_subset": {
+          "known_sessions": 3,
+          "total": 738,
+          "observed_sum": 738
+        }
+      },
+      "operation_repeats": {
+        "near": 3,
+        "changes": 3,
+        "camera_path": 3,
+        "find": 3,
+        "entities": 3,
+        "at": 3,
+        "agenda": 3,
+        "brief": 3
+      },
+      "first_retrieval_call_sequences": {
+        "near": [
+          9,
+          9,
+          1
+        ],
+        "changes": [
+          2,
+          2,
+          2
+        ],
+        "camera_path": [
+          3,
+          3,
+          3
+        ],
+        "find": [
+          4,
+          4,
+          4
+        ],
+        "entities": [
+          10,
+          10,
+          9
+        ],
+        "at": [
+          6,
+          6,
+          6
+        ],
+        "agenda": [
+          7,
+          7,
+          7
+        ],
+        "brief": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "arm": "fitted",
+      "sessions": 3,
+      "complete_sessions": 3,
+      "tasks_total": 24,
+      "tasks_passed": 24,
+      "tool_calls": 52,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "validation_error_rate": 0.0,
+      "duration_seconds": {
+        "known_sessions": 3,
+        "total": 116.94399650010746,
+        "observed_sum": 116.94399650010746,
+        "mean": 38.98133216670249,
+        "median": 36.91589650011156
+      },
+      "tokens": {
+        "input_tokens": {
+          "known_sessions": 3,
+          "total": 341420,
+          "observed_sum": 341420
+        },
+        "cached_input_tokens": {
+          "known_sessions": 3,
+          "total": 248704,
+          "observed_sum": 248704
+        },
+        "uncached_input_tokens": {
+          "known_sessions": 3,
+          "total": 92716,
+          "observed_sum": 92716
+        },
+        "output_tokens": {
+          "known_sessions": 3,
+          "total": 3188,
+          "observed_sum": 3188
+        },
+        "reasoning_output_tokens_subset": {
+          "known_sessions": 3,
+          "total": 670,
+          "observed_sum": 670
+        }
+      },
+      "operation_repeats": {
+        "near": 3,
+        "changes": 3,
+        "camera_path": 3,
+        "find": 3,
+        "entities": 3,
+        "at": 3,
+        "agenda": 3,
+        "brief": 3
+      },
+      "first_retrieval_call_sequences": {
+        "near": [
+          9,
+          9,
+          9
+        ],
+        "changes": [
+          10,
+          10,
+          10
+        ],
+        "camera_path": [
+          11,
+          11,
+          11
+        ],
+        "find": [
+          12,
+          12,
+          12
+        ],
+        "entities": [
+          18,
+          18,
+          13
+        ],
+        "at": [
+          14,
+          14,
+          14
+        ],
+        "agenda": [
+          15,
+          15,
+          15
+        ],
+        "brief": [
+          8,
+          8,
+          1
+        ]
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "available": true,
+      "criteria": {
+        "accuracy_nondecreasing": true,
+        "validation_error_rate_strictly_lower": true,
+        "all_operations_at_least_two_repeats": true
+      },
+      "accepted": true
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "available": true,
+      "criteria": {
+        "accuracy_nondecreasing": true,
+        "validation_error_rate_strictly_lower": true,
+        "all_operations_at_least_two_repeats": true
+      },
+      "accepted": true
+    }
+  ],
+  "trials": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat1",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e448-2a29-7491-b11d-a577b65cb3cc",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": false,
+          "calls_to_first_retrieval_success": null
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 4
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 5
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        }
+      },
+      "tool_calls": 8,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 75.20539669995196,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 89736,
+      "cached_input_tokens": 56576,
+      "uncached_input_tokens": 33160,
+      "output_tokens": 3598,
+      "reasoning_output_tokens_subset": 3126,
+      "source_hashes": {
+        "result.json": "d9f1d139a808235e5fafdddece25f13609def67e9eeb79a4eb94e0a8250a1c0a",
+        "events.jsonl": "346ca8b70bc1e89fb0b599c4a927469bd7fabd97122350cedd1423fb44a8784d",
+        "transcript.jsonl": "419c953bd67759b5d46e3c2c731198ba372859698dd33daf3527d8950dbfe67b",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat1",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e449-4e07-78a0-a891-31d74ec0218b",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 24
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 13
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 14
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        }
+      },
+      "tool_calls": 26,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 116.37984199996572,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 198458,
+      "cached_input_tokens": 141824,
+      "uncached_input_tokens": 56634,
+      "output_tokens": 5584,
+      "reasoning_output_tokens_subset": 4451,
+      "source_hashes": {
+        "result.json": "6983f768089c96b14ccd505eb84921379948f256ce85a27667283f4e34147a21",
+        "events.jsonl": "48e7b5441c49bd7c646ebfc582aee8e41f6e2c3ddfa3fb66381a36398c3885eb",
+        "transcript.jsonl": "97ae5a69938d87a14d26cc93edc7264db735d5870b9757e4942d7005f4b1f26e",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat2",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44b-c929-73c0-bbeb-366bfbad7263",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 12
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 13
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 20
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 16
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 17
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        }
+      },
+      "tool_calls": 22,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 171.1782176999841,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 145428,
+      "cached_input_tokens": 103168,
+      "uncached_input_tokens": 42260,
+      "output_tokens": 7356,
+      "reasoning_output_tokens_subset": 6333,
+      "source_hashes": {
+        "result.json": "f12920e3f0dc1d5de0b64eedfed0e6da5720ae78d501c26b1e9683308a1d4ae5",
+        "events.jsonl": "92418da96785720030b5ea4c5f63fa80cdc29e748e289f7f40db5e6db2b356e3",
+        "transcript.jsonl": "a4536010b7963e63ecee55664c82e39eee1250220a89d86352723e62543ec4dd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat2",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44b-c938-7091-b44a-8bd0e92a58fa",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 1
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 5
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 14,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 107.44621940003708,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 164382,
+      "cached_input_tokens": 120576,
+      "uncached_input_tokens": 43806,
+      "output_tokens": 4546,
+      "reasoning_output_tokens_subset": 3375,
+      "source_hashes": {
+        "result.json": "585431c4d43673fe8d6689668114c769f31449a9943b3688da7e8ed024a45f56",
+        "events.jsonl": "e56c2245f56cb831baeadba03cad0553cb867753131ba475324ec2dab9908d04",
+        "transcript.jsonl": "5b7f250df1b6f7f0d5c83f04d260966edf9cad758d52b3983489b8f92c371504",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "old",
+      "id": "gpt-6-luna-old-repeat3",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44d-6d74-7b20-8aa0-72c914e91f68",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 1
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 5
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        }
+      },
+      "tool_calls": 11,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 121.21151249995455,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 189697,
+      "cached_input_tokens": 132864,
+      "uncached_input_tokens": 56833,
+      "output_tokens": 4963,
+      "reasoning_output_tokens_subset": 4035,
+      "source_hashes": {
+        "result.json": "8f190af0f0da5006f74acff68ab109314d0e14f3e530402a2f9678c4cee62b82",
+        "events.jsonl": "651a4dd9a598cb1c3514e761c4fdacf1b241894e17e90f36632709225406db85",
+        "transcript.jsonl": "6117cfbb512477ab725787e79d9d1f1f1896da1dffe658cdff66de7d109577e5",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "fitted",
+      "id": "gpt-6-luna-fitted-repeat3",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44e-666a-7a42-a7b4-939a69808cb1",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": false,
+          "calls_to_first_retrieval_success": null
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 13
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 14
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        }
+      },
+      "tool_calls": 16,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 84.7724912998965,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 108091,
+      "cached_input_tokens": 67584,
+      "uncached_input_tokens": 40507,
+      "output_tokens": 3632,
+      "reasoning_output_tokens_subset": 2871,
+      "source_hashes": {
+        "result.json": "edcae3d5fddfc1b8baf94235a28ddbed5675ff821df73262b32ccfa72bb5fbfb",
+        "events.jsonl": "8dc4f66242056eeb3b1b7c3d2983fb5863adafbda8818d345a53e351b63536d3",
+        "transcript.jsonl": "3f9e04aeda2551dace68cb8f4c31eac0e7c3ba6a1593d93879a2b213b2e6ecbd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat1",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-483f-7d92-bb0d-4ef5ae7fcbc1",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 4
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 11,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 27.048769499990158,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 93880,
+      "cached_input_tokens": 59264,
+      "uncached_input_tokens": 34616,
+      "output_tokens": 925,
+      "reasoning_output_tokens_subset": 186,
+      "source_hashes": {
+        "result.json": "96d6d084fbb220ec1c43b4759971264cd4463d1876b101be017c200b640a5b0e",
+        "events.jsonl": "a5e6da4e9bffc016d56eb3eff5c84aec6eb57225ffd7497a1e05f05b581f9b14",
+        "transcript.jsonl": "3d8d6dd44fb970ebc2ef394f8fa6cfd919ff7679cfba368e366b41d087d4debd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 1,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat1",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-b151-7f51-8cfc-5a9d4b8cb556",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 12
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 18
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 14
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 18,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 53.034249800024554,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 104012,
+      "cached_input_tokens": 69888,
+      "uncached_input_tokens": 34124,
+      "output_tokens": 1122,
+      "reasoning_output_tokens_subset": 248,
+      "source_hashes": {
+        "result.json": "e537f535fae9744dfb8d35a6d1116aec4c53ef01a6138da1e8e6bc2fb908d741",
+        "events.jsonl": "f7855c3a42acb6f0e02ab8ec6c45f07cef645948b79551635f61bea31a585fb8",
+        "transcript.jsonl": "69c0fdd5c641155556fa275e4a34eb0317d02129a36fadbc6ccf6226736006a9",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat2",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e44f-b11f-7aa1-b5a9-b121532ad1a8",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 12
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 18
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 14
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 18,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 36.91589650011156,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 134842,
+      "cached_input_tokens": 108800,
+      "uncached_input_tokens": 26042,
+      "output_tokens": 1323,
+      "reasoning_output_tokens_subset": 245,
+      "source_hashes": {
+        "result.json": "9998d09154dd1816ca51428a19b74732d228cc79375ae84340fe890d18818561",
+        "events.jsonl": "5a86de903a4fbda35687a7110c801561566065342b794083c92778c97400285e",
+        "transcript.jsonl": "a39676b35b5e6fc36024b2df7b690f4ccee653034ceed729c68fc7b004b010b7",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 2,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat2",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-428f-7422-a86c-46d4cdeebe7a",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 4
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 10,
+      "validation_errors": 1,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 28.95737720001489,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 93874,
+      "cached_input_tokens": 59392,
+      "uncached_input_tokens": 34482,
+      "output_tokens": 970,
+      "reasoning_output_tokens_subset": 236,
+      "source_hashes": {
+        "result.json": "f20f59ff8146d5755b72782ae073073e03c78c6a59e688b338f6e93fedfc123c",
+        "events.jsonl": "14651e2aa7926c579d8085178dc0cf8005df261c95a8c01acedf23fbe248e475",
+        "transcript.jsonl": "322fc5e755df6a9ba40c86cff135924080db241b52da9f6d0d37489db34f7677",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "old",
+      "id": "gpt-6-sol-old-repeat3",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-832e-7891-a299-53cdd95009de",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 1
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 2
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 3
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 4
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 6
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 7
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 8
+        }
+      },
+      "tool_calls": 10,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 31.72263940004632,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 122647,
+      "cached_input_tokens": 84608,
+      "uncached_input_tokens": 38039,
+      "output_tokens": 997,
+      "reasoning_output_tokens_subset": 316,
+      "source_hashes": {
+        "result.json": "b475b3fb8830f35534cc887f05986f9a9e3a970a4ba741d159b9988c1850e9ba",
+        "events.jsonl": "62893828be2ac8dae3fe6380680e0570f7198e09a524353ce53fa9d2beac5fdb",
+        "transcript.jsonl": "e5ad4d9d4cb7b15bb2c5f21f7698a22ad1a4a75d87568ea3ec6f3ba69fa82a44",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "high",
+      "harness": "codex",
+      "repeat": 3,
+      "arm": "fitted",
+      "id": "gpt-6-sol-fitted-repeat3",
+      "complete": true,
+      "error": null,
+      "session_id": "01a0e450-b4ca-79b0-8727-61719a0413e1",
+      "tasks_passed": 8,
+      "tasks": {
+        "q1": {
+          "op": "near",
+          "expected": 4,
+          "actual": 4,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 9
+        },
+        "q2": {
+          "op": "changes",
+          "expected": 0,
+          "actual": 0,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 10
+        },
+        "q3": {
+          "op": "camera_path",
+          "expected": 316.684,
+          "actual": 316.684,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 11
+        },
+        "q4": {
+          "op": "find",
+          "expected": 36,
+          "actual": 36,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 12
+        },
+        "q5": {
+          "op": "entities",
+          "expected": 89,
+          "actual": 89,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 13
+        },
+        "q6": {
+          "op": "at",
+          "expected": "placed",
+          "actual": "placed",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 14
+        },
+        "q7": {
+          "op": "agenda",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 15
+        },
+        "q8": {
+          "op": "brief",
+          "expected": "Resume the north loop after checkpoint amber.",
+          "actual": "Resume the north loop after checkpoint amber.",
+          "passed": true,
+          "operation_used": true,
+          "calls_to_first_retrieval_success": 1
+        }
+      },
+      "tool_calls": 16,
+      "validation_errors": 0,
+      "runtime_tool_errors": 0,
+      "duration_seconds": 26.993850199971348,
+      "record_intact": true,
+      "event_log_complete": true,
+      "input_tokens": 102566,
+      "cached_input_tokens": 70016,
+      "uncached_input_tokens": 32550,
+      "output_tokens": 743,
+      "reasoning_output_tokens_subset": 177,
+      "source_hashes": {
+        "result.json": "eeb023f1031f9e9fe98ee9f91f64a0fc93806b54c8255e1749913ad28cf72907",
+        "events.jsonl": "4a104b0be91e010b698900dfcaac1dbc5f93ba8f0679ebf14a06a7006dbc6f80",
+        "transcript.jsonl": "483b353e7270e7145935c27479ede8e72e3ecc94071d06ee8f40ce7540dfd606",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "dollars": null,
+  "usage_note": "Each session contributes its last native cumulative usage once. Cached input is a subset of input; uncached=input-cached. Reasoning is a subset of output, never added to it. No billed dollars or enforceable dollar/model-turn cap.",
+  "review_sidecar": {
+    "path": "e2e/results/interface/e1-codex-live-v1/transcript-review.json",
+    "sha256": "26c49a00515d96f6146958c6d788fe7737f162f5a3df11b0265d8c222e7bd46e"
+  },
+  "plan_sha256": "074d076cffd45906dfb075c5e432c3292540cb48af09879130f8d42414e92ee4",
+  "fixture_sha256": "dae696c909d20058832f9d6ad484c8d652bae6c8f2bc6488bd1b4454c0e6a320",
+  "oracle_sha256": "a6c1bb63d4b9386ed77fbf173863063fc6325986394d975655468ff13b22943b"
+}

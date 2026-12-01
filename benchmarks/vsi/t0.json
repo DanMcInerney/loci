@@ -1,0 +1,188 @@
+{
+ "carried_at": 0.8,
+ "writer": "ideal",
+ "packages": [
+  "vsi-bridge-42446103",
+  "vsi-bridge-42897538",
+  "vsi-bridge-42899461",
+  "vsi-bridge-45662924",
+  "vsi-bridge-47204552",
+  "vsi-bridge-47333457",
+  "vsi-bridge-47333899",
+  "vsi-bridge-47334103",
+  "vsi-posed-42446103",
+  "vsi-posed-42897538",
+  "vsi-posed-42899461",
+  "vsi-posed-45662924",
+  "vsi-posed-47204552",
+  "vsi-posed-47333457",
+  "vsi-posed-47333899",
+  "vsi-posed-47334103"
+ ],
+ "rungs": {
+  "bridge": {
+   "obj_appearance_order": {
+    "n": 12,
+    "score": 0.833,
+    "unknown": 0.167,
+    "debiased_n": 12,
+    "debiased_score": 0.833,
+    "carried": true
+   },
+   "object_abs_distance": {
+    "n": 41,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 21,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "object_counting": {
+    "n": 14,
+    "score": 0.893,
+    "unknown": 0.0,
+    "debiased_n": 5,
+    "debiased_score": 0.88,
+    "carried": true
+   },
+   "object_rel_direction_easy": {
+    "n": 22,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 22,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "object_rel_direction_hard": {
+    "n": 26,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 11,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "object_rel_direction_medium": {
+    "n": 25,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 7,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "object_rel_distance": {
+    "n": 43,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 23,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "object_size_estimation": {
+    "n": 33,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 9,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "room_size_estimation": {
+    "n": 8,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 8,
+    "debiased_score": 0.0,
+    "carried": false
+   },
+   "route_planning": {
+    "n": 8,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 4,
+    "debiased_score": 0.0,
+    "carried": false
+   }
+  },
+  "posed": {
+   "obj_appearance_order": {
+    "n": 12,
+    "score": 0.833,
+    "unknown": 0.167,
+    "debiased_n": 12,
+    "debiased_score": 0.833,
+    "carried": true
+   },
+   "object_abs_distance": {
+    "n": 41,
+    "score": 0.427,
+    "unknown": 0.341,
+    "debiased_n": 21,
+    "debiased_score": 0.39,
+    "carried": false
+   },
+   "object_counting": {
+    "n": 14,
+    "score": 0.829,
+    "unknown": 0.0,
+    "debiased_n": 5,
+    "debiased_score": 0.7,
+    "carried": true
+   },
+   "object_rel_direction_easy": {
+    "n": 22,
+    "score": 0.455,
+    "unknown": 0.545,
+    "debiased_n": 22,
+    "debiased_score": 0.455,
+    "carried": false
+   },
+   "object_rel_direction_hard": {
+    "n": 26,
+    "score": 0.538,
+    "unknown": 0.462,
+    "debiased_n": 11,
+    "debiased_score": 0.545,
+    "carried": false
+   },
+   "object_rel_direction_medium": {
+    "n": 25,
+    "score": 0.52,
+    "unknown": 0.48,
+    "debiased_n": 7,
+    "debiased_score": 0.714,
+    "carried": false
+   },
+   "object_rel_distance": {
+    "n": 43,
+    "score": 0.256,
+    "unknown": 0.744,
+    "debiased_n": 23,
+    "debiased_score": 0.261,
+    "carried": false
+   },
+   "object_size_estimation": {
+    "n": 33,
+    "score": 0.539,
+    "unknown": 0.182,
+    "debiased_n": 9,
+    "debiased_score": 0.622,
+    "carried": false
+   },
+   "room_size_estimation": {
+    "n": 8,
+    "score": 0.688,
+    "unknown": 0.0,
+    "debiased_n": 8,
+    "debiased_score": 0.688,
+    "carried": false
+   },
+   "route_planning": {
+    "n": 8,
+    "score": 0.0,
+    "unknown": 1.0,
+    "debiased_n": 4,
+    "debiased_score": 0.0,
+    "carried": false
+   }
+  }
+ }
+}

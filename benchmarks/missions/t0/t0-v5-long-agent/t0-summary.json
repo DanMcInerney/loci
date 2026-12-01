@@ -1,0 +1,134 @@
+[
+ {
+  "scene": "car",
+  "family": "count",
+  "setting": "all",
+  "n": 24,
+  "score": 0.075,
+  "coverage": 0.042,
+  "confidently_wrong": 0.958,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "count",
+  "setting": "ideal",
+  "n": 24,
+  "score": 1.0,
+  "coverage": 1.0,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "ground_distance_now",
+  "setting": "all",
+  "n": 16,
+  "score": 0.156,
+  "coverage": 0.188,
+  "confidently_wrong": 0.188,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "ground_distance_now",
+  "setting": "ideal",
+  "n": 16,
+  "score": 0.925,
+  "coverage": 1.0,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "heading",
+  "setting": "all",
+  "n": 8,
+  "score": 0.25,
+  "coverage": null,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "heading",
+  "setting": "ideal",
+  "n": 8,
+  "score": 1.0,
+  "coverage": null,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "last_seen",
+  "setting": "all",
+  "n": 16,
+  "score": 0.125,
+  "coverage": 0.125,
+  "confidently_wrong": 0.375,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "last_seen",
+  "setting": "ideal",
+  "n": 16,
+  "score": 1.0,
+  "coverage": 1.0,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "looked_back",
+  "setting": "all",
+  "n": 16,
+  "score": 0.812,
+  "coverage": null,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "looked_back",
+  "setting": "ideal",
+  "n": 16,
+  "score": 0.875,
+  "coverage": null,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "speed",
+  "setting": "all",
+  "n": 24,
+  "score": 0.487,
+  "coverage": 0.842,
+  "confidently_wrong": 0.125,
+  "unknown": 0.208,
+  "no_query": 0
+ },
+ {
+  "scene": "car",
+  "family": "speed",
+  "setting": "ideal",
+  "n": 24,
+  "score": 0.933,
+  "coverage": 1.0,
+  "confidently_wrong": 0.0,
+  "unknown": 0.0,
+  "no_query": 0
+ }
+]

@@ -1,0 +1,4 @@
+# nothing attached and no loss: the whole context, the reference
+name = "context"
+loci = false
+loss = false

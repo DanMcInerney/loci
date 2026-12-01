@@ -1,0 +1,1526 @@
+{
+ "version": 1,
+ "seed": "vsi-subset-1",
+ "debiased_only": true,
+ "evidence": "e2e/bench/vsi/t0.json",
+ "carried": {
+  "floor": [
+   "obj_appearance_order",
+   "object_counting"
+  ],
+  "posed": [
+   "obj_appearance_order",
+   "object_counting"
+  ]
+ },
+ "constant_below": 0.4,
+ "constant_scores": {
+  "obj_appearance_order": 0.0,
+  "object_abs_distance": 0.191,
+  "object_counting": 0.385,
+  "object_rel_direction_easy": 0.325,
+  "object_rel_direction_hard": 0.0,
+  "object_rel_direction_medium": 0.0,
+  "object_rel_distance": 0.352,
+  "object_size_estimation": 0.291,
+  "room_size_estimation": 0.318,
+  "route_planning": 0.298
+ },
+ "floor_excluded_types": {
+  "object_abs_distance": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.43 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_size_estimation": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.54 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "room_size_estimation": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.69 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_distance": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.26 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_easy": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.46 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_medium": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.52 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "object_rel_direction_hard": "T0 oracle, ideal writer: 0.00 without a pose (unknown 100%), 0.54 with one; needs a shared frame, which a set of photos does not give; below 0.8",
+  "route_planning": "no loci query by design: the agent plans the route from what loci remembers (VISION \u00a72)"
+ },
+ "kind": "wide",
+ "min_core": 3,
+ "videos": 49,
+ "questions": 460,
+ "core_questions": 460,
+ "by_split": {
+  "dev": {
+   "videos": 36,
+   "questions": 311
+  },
+  "held-out": {
+   "videos": 13,
+   "questions": 149
+  }
+ },
+ "by_type": {
+  "core": {
+   "obj_appearance_order": 315,
+   "object_counting": 145
+  }
+ },
+ "by_dataset": {
+  "arkitscenes": 6,
+  "scannet": 225,
+  "scannetpp": 229
+ },
+ "tasks": [
+  {
+   "id": "vsi-floor-d755b3d9d8",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "d755b3d9d8",
+   "question_ids": [
+    2630,
+    2631,
+    2632,
+    2633,
+    2841,
+    2842,
+    2843,
+    2844,
+    2845,
+    2846,
+    2847,
+    2848,
+    2849,
+    2850,
+    2851,
+    2852,
+    2853,
+    2854,
+    2855,
+    2856,
+    2857,
+    2858,
+    2860,
+    2861,
+    2862,
+    2863,
+    2865,
+    2866,
+    2867,
+    2870
+   ],
+   "core": [
+    2630,
+    2631,
+    2632,
+    2633,
+    2841,
+    2842,
+    2843,
+    2844,
+    2845,
+    2846,
+    2847,
+    2848,
+    2849,
+    2850,
+    2851,
+    2852,
+    2853,
+    2854,
+    2855,
+    2856,
+    2857,
+    2858,
+    2860,
+    2861,
+    2862,
+    2863,
+    2865,
+    2866,
+    2867,
+    2870
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0645_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0645_00",
+   "question_ids": [
+    3938,
+    3939,
+    3940,
+    3941,
+    3942,
+    3943,
+    3944,
+    3945,
+    3946,
+    3948,
+    3949,
+    3950,
+    3952,
+    3953,
+    3955,
+    3956,
+    3958,
+    3959,
+    3961,
+    3962,
+    3963,
+    3964,
+    4428,
+    4429,
+    4430,
+    4431,
+    4433
+   ],
+   "core": [
+    3938,
+    3939,
+    3940,
+    3941,
+    3942,
+    3943,
+    3944,
+    3945,
+    3946,
+    3948,
+    3949,
+    3950,
+    3952,
+    3953,
+    3955,
+    3956,
+    3958,
+    3959,
+    3961,
+    3962,
+    3963,
+    3964,
+    4428,
+    4429,
+    4430,
+    4431,
+    4433
+   ]
+  },
+  {
+   "id": "vsi-floor-27dd4da69e",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "27dd4da69e",
+   "question_ids": [
+    2655,
+    2657,
+    2917,
+    2918,
+    2919,
+    2920,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2931,
+    2932,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2945,
+    2946
+   ],
+   "core": [
+    2655,
+    2657,
+    2917,
+    2918,
+    2919,
+    2920,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2931,
+    2932,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2945,
+    2946
+   ]
+  },
+  {
+   "id": "vsi-floor-3db0a1c8f3",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "3db0a1c8f3",
+   "question_ids": [
+    2604,
+    2605,
+    2608,
+    2781,
+    2785,
+    2786,
+    2788,
+    2790,
+    2791,
+    2792,
+    2793,
+    2794,
+    2795,
+    2797,
+    2799,
+    2800,
+    2801,
+    2803,
+    2804,
+    2805,
+    2806,
+    2808
+   ],
+   "core": [
+    2604,
+    2605,
+    2608,
+    2781,
+    2785,
+    2786,
+    2788,
+    2790,
+    2791,
+    2792,
+    2793,
+    2794,
+    2795,
+    2797,
+    2799,
+    2800,
+    2801,
+    2803,
+    2804,
+    2805,
+    2806,
+    2808
+   ]
+  },
+  {
+   "id": "vsi-floor-09c1414f1b",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "09c1414f1b",
+   "question_ids": [
+    2636,
+    2637,
+    2639,
+    2640,
+    2871,
+    2872,
+    2873,
+    2874,
+    2875,
+    2878,
+    2881,
+    2882,
+    2884,
+    2886,
+    2887,
+    2888,
+    2890,
+    2891,
+    2894,
+    2900
+   ],
+   "core": [
+    2636,
+    2637,
+    2639,
+    2640,
+    2871,
+    2872,
+    2873,
+    2874,
+    2875,
+    2878,
+    2881,
+    2882,
+    2884,
+    2886,
+    2887,
+    2888,
+    2890,
+    2891,
+    2894,
+    2900
+   ]
+  },
+  {
+   "id": "vsi-floor-578511c8a9",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "578511c8a9",
+   "question_ids": [
+    2619,
+    2620,
+    2621,
+    2622,
+    2623,
+    2624,
+    2625,
+    2626,
+    2811,
+    2813,
+    2814,
+    2818,
+    2821,
+    2824,
+    2828,
+    2829,
+    2836,
+    2839
+   ],
+   "core": [
+    2619,
+    2620,
+    2621,
+    2622,
+    2623,
+    2624,
+    2625,
+    2626,
+    2811,
+    2813,
+    2814,
+    2818,
+    2821,
+    2824,
+    2828,
+    2829,
+    2836,
+    2839
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0207_02",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0207_02",
+   "question_ids": [
+    4190,
+    4192,
+    4193,
+    4196,
+    4197,
+    4198,
+    4199,
+    4200,
+    4202,
+    4206,
+    4208,
+    4210,
+    4211,
+    4213,
+    4215,
+    4582
+   ],
+   "core": [
+    4190,
+    4192,
+    4193,
+    4196,
+    4197,
+    4198,
+    4199,
+    4200,
+    4202,
+    4206,
+    4208,
+    4210,
+    4211,
+    4213,
+    4215,
+    4582
+   ]
+  },
+  {
+   "id": "vsi-floor-5942004064",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "5942004064",
+   "question_ids": [
+    2586,
+    2587,
+    2589,
+    2716,
+    2717,
+    2719,
+    2720,
+    2723,
+    2728,
+    2729,
+    2731,
+    2733,
+    2735,
+    2736,
+    2741,
+    2743
+   ],
+   "core": [
+    2586,
+    2587,
+    2589,
+    2716,
+    2717,
+    2719,
+    2720,
+    2723,
+    2728,
+    2729,
+    2731,
+    2733,
+    2735,
+    2736,
+    2741,
+    2743
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0695_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0695_00",
+   "question_ids": [
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4016,
+    4019,
+    4020
+   ],
+   "core": [
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4016,
+    4019,
+    4020
+   ]
+  },
+  {
+   "id": "vsi-floor-5f99900f09",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "5f99900f09",
+   "question_ids": [
+    2642,
+    2643,
+    2645,
+    2646,
+    2647,
+    2901,
+    2903,
+    2904,
+    2909,
+    2910,
+    2911,
+    2912,
+    2914,
+    2915,
+    2916
+   ],
+   "core": [
+    2642,
+    2643,
+    2645,
+    2646,
+    2647,
+    2901,
+    2903,
+    2904,
+    2909,
+    2910,
+    2911,
+    2912,
+    2914,
+    2915,
+    2916
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0231_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0231_00",
+   "question_ids": [
+    4223,
+    4224,
+    4226,
+    4227,
+    4228,
+    4230,
+    4232,
+    4233,
+    4236,
+    4237,
+    4238,
+    4601,
+    4602,
+    4603
+   ],
+   "core": [
+    4223,
+    4224,
+    4226,
+    4227,
+    4228,
+    4230,
+    4232,
+    4233,
+    4236,
+    4237,
+    4238,
+    4601,
+    4602,
+    4603
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0353_00",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0353_00",
+   "question_ids": [
+    3849,
+    3851,
+    3856,
+    3857,
+    3858,
+    3863,
+    3864,
+    3866,
+    3867,
+    3868,
+    3870,
+    3875,
+    3876,
+    4397
+   ],
+   "core": [
+    3849,
+    3851,
+    3856,
+    3857,
+    3858,
+    3863,
+    3864,
+    3866,
+    3867,
+    3868,
+    3870,
+    3875,
+    3876,
+    4397
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0580_01",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0580_01",
+   "question_ids": [
+    4051,
+    4053,
+    4057,
+    4059,
+    4061,
+    4065,
+    4066,
+    4069,
+    4070,
+    4071,
+    4074,
+    4075,
+    4077,
+    4079
+   ],
+   "core": [
+    4051,
+    4053,
+    4057,
+    4059,
+    4061,
+    4065,
+    4066,
+    4069,
+    4070,
+    4071,
+    4074,
+    4075,
+    4077,
+    4079
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0426_00",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0426_00",
+   "question_ids": [
+    3890,
+    3893,
+    3897,
+    3898,
+    3899,
+    3901,
+    3902,
+    3904,
+    3905,
+    3906,
+    3907,
+    4411,
+    4412
+   ],
+   "core": [
+    3890,
+    3893,
+    3897,
+    3898,
+    3899,
+    3901,
+    3902,
+    3904,
+    3905,
+    3906,
+    3907,
+    4411,
+    4412
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0593_00",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0593_00",
+   "question_ids": [
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121
+   ],
+   "core": [
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0697_01",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0697_01",
+   "question_ids": [
+    4022,
+    4023,
+    4024,
+    4027,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4476,
+    4477
+   ],
+   "core": [
+    4022,
+    4023,
+    4024,
+    4027,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4476,
+    4477
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0608_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0608_00",
+   "question_ids": [
+    4123,
+    4126,
+    4128,
+    4138,
+    4140,
+    4142,
+    4144,
+    4146,
+    4147,
+    4150,
+    4541
+   ],
+   "core": [
+    4123,
+    4126,
+    4128,
+    4138,
+    4140,
+    4142,
+    4144,
+    4146,
+    4147,
+    4150,
+    4541
+   ]
+  },
+  {
+   "id": "vsi-floor-0d2ee665be",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "0d2ee665be",
+   "question_ids": [
+    2603,
+    2769,
+    2770,
+    2772,
+    2773,
+    2774,
+    2776,
+    2777,
+    2778,
+    2779,
+    2780
+   ],
+   "core": [
+    2603,
+    2769,
+    2770,
+    2772,
+    2773,
+    2774,
+    2776,
+    2777,
+    2778,
+    2779,
+    2780
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0591_01",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0591_01",
+   "question_ids": [
+    4086,
+    4090,
+    4091,
+    4094,
+    4097,
+    4104,
+    4108,
+    4531,
+    4532
+   ],
+   "core": [
+    4086,
+    4090,
+    4091,
+    4094,
+    4097,
+    4104,
+    4108,
+    4531,
+    4532
+   ]
+  },
+  {
+   "id": "vsi-floor-25f3b7a318",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "25f3b7a318",
+   "question_ids": [
+    2592,
+    2745,
+    2749,
+    2751,
+    2755,
+    2762,
+    2764,
+    2766,
+    2768
+   ],
+   "core": [
+    2592,
+    2745,
+    2749,
+    2751,
+    2755,
+    2762,
+    2764,
+    2766,
+    2768
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0699_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0699_00",
+   "question_ids": [
+    4037,
+    4038,
+    4039,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045
+   ],
+   "core": [
+    4037,
+    4038,
+    4039,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0164_02",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0164_02",
+   "question_ids": [
+    4179,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187
+   ],
+   "core": [
+    4179,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187
+   ]
+  },
+  {
+   "id": "vsi-floor-ac48a9b736",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "ac48a9b736",
+   "question_ids": [
+    2609,
+    2610,
+    2611,
+    2612,
+    2613,
+    2614,
+    2615
+   ],
+   "core": [
+    2609,
+    2610,
+    2611,
+    2612,
+    2613,
+    2614,
+    2615
+   ]
+  },
+  {
+   "id": "vsi-floor-acd95847c5",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "acd95847c5",
+   "question_ids": [
+    2503,
+    2504,
+    2505,
+    2507,
+    2510,
+    2511,
+    2512
+   ],
+   "core": [
+    2503,
+    2504,
+    2505,
+    2507,
+    2510,
+    2511,
+    2512
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0648_00",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0648_00",
+   "question_ids": [
+    3968,
+    3969,
+    3970,
+    3971,
+    3972,
+    4440,
+    4441
+   ],
+   "core": [
+    3968,
+    3969,
+    3970,
+    3971,
+    3972,
+    4440,
+    4441
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0643_00",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannet",
+   "scene": "scene0643_00",
+   "question_ids": [
+    3911,
+    3913,
+    3920,
+    3921,
+    3926,
+    4421,
+    4424
+   ],
+   "core": [
+    3911,
+    3913,
+    3920,
+    3921,
+    3926,
+    4421,
+    4424
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0050_01",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0050_01",
+   "question_ids": [
+    4171,
+    4172,
+    4173,
+    4177,
+    4178,
+    4556
+   ],
+   "core": [
+    4171,
+    4172,
+    4173,
+    4177,
+    4178,
+    4556
+   ]
+  },
+  {
+   "id": "vsi-floor-1ada7a0617",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "1ada7a0617",
+   "question_ids": [
+    2519,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525
+   ],
+   "core": [
+    2519,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0222_01",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0222_01",
+   "question_ids": [
+    4219,
+    4220,
+    4221,
+    4596,
+    4597,
+    4599
+   ],
+   "core": [
+    4219,
+    4220,
+    4221,
+    4596,
+    4597,
+    4599
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0030_02",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0030_02",
+   "question_ids": [
+    4153,
+    4155,
+    4548,
+    4549,
+    4550,
+    4551
+   ],
+   "core": [
+    4153,
+    4155,
+    4548,
+    4549,
+    4550,
+    4551
+   ]
+  },
+  {
+   "id": "vsi-floor-f3d64c30f8",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "f3d64c30f8",
+   "question_ids": [
+    2595,
+    2596,
+    2597,
+    2600,
+    2601
+   ],
+   "core": [
+    2595,
+    2596,
+    2597,
+    2600,
+    2601
+   ]
+  },
+  {
+   "id": "vsi-floor-5eb31827b7",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "5eb31827b7",
+   "question_ids": [
+    2526,
+    2528,
+    2529,
+    2530,
+    2531
+   ],
+   "core": [
+    2526,
+    2528,
+    2529,
+    2530,
+    2531
+   ]
+  },
+  {
+   "id": "vsi-floor-bde1e479ad",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "bde1e479ad",
+   "question_ids": [
+    2556,
+    2557,
+    2558,
+    2560,
+    2562
+   ],
+   "core": [
+    2556,
+    2557,
+    2558,
+    2560,
+    2562
+   ]
+  },
+  {
+   "id": "vsi-floor-9071e139d9",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "9071e139d9",
+   "question_ids": [
+    2648,
+    2649,
+    2650,
+    2651
+   ],
+   "core": [
+    2648,
+    2649,
+    2650,
+    2651
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0565_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0565_00",
+   "question_ids": [
+    4514,
+    4515,
+    4516,
+    4517
+   ],
+   "core": [
+    4514,
+    4515,
+    4516,
+    4517
+   ]
+  },
+  {
+   "id": "vsi-floor-38d58a7a31",
+   "rung": "floor",
+   "split": "held-out",
+   "dataset": "scannetpp",
+   "scene": "38d58a7a31",
+   "question_ids": [
+    2563,
+    2565,
+    2567,
+    2568
+   ],
+   "core": [
+    2563,
+    2565,
+    2567,
+    2568
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0653_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0653_00",
+   "question_ids": [
+    3989,
+    4446,
+    4448,
+    4452
+   ],
+   "core": [
+    3989,
+    4446,
+    4448,
+    4452
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0568_02",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0568_02",
+   "question_ids": [
+    4046,
+    4048,
+    4049,
+    4520
+   ],
+   "core": [
+    4046,
+    4048,
+    4049,
+    4520
+   ]
+  },
+  {
+   "id": "vsi-floor-c50d2d1d42",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "c50d2d1d42",
+   "question_ids": [
+    2492,
+    2493,
+    2494,
+    2497
+   ],
+   "core": [
+    2492,
+    2493,
+    2494,
+    2497
+   ]
+  },
+  {
+   "id": "vsi-floor-fb5a96b1a2",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "fb5a96b1a2",
+   "question_ids": [
+    2514,
+    2515,
+    2517
+   ],
+   "core": [
+    2514,
+    2515,
+    2517
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0663_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0663_00",
+   "question_ids": [
+    4454,
+    4456,
+    4457
+   ],
+   "core": [
+    4454,
+    4456,
+    4457
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0246_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0246_00",
+   "question_ids": [
+    4606,
+    4607,
+    4608
+   ],
+   "core": [
+    4606,
+    4607,
+    4608
+   ]
+  },
+  {
+   "id": "vsi-floor-cc5237fd77",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "cc5237fd77",
+   "question_ids": [
+    2498,
+    2501,
+    2502
+   ],
+   "core": [
+    2498,
+    2501,
+    2502
+   ]
+  },
+  {
+   "id": "vsi-floor-7b6477cb95",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "7b6477cb95",
+   "question_ids": [
+    2483,
+    2485,
+    2487
+   ],
+   "core": [
+    2483,
+    2485,
+    2487
+   ]
+  },
+  {
+   "id": "vsi-floor-47331644",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "47331644",
+   "question_ids": [
+    112,
+    113,
+    114
+   ],
+   "core": [
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "id": "vsi-floor-42897629",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "arkitscenes",
+   "scene": "42897629",
+   "question_ids": [
+    37,
+    38,
+    40
+   ],
+   "core": [
+    37,
+    38,
+    40
+   ]
+  },
+  {
+   "id": "vsi-floor-3e8bba0176",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "3e8bba0176",
+   "question_ids": [
+    2532,
+    2535,
+    2538
+   ],
+   "core": [
+    2532,
+    2535,
+    2538
+   ]
+  },
+  {
+   "id": "vsi-floor-21d970d8de",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannetpp",
+   "scene": "21d970d8de",
+   "question_ids": [
+    2544,
+    2545,
+    2546
+   ],
+   "core": [
+    2544,
+    2545,
+    2546
+   ]
+  },
+  {
+   "id": "vsi-floor-scene0251_00",
+   "rung": "floor",
+   "split": "dev",
+   "dataset": "scannet",
+   "scene": "scene0251_00",
+   "question_ids": [
+    4387,
+    4388,
+    4389
+   ],
+   "core": [
+    4387,
+    4388,
+    4389
+   ]
+  }
+ ]
+}

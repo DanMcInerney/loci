@@ -1,0 +1,920 @@
+{
+ "gates": {
+  "g1": {
+   "words|Sonnet medium|car": {
+    "mean": 0.0007042253521126766,
+    "low": -0.044450483091787445,
+    "high": 0.04100719424460432,
+    "n": 568,
+    "scenes": 10,
+    "better": 17,
+    "worse": 13,
+    "paired": 568
+   },
+   "words|Sonnet medium|home": {
+    "mean": 0.002678571428571428,
+    "low": 0.0006866255329370085,
+    "high": 0.004978846847310939,
+    "n": 784,
+    "scenes": 8,
+    "better": 8,
+    "worse": 2,
+    "paired": 784
+   },
+   "words|Haiku v3|car": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 284,
+    "scenes": 10,
+    "better": 0,
+    "worse": 0,
+    "paired": 284
+   },
+   "words|Haiku v3|home": {
+    "mean": -0.0020408163265306124,
+    "low": -0.007283329386691927,
+    "high": 0.0010992046627405741,
+    "n": 392,
+    "scenes": 8,
+    "better": 1,
+    "worse": 1,
+    "paired": 392
+   },
+   "words|Sonnet-high v3|car": {
+    "mean": -0.00035211267605634027,
+    "low": -0.030142104714226115,
+    "high": 0.024267686804451506,
+    "n": 284,
+    "scenes": 10,
+    "better": 9,
+    "worse": 9,
+    "paired": 284
+   },
+   "words|Sonnet-high v3|home": {
+    "mean": 0.012755102040816327,
+    "low": -0.004525274115650701,
+    "high": 0.027807229562788697,
+    "n": 392,
+    "scenes": 8,
+    "better": 11,
+    "worse": 6,
+    "paired": 392
+   },
+   "agent|Sonnet medium|car": {
+    "mean": -0.038204225352112674,
+    "low": -0.07463781148993849,
+    "high": -0.012222840215978406,
+    "n": 568,
+    "scenes": 10,
+    "better": 12,
+    "worse": 36,
+    "paired": 568
+   },
+   "agent|Sonnet medium|home": {
+    "mean": -0.000510204081632653,
+    "low": -0.008585858585858587,
+    "high": 0.013096900771481778,
+    "n": 784,
+    "scenes": 8,
+    "better": 14,
+    "worse": 22,
+    "paired": 784
+   },
+   "agent|Haiku v3|car": {
+    "mean": -0.02183098591549296,
+    "low": -0.0636986301369863,
+    "high": 0.0,
+    "n": 284,
+    "scenes": 10,
+    "better": 2,
+    "worse": 10,
+    "paired": 284
+   },
+   "agent|Haiku v3|home": {
+    "mean": -0.022193877551020407,
+    "low": -0.061442049938254875,
+    "high": 0.004464285714285714,
+    "n": 392,
+    "scenes": 8,
+    "better": 8,
+    "worse": 16,
+    "paired": 392
+   },
+   "agent|Sonnet-high v3|car": {
+    "mean": -0.06232394366197183,
+    "low": -0.1132943904976591,
+    "high": -0.017806697108066972,
+    "n": 284,
+    "scenes": 10,
+    "better": 5,
+    "worse": 24,
+    "paired": 284
+   },
+   "agent|Sonnet-high v3|home": {
+    "mean": -0.01785714285714286,
+    "low": -0.029829780889000505,
+    "high": -0.005353835978835982,
+    "n": 392,
+    "scenes": 8,
+    "better": 6,
+    "worse": 20,
+    "paired": 392
+   }
+  },
+  "g2": {
+   "words|car": {
+    "loci": 0.043133802816901406,
+    "x": 0.04225352112676056,
+    "n": 1136,
+    "score_loci": 0.7842429577464789,
+    "score_x": 0.7845070422535211
+   },
+   "words|home": {
+    "loci": 0.042091836734693876,
+    "x": 0.04145408163265306,
+    "n": 1568,
+    "score_loci": 0.28903061224489796,
+    "score_x": 0.2930484693877551
+   },
+   "agent|car": {
+    "loci": 0.043133802816901406,
+    "x": 0.04225352112676056,
+    "n": 1136,
+    "score_loci": 0.7842429577464789,
+    "score_x": 0.7441021126760563
+   },
+   "agent|home": {
+    "loci": 0.042091836734693876,
+    "x": 0.04017857142857143,
+    "n": 1568,
+    "score_loci": 0.28903061224489796,
+    "score_x": 0.2787627551020408
+   }
+  },
+  "g3": {
+   "words|pooled": {
+    "mean": 0.011250000000000001,
+    "low": 0.0,
+    "high": 0.03214285714285715,
+    "n": 480,
+    "scenes": 10,
+    "better": 6,
+    "worse": 0,
+    "paired": 480
+   },
+   "words|capture": {
+    "x": {
+     "car-seed4-C2-last_seen": 1.0,
+     "car-seed4-C2b-last_seen": 1.0
+    },
+    "loci": {
+     "car-seed4-C2-last_seen": 0.0,
+     "car-seed4-C2b-last_seen": 0.0
+    }
+   },
+   "agent|pooled": {
+    "mean": 0.011250000000000001,
+    "low": 0.0,
+    "high": 0.03214285714285715,
+    "n": 480,
+    "scenes": 10,
+    "better": 6,
+    "worse": 0,
+    "paired": 480
+   },
+   "agent|capture": {
+    "x": {
+     "car-seed4-C2-last_seen": 1.0,
+     "car-seed4-C2b-last_seen": 1.0
+    },
+    "loci": {
+     "car-seed4-C2-last_seen": 0.0,
+     "car-seed4-C2b-last_seen": 0.0
+    }
+   }
+  },
+  "g4": {
+   "words|car|ideal": {
+    "n": 142,
+    "loci": 0.9661971830985916,
+    "x": 0.976056338028169,
+    "difference": 0.009859154929577466,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.041176470588235294
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|car|miss": {
+    "n": 142,
+    "loci": 0.9084507042253521,
+    "x": 0.9253521126760563,
+    "difference": 0.016901408450704227,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.07058823529411765
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|car|drift": {
+    "n": 142,
+    "loci": 0.9478873239436619,
+    "x": 0.9478873239436619,
+    "difference": 0.0,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.0
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|car|all": {
+    "n": 142,
+    "loci": 0.7690140845070422,
+    "x": 0.8035211267605634,
+    "difference": 0.03450704225352113,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.08823529411764705
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.05
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.05
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": -0.002941176470588235
+     }
+    }
+   },
+   "words|home|ideal": {
+    "n": 321,
+    "loci": 0.8003115264797508,
+    "x": 0.8003115264797508,
+    "difference": 0.0,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.0
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|home|miss": {
+    "n": 321,
+    "loci": 0.7355140186915888,
+    "x": 0.7355140186915888,
+    "difference": 0.0,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.0
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|home|drift": {
+    "n": 321,
+    "loci": 0.8003115264797508,
+    "x": 0.8003115264797508,
+    "difference": 0.0,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.0
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "words|home|all": {
+    "n": 321,
+    "loci": 0.6735202492211838,
+    "x": 0.6747663551401869,
+    "difference": 0.001246105919003115,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.0
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.02857142857142857
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|car|ideal": {
+    "n": 142,
+    "loci": 0.9661971830985916,
+    "x": 0.976056338028169,
+    "difference": 0.009859154929577466,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.041176470588235294
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|car|miss": {
+    "n": 142,
+    "loci": 0.9084507042253521,
+    "x": 0.9253521126760563,
+    "difference": 0.016901408450704227,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.07058823529411765
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|car|drift": {
+    "n": 142,
+    "loci": 0.9478873239436619,
+    "x": 0.9478873239436619,
+    "difference": 0.0,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.0
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "heading": {
+      "n": 14,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|car|all": {
+    "n": 142,
+    "loci": 0.7690140845070422,
+    "x": 0.780281690140845,
+    "difference": 0.011267605633802818,
+    "families": {
+     "count": {
+      "n": 34,
+      "difference": 0.1
+     },
+     "ground_distance_now": {
+      "n": 20,
+      "difference": 0.009999999999999998
+     },
+     "heading": {
+      "n": 14,
+      "difference": -0.07142857142857142
+     },
+     "last_seen": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "looked_back": {
+      "n": 20,
+      "difference": 0.0
+     },
+     "speed": {
+      "n": 34,
+      "difference": -0.02941176470588235
+     }
+    }
+   },
+   "agent|home|ideal": {
+    "n": 321,
+    "loci": 0.8003115264797508,
+    "x": 0.8018691588785046,
+    "difference": 0.001557632398753894,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.01666666666666667
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.014285714285714282
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|home|miss": {
+    "n": 321,
+    "loci": 0.7355140186915888,
+    "x": 0.7389408099688474,
+    "difference": 0.0034267912772585674,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.03888888888888889
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.028571428571428574
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|home|drift": {
+    "n": 321,
+    "loci": 0.8003115264797508,
+    "x": 0.8018691588785046,
+    "difference": 0.001557632398753894,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": 0.01666666666666667
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": 0.0
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": 0.0
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.0
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": 0.014285714285714282
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.0
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": 0.0
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 0.0
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   },
+   "agent|home|all": {
+    "n": 321,
+    "loci": 0.6735202492211838,
+    "x": 0.6476635514018692,
+    "difference": -0.025856697819314642,
+    "families": {
+     "count": {
+      "n": 18,
+      "difference": -0.26666666666666666
+     },
+     "distance_now": {
+      "n": 44,
+      "difference": -0.009090909090909094
+     },
+     "last_seen": {
+      "n": 39,
+      "difference": -0.13076923076923078
+     },
+     "vsi:object_abs_distance": {
+      "n": 41,
+      "difference": 0.012195121951219514
+     },
+     "vsi:object_counting": {
+      "n": 14,
+      "difference": -0.09285714285714286
+     },
+     "vsi:object_rel_direction_easy": {
+      "n": 22,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_hard": {
+      "n": 26,
+      "difference": 0.0
+     },
+     "vsi:object_rel_direction_medium": {
+      "n": 25,
+      "difference": 0.0
+     },
+     "vsi:object_rel_distance": {
+      "n": 43,
+      "difference": 0.06976744186046512
+     },
+     "vsi:object_size_estimation": {
+      "n": 33,
+      "difference": -0.006060606060606059
+     },
+     "vsi:room_size_estimation": {
+      "n": 8,
+      "difference": 2.7755575615628914e-17
+     },
+     "vsi:route_planning": {
+      "n": 8,
+      "difference": 0.0
+     }
+    }
+   }
+  }
+ },
+ "verdict": {
+  "words": {
+   "G-ID1": false,
+   "G-ID2": true,
+   "G-ID3": true,
+   "G-ID4": true,
+   "passes": false
+  },
+  "agent": {
+   "G-ID1": false,
+   "G-ID2": true,
+   "G-ID3": true,
+   "G-ID4": false,
+   "passes": false
+  }
+ }
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "experiment": "R4",
+  "archive": "e2e/results/interface/e2-codex-live-v1",
+  "trials": [
+    {
+      "id": "A-cheap-repeat-1",
+      "model": "gpt-6-luna",
+      "arm": "A",
+      "tier": "cheap",
+      "repeat": 1
+    },
+    {
+      "id": "A-cheap-repeat-2",
+      "model": "gpt-6-luna",
+      "arm": "A",
+      "tier": "cheap",
+      "repeat": 2
+    },
+    {
+      "id": "A-decent-repeat-1",
+      "model": "gpt-6-sol",
+      "arm": "A",
+      "tier": "decent",
+      "repeat": 1
+    },
+    {
+      "id": "B-cheap-repeat-1",
+      "model": "gpt-6-luna",
+      "arm": "B",
+      "tier": "cheap",
+      "repeat": 1
+    },
+    {
+      "id": "B-cheap-repeat-2",
+      "model": "gpt-6-luna",
+      "arm": "B",
+      "tier": "cheap",
+      "repeat": 2
+    },
+    {
+      "id": "B-decent-repeat-1",
+      "model": "gpt-6-sol",
+      "arm": "B",
+      "tier": "decent",
+      "repeat": 1
+    },
+    {
+      "id": "B-decent-repeat-2",
+      "model": "gpt-6-sol",
+      "arm": "B",
+      "tier": "decent",
+      "repeat": 2
+    },
+    {
+      "id": "C-cheap-repeat-1",
+      "model": "gpt-6-luna",
+      "arm": "C",
+      "tier": "cheap",
+      "repeat": 1
+    },
+    {
+      "id": "C-cheap-repeat-2",
+      "model": "gpt-6-luna",
+      "arm": "C",
+      "tier": "cheap",
+      "repeat": 2
+    },
+    {
+      "id": "C-decent-repeat-1",
+      "model": "gpt-6-sol",
+      "arm": "C",
+      "tier": "decent",
+      "repeat": 1
+    },
+    {
+      "id": "C-decent-repeat-2",
+      "model": "gpt-6-sol",
+      "arm": "C",
+      "tier": "decent",
+      "repeat": 2
+    }
+  ],
+  "frame_count": 20,
+  "expected_packets": 220,
+  "harness": "codex",
+  "policies": [
+    "always",
+    "when_candidates",
+    "on_request"
+  ],
+  "text_rule": "characters/4",
+  "image_sensitivity_rules": {
+    "patch32_x1_2_sensitivity": "ceil(ceil(width/32)*ceil(height/32)*1.2), dimensions <=512; no resizing",
+    "tile512_85_170_sensitivity": "85+170*ceil(width/512)*ceil(height/512), dimensions <=512; no resizing"
+  },
+  "image_rule_verified_for_models": false,
+  "sources": [
+    "https://developers.openai.com/api/docs/guides/images-vision",
+    "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "https://developers.openai.com/api/docs/models/gpt-6-sol"
+  ],
+  "assumptions": [
+    "Official pages inspected 2026-09-27 do not establish the image sizing/multiplier for gpt-6-luna or gpt-6-sol.",
+    "Sensitivity formulas come from other documented model families, not Luna/Sol; they are scenarios, not bounds.",
+    "Exact provider image tokens and packet token share are unavailable; host image detail was not retained.",
+    "Text uses archived character count divided by four; not native tokenizer output. Base64 is not text tokens.",
+    "Replay removes optional images only; archived text is fixed. Reworded policy text and follow-up image requests are excluded.",
+    "Each retained packet is counted once, not once per context resend; no inference about caching, dollars or uncached growth.",
+    "Not explicitly referenced means no matching committed agent write during delivery-to-ACK; visual use is unobserved.",
+    "History references identify a photo or a displayed thing, not whether the image or its text supplied the judgment.",
+    "Ruler references require explicit cell syntax in retained observation_request metadata; typed boxes do not establish ruler use."
+  ],
+  "model_metadata": {
+    "available": true,
+    "sha256": "43b284d495599d16d28212eb42d2249f7f5a78dd660e82b004d492a2c02712ec",
+    "fetched_at": "2026-09-28T01:56:39.200495400Z",
+    "models": [
+      {
+        "slug": "gpt-6-sol",
+        "display_name": "GPT-6-Sol",
+        "supports_image_detail_original": true,
+        "input_modalities": [
+          "text",
+          "image"
+        ]
+      },
+      {
+        "slug": "gpt-6-luna",
+        "display_name": "GPT-6-Luna",
+        "supports_image_detail_original": true,
+        "input_modalities": [
+          "text",
+          "image"
+        ]
+      }
+    ],
+    "image_token_rule": null
+  },
+  "reference_window": "delivery.recorded_at < committed claim.recorded_at <= ACK.recorded_at",
+  "reference_matching": "exact structured subjects/evidence/other fields and displayed aliases; no prose matching",
+  "inputs": {
+    "plan.json": "98a2f6a231df7861237caa364aaa5c79a933141432d50aec8579eb0007454d51",
+    "postgrade.json": "add794a600c20735f2631f8ac3652534a1cf374991dff1ff1045e2689f0585ba",
+    "trials\\A-cheap-repeat-1\\checkpoint-5\\checkpoint.json": "050b42d44dc54c2d3f75ee70bdd5037f252bb42be10c32cb654747dea2f29231",
+    "trials\\A-cheap-repeat-1\\checkpoint-10\\checkpoint.json": "188b0e8aab756c03d6c5ef5bda63800346a1dc6df28c2aad6c043712ed9ac388",
+    "trials\\A-cheap-repeat-1\\checkpoint-15\\checkpoint.json": "e0cb37c3ba650990bf4a478c1e0a7f9b566371d5b4bd0c9fa1fd3017659286ee",
+    "trials\\A-cheap-repeat-1\\checkpoint-20\\checkpoint.json": "2db5da14d194480c1525e5b0f3a51cf2db42144ca6f566a46616c8f36b91ced6",
+    "trials\\A-cheap-repeat-1\\events.feed.json": "f0271994c6b74533e41ed004f26f2b3e5ba0ed5db944992ece29c766411fc615",
+    "trials\\A-cheap-repeat-1\\events.jsonl": "1fe31bdf3a33fbcf0d1f01f67c806aba765530d28e6ae3bb3e7ed479eb1ae5d8",
+    "trials\\A-cheap-repeat-1\\checkpoint-20\\ledger.sqlite": "c630fe8e59926a08f7a70322d0eaf33e7f68bc3724c9139eb56ab7497f0eabd9",
+    "trials\\A-cheap-repeat-2\\checkpoint-5\\checkpoint.json": "99fe474964c8bda4339b08b84c6c76d5619ce91dc18e2ce73e6888247889bba6",
+    "trials\\A-cheap-repeat-2\\checkpoint-10\\checkpoint.json": "7b0fea08af612b07dae2fe98a7099f0cabab2e9cbba9e30b5c1be901aa1e86b8",
+    "trials\\A-cheap-repeat-2\\checkpoint-15\\checkpoint.json": "6ea4bd3ef244bf91ec5cc90a12ae581d2bf7eabbcc65718f2220873e9a6d540b",
+    "trials\\A-cheap-repeat-2\\checkpoint-20\\checkpoint.json": "ef781a0ec8cb4e3b01f76a985004070005cee8131f8845d11e91485cccbf405e",
+    "trials\\A-cheap-repeat-2\\events.feed.json": "7b3ffbec9cc100736616a3884c6e4ca3962b003a60df9f7e0035969eb457c1c4",
+    "trials\\A-cheap-repeat-2\\events.jsonl": "92b32f444c6eece0a8a4f987c968d5bf8ae08b8d96a3e93fdf69c66aa3d65128",
+    "trials\\A-cheap-repeat-2\\checkpoint-20\\ledger.sqlite": "88a722fc9990aeb705f7bc8cb5af12f22cf9792acc880d682f1e86daa46478d1",
+    "trials\\A-decent-repeat-1\\checkpoint-5\\checkpoint.json": "43236a57a3b6dfd63c5db2137aab21a78f230f584958ca0b9ec39a631258a2b3",
+    "trials\\A-decent-repeat-1\\checkpoint-10\\checkpoint.json": "24c7115a9862efe264f329d5faf4a1eee6126c6be9f8010d59949dbe895b9c66",
+    "trials\\A-decent-repeat-1\\checkpoint-15\\checkpoint.json": "8b1699cb25c9de4291136d4815301b4d33fa775b089b7b76ba3e7ccde15c74c8",
+    "trials\\A-decent-repeat-1\\checkpoint-20\\checkpoint.json": "c50684a9032b354e3682d0d20b9e462ab20ba197b4de98214a3294cec21b62fb",
+    "trials\\A-decent-repeat-1\\events.feed.json": "a98453de7dd72c6d6fed850086457e4324f7dad41b19df4a68151bdc91c21040",
+    "trials\\A-decent-repeat-1\\events.jsonl": "d5975986a844428998e160c6b474fc4328e50be13a6d528d3da2446d640d2797",
+    "trials\\A-decent-repeat-1\\checkpoint-20\\ledger.sqlite": "c720449ba5d044b2d0cfa10c1016d5ecd9cb6d7ef09a2d9ec659bf4158172423",
+    "trials\\B-cheap-repeat-1\\checkpoint-5\\checkpoint.json": "381bf9b65987d8012108f9252b9c27036ecbade1e1cff862a33428e32fbed77a",
+    "trials\\B-cheap-repeat-1\\checkpoint-10\\checkpoint.json": "6c760335a50d506c9a168d895e3244ea803b85c542a79fdc8e53cdc6ef1a2b95",
+    "trials\\B-cheap-repeat-1\\checkpoint-15\\checkpoint.json": "e91b69631df0477de48a1560955f7468b561f0b75eb9d5692f0d3f52479dac6e",
+    "trials\\B-cheap-repeat-1\\checkpoint-20\\checkpoint.json": "cf714ca7e4d100b8b7d1a49d924b81a80a3b8a18b288bc8f3fa56c63b619279f",
+    "trials\\B-cheap-repeat-1\\events.feed.json": "522631cedc37261c91372c456378ead477186d6897dc247078eade6fa35760bb",
+    "trials\\B-cheap-repeat-1\\events.jsonl": "3ae4b839b582502d63c0bf81f248d2dc7d2e58d45a14b0906ea0d17e0e4f1203",
+    "trials\\B-cheap-repeat-1\\checkpoint-20\\ledger.sqlite": "e302dd591bf72e45eac17f7172b61e4de9014715912001afb0e8c73de519e49e",
+    "trials\\B-cheap-repeat-2\\checkpoint-5\\checkpoint.json": "bc30a6dc1f557cdc71ba2fc4f012f6eebd451f192a7cbde1a345633be1dd94e3",
+    "trials\\B-cheap-repeat-2\\checkpoint-10\\checkpoint.json": "b22f1bf4fe8b5e6d593a0ebce131ec6c201115811fc2c6d956bee13ae462b2d7",
+    "trials\\B-cheap-repeat-2\\checkpoint-15\\checkpoint.json": "53ea55a07835eeaefdb8360163d3d2387b885c2d608b53b50be21c7635dd28d5",
+    "trials\\B-cheap-repeat-2\\checkpoint-20\\checkpoint.json": "06452d8cb2b8472cf5b2ca822a5eea1d6f2c04f1dfb824343b34444a637ba02f",
+    "trials\\B-cheap-repeat-2\\events.feed.json": "e4eea9487c2865a9bc199afc52bcb0d26d7ceec8645bc5afe9180bb2071239a8",
+    "trials\\B-cheap-repeat-2\\events.jsonl": "7d9f51378fdc96ba8f9a36804ef86dcb797552fa564a9a03d902d649a959eda9",
+    "trials\\B-cheap-repeat-2\\checkpoint-20\\ledger.sqlite": "eeabb89276732776239a5f213efea1c55d60e91e1a7cc751ca2146e2269579d2",
+    "trials\\B-decent-repeat-1\\checkpoint-5\\checkpoint.json": "e302a618e532eb1b0569b2c5f02cd4fa3c541aa899b3a56b77238d76f6faed83",
+    "trials\\B-decent-repeat-1\\checkpoint-10\\checkpoint.json": "aeb16f917e1324d98cf70bb2bbfcd1de03a388a9849db7a824fc274f0d21214f",
+    "trials\\B-decent-repeat-1\\checkpoint-15\\checkpoint.json": "3f86488f0c651487c94d3cf26086e064344fdda8423871022c3f0a50550f205d",
+    "trials\\B-decent-repeat-1\\checkpoint-20\\checkpoint.json": "dd2caae9ec2c9bf5371c7b457a1c0b5ff9144a004cffaac637ced48fe3cfc17e",
+    "trials\\B-decent-repeat-1\\events.feed.json": "e36773f4cdeb673b48ff1e3d41b8c8b93293626cb9a08a9f141f4876b1b08204",
+    "trials\\B-decent-repeat-1\\events.jsonl": "436c796863f73334e569b2cd3be08b9d0497d3f9da08d716bf1ea78568eab499",
+    "trials\\B-decent-repeat-1\\checkpoint-20\\ledger.sqlite": "271b20d3e269a9cf8d3699d607c202141dc93976c8dcac8e17534ff8db6976e1",
+    "trials\\B-decent-repeat-2\\checkpoint-5\\checkpoint.json": "6c692f09961f9353435660a099563046b9da2788548180a1d93210e91c154db0",
+    "trials\\B-decent-repeat-2\\checkpoint-10\\checkpoint.json": "54690a2f12bd1966394e1a1e4412668365c4dcfa3c362ce72cce56e7b4d36b73",
+    "trials\\B-decent-repeat-2\\checkpoint-15\\checkpoint.json": "f721c9014971974d1ac71fda97f33afdeabd46647a7d8762b72ca2c49f751560",
+    "trials\\B-decent-repeat-2\\checkpoint-20\\checkpoint.json": "e3bb02a5273dabbfdead5d82365ada4262e021edc48da49f4252469ce220c149",
+    "trials\\B-decent-repeat-2\\events.feed.json": "b009bf5e307c8b38e2ea5240005501a9dc70beeaa63b682875c706ca4c114dd3",
+    "trials\\B-decent-repeat-2\\events.jsonl": "f4f8b0366858e3ee4f58edc3c98f726c25b8623a148606190d0f37b0a6d87de0",
+    "trials\\B-decent-repeat-2\\checkpoint-20\\ledger.sqlite": "2b38880f29f8d378697064ceab9f1a933b391a252ffa0cfdbef4c8429bccfdf9",
+    "trials\\C-cheap-repeat-1\\checkpoint-5\\checkpoint.json": "5220b12688fcc7e68af552cf8e38acedb0734f7fae5f235a74ac037b67125404",
+    "trials\\C-cheap-repeat-1\\checkpoint-10\\checkpoint.json": "22ea5e83c2a4b15694dfc4f4c8cc76a2ee0564e0e14faf6a21d1484aa0f42ff9",
+    "trials\\C-cheap-repeat-1\\checkpoint-15\\checkpoint.json": "c7c454e71354302b32ccf4bee3981a14d026eb2ca506da3c9a3d81911c453d33",
+    "trials\\C-cheap-repeat-1\\checkpoint-20\\checkpoint.json": "23548e11f72186b1d91dbb82f8ce41fcc76056798bf5dabbd09e366a1d731ff6",
+    "trials\\C-cheap-repeat-1\\events.feed.json": "8c22440b40d90530f5472ae8564f494c36dcb2cb65cc90a3b91d8d08b3658450",
+    "trials\\C-cheap-repeat-1\\events.jsonl": "2dd3ea15602d84d27d1efa11329bf3419ddab0f87f070dda776fc5bfbf8cee8e",
+    "trials\\C-cheap-repeat-1\\checkpoint-20\\ledger.sqlite": "f5cbbf219a96dece034284df7947cb9bbc94ee537fd616532c322a1b595f3b3a",
+    "trials\\C-cheap-repeat-2\\checkpoint-5\\checkpoint.json": "f22a7dab14706947b077b46db7b6ff2393ec069f5413d064fc1cc6e9a06e9b2f",
+    "trials\\C-cheap-repeat-2\\checkpoint-10\\checkpoint.json": "44119fc45bdcd4ec8360d61b966eaafefd291153078451ae54953e9dd845d4d8",
+    "trials\\C-cheap-repeat-2\\checkpoint-15\\checkpoint.json": "6681771cd1219d63d0d6de9dfa85190b672457a5cbac4d175f7fb29f0ff7ad0b",
+    "trials\\C-cheap-repeat-2\\checkpoint-20\\checkpoint.json": "e377953ccc7f0d2d44f350f13a84b34368743e9c01e3fa93cb25712d82c6b88c",
+    "trials\\C-cheap-repeat-2\\events.feed.json": "b53147c7fe0db7deae7c8f20c9696dccd02ff3b08e75e19542996847a8750f3e",
+    "trials\\C-cheap-repeat-2\\events.jsonl": "53e61281cf61009605b8d1fe8ba0636f73b18ab525943117dac99b88bdd5f08c",
+    "trials\\C-cheap-repeat-2\\checkpoint-20\\ledger.sqlite": "ebf46dc75fec82ff053d026f52c095048e332dbe3307babb58a14fc65f022704",
+    "trials\\C-decent-repeat-1\\checkpoint-5\\checkpoint.json": "00eab0f0866fc684476cf0bc2882c6928ac7a26cd3ba6f1f8f10859b5ee58338",
+    "trials\\C-decent-repeat-1\\checkpoint-10\\checkpoint.json": "9f2c4e98fcf830c8a5867faed079102485bf163544c341032a94ba152dd67411",
+    "trials\\C-decent-repeat-1\\checkpoint-15\\checkpoint.json": "9745d68faff9834b1fec06bd679e5ff965574a2b80b0d9ffbd137f6b69426f41",
+    "trials\\C-decent-repeat-1\\checkpoint-20\\checkpoint.json": "410a23169b291305ea3925c6554c1c444662d0c08e1af049fb42c1abb77ea05f",
+    "trials\\C-decent-repeat-1\\events.feed.json": "dd4eceb650763718ef34f33646ccf70b56d8631234c52957567cfb6f40eea920",
+    "trials\\C-decent-repeat-1\\events.jsonl": "9c8d7443d4bed1c46f6875e5d7e1fdb5cd5ae34478b8da39bbae6d95e81c6bac",
+    "trials\\C-decent-repeat-1\\checkpoint-20\\ledger.sqlite": "95ba542339703b5bb5c13b16e5c9a8df3c70c8d7bf8466344baf1d7eed3ba6c6",
+    "trials\\C-decent-repeat-2\\checkpoint-5\\checkpoint.json": "2eb01953ab32398ed0268784756f1fb0caf9bd6a71a8a43e7a3079653e2ba2de",
+    "trials\\C-decent-repeat-2\\checkpoint-10\\checkpoint.json": "8a2843ff2fefe508f5fcec1a3bbef03ef0fbf4a770be5ddd989e90f4608a34d1",
+    "trials\\C-decent-repeat-2\\checkpoint-15\\checkpoint.json": "9a15de2b3c50f2a1bdfbf310df1dd9d744cdc404ceb0f8f9824840495a4eb568",
+    "trials\\C-decent-repeat-2\\checkpoint-20\\checkpoint.json": "5db503928d8e9ca782007d2c50aa23b654da0a124fcf9ea5c9406dd24d078a6b",
+    "trials\\C-decent-repeat-2\\events.feed.json": "0fc4fefd0eeee0431908f5dec06e682dbd58bb0cc725c2f31a539f1a5e5976fa",
+    "trials\\C-decent-repeat-2\\events.jsonl": "4123d93db89a13c17d79349342b3afb5b537e5e35118e47638b21d65541f2b82",
+    "trials\\C-decent-repeat-2\\checkpoint-20\\ledger.sqlite": "886802879955a3b5c46b7be52eb1079be0f5c2bd975eec370fa4991a09719f47"
+  },
+  "implementation": {
+    "src/loci/eval/round2_packet_cost.py": "5bb7c41c54fc5b879a838ec45db24f1ccfa481b39aa1877b2f4fc989b759278e",
+    "src/loci/referent_render.py": "f476e71fe4ca2b39019ad64e25432caa0a59f78aa59b9712d908d62711452112",
+    "src/loci/eval/mapping_grade.py": "e63f8afaec264fee29a4d3d78e850691e43d19f96da20f16bf8cb2af15e76b61"
+  },
+  "excluded_trials": [
+    {
+      "id": "A-decent-repeat-2",
+      "complete": false,
+      "gradeable": false
+    }
+  ],
+  "plan_sha256": "2c1206e5f0e5b89620d626462d75f28444e203d2c94fac6be8fc9d55bab77dc5"
+}

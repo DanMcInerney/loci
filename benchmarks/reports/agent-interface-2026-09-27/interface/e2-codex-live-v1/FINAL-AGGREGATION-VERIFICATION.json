@@ -1,0 +1,3862 @@
+{
+  "status": "passed",
+  "checked_at": "2026-09-27T22:44:39.896041+00:00",
+  "aggregate": "e2e/results/interface/e2-codex-final-summary-v1.json",
+  "aggregate_sha256": "5d58da6c765103958b1203e5e4030198b87c8ee8971fb491743d455dfe176529",
+  "method": "Independent standard-library parse of raw native transcripts, session results, ACK event logs, held-out question rules and frozen postgrade. No aggregator functions or live source imported. Geometric values checked for faithful transcription, not reinterpreted as semantic truth.",
+  "check_count": 931,
+  "failures": [],
+  "population": {
+    "trials": 12,
+    "complete_trials": 11,
+    "gradeable_trials": 11,
+    "controls": 4,
+    "native_sessions": 39,
+    "distinct_threads": 39,
+    "completed_usage_events": 38,
+    "ACKs": 234,
+    "delivered": 235
+  },
+  "proxy_scores": {
+    "A-cheap-repeat-1": 5,
+    "A-cheap-repeat-2": 6,
+    "A-decent-repeat-1": 5,
+    "B-cheap-repeat-1": 4,
+    "B-cheap-repeat-2": 5,
+    "B-decent-repeat-1": 5,
+    "B-decent-repeat-2": 6,
+    "C-cheap-repeat-1": 5,
+    "C-cheap-repeat-2": 6,
+    "C-decent-repeat-1": 6,
+    "C-decent-repeat-2": 7
+  },
+  "paired_criteria": [
+    {
+      "arm": "B",
+      "tier": "cheap",
+      "repeat": 1,
+      "available": true,
+      "tests": {
+        "fragmentation": true,
+        "confident_false_joins": true,
+        "mapping_calls": false,
+        "questions": false
+      }
+    },
+    {
+      "arm": "B",
+      "tier": "cheap",
+      "repeat": 2,
+      "available": true,
+      "tests": {
+        "fragmentation": false,
+        "confident_false_joins": true,
+        "mapping_calls": true,
+        "questions": false
+      }
+    },
+    {
+      "arm": "B",
+      "tier": "decent",
+      "repeat": 1,
+      "available": true,
+      "tests": {
+        "fragmentation": false,
+        "confident_false_joins": true,
+        "mapping_calls": true,
+        "questions": true
+      }
+    },
+    {
+      "arm": "B",
+      "tier": "decent",
+      "repeat": 2,
+      "available": false
+    },
+    {
+      "arm": "C",
+      "tier": "cheap",
+      "repeat": 1,
+      "available": true,
+      "tests": {
+        "fragmentation": false,
+        "confident_false_joins": true,
+        "mapping_calls": false,
+        "questions": true
+      }
+    },
+    {
+      "arm": "C",
+      "tier": "cheap",
+      "repeat": 2,
+      "available": true,
+      "tests": {
+        "fragmentation": false,
+        "confident_false_joins": true,
+        "mapping_calls": true,
+        "questions": true
+      }
+    },
+    {
+      "arm": "C",
+      "tier": "decent",
+      "repeat": 1,
+      "available": true,
+      "tests": {
+        "fragmentation": false,
+        "confident_false_joins": true,
+        "mapping_calls": true,
+        "questions": true
+      }
+    },
+    {
+      "arm": "C",
+      "tier": "decent",
+      "repeat": 2,
+      "available": false
+    }
+  ],
+  "native_known_token_subtotal": {
+    "input_total": 23241456,
+    "input_cached": 20740608,
+    "input_uncached": 2500848,
+    "output": 497062
+  },
+  "retained_seconds": 11844.130572900292,
+  "artifact_hash_count": 1944,
+  "limits_preserved": [
+    "Original E0 failed; authorized diagnostic only.",
+    "Strict E2 null, missing exact independent answerability and competent files baseline.",
+    "Unknown interrupted usage and unasked questions retained; no zero substitution.",
+    "Raw-photo rereading means memory plus retained evidence.",
+    "Geometric box matching and missingness-sensitive agreement remain proxies.",
+    "Logging preview overflow is not proven model image loss.",
+    "Input includes cached subset; output includes reasoning; dollars unknown."
+  ],
+  "checks": [
+    {
+      "check": "planned trials",
+      "pass": true
+    },
+    {
+      "check": "planned controls",
+      "pass": true
+    },
+    {
+      "check": "trial identity/order",
+      "pass": true
+    },
+    {
+      "check": "control identity/order",
+      "pass": true
+    },
+    {
+      "check": "complete trials",
+      "pass": true
+    },
+    {
+      "check": "gradeable trials",
+      "pass": true
+    },
+    {
+      "check": "complete controls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-cheap-repeat-2/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/questions/absent costs",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/questions/absent tokens",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/missing complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/unasked grade",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/excluded default",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "A-decent-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-cheap-repeat-2/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "B-decent-repeat-2/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-cheap-repeat-2/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/ACKs",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/delivered",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-1/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/ACKs",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/delivered",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/tool calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/call total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/seconds",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/single usage event",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/questions/final answer",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/retained mapping calls",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/mapping denominator",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/complete calls/photo",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/proxy pass map",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint5/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint10/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint15/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/primary/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/primary/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/primary/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.25/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.25/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.25/matching",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.5/fragmentation",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.5/confident_false_joins",
+      "pass": true
+    },
+    {
+      "check": "C-decent-repeat-2/checkpoint20/0.5/matching",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/call total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/final answer",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-1/unknown all",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/call total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/final answer",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "shortcut-cheap-2/unknown all",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/tool calls",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/call total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/seconds",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/single usage event",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/final answer",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/proxy score",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-1/unknown all",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/tool calls",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/call total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/seconds",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/single usage event",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/tokens/input_total",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/tokens/input_cached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/tokens/input_uncached",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/tokens/output",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/final answer",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/proxy score",
+      "pass": true
+    },
+    {
+      "check": "shortcut-decent-2/unknown all",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/expected",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/complete cost sessions",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/seconds known",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/seconds subtotal",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_total/known",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_total/subtotal",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_total/complete",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_cached/known",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_cached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_cached/complete",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_uncached/known",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_uncached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/input_uncached/complete",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/output/known",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/output/subtotal",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/output/complete",
+      "pass": true
+    },
+    {
+      "check": "mapping_and_questions_costs/dollars",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/expected",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/complete cost sessions",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/seconds known",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/seconds subtotal",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_total/known",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_total/subtotal",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_total/complete",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_cached/known",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_cached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_cached/complete",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_uncached/known",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_uncached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/input_uncached/complete",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/output/known",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/output/subtotal",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/output/complete",
+      "pass": true
+    },
+    {
+      "check": "shortcut_control_costs/dollars",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/expected",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/complete cost sessions",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/seconds known",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/seconds subtotal",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_total/known",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_total/subtotal",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_total/complete",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_cached/known",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_cached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_cached/complete",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_uncached/known",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_uncached/subtotal",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/input_uncached/complete",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/output/known",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/output/subtotal",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/output/complete",
+      "pass": true
+    },
+    {
+      "check": "whole_experiment_costs/dollars",
+      "pass": true
+    },
+    {
+      "check": "repeat agreement equality",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/A/cheap/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/A/cheap/20",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/A/decent/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/B/cheap/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/B/cheap/20",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/B/decent/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/B/decent/20",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/C/cheap/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/C/cheap/20",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/C/decent/5",
+      "pass": true
+    },
+    {
+      "check": "repeat coverage/C/decent/20",
+      "pass": true
+    },
+    {
+      "check": "B/cheap1/pair availability",
+      "pass": true
+    },
+    {
+      "check": "B/cheap1/criteria",
+      "pass": true
+    },
+    {
+      "check": "B/cheap1/pass",
+      "pass": true
+    },
+    {
+      "check": "B/cheap2/pair availability",
+      "pass": true
+    },
+    {
+      "check": "B/cheap2/criteria",
+      "pass": true
+    },
+    {
+      "check": "B/cheap2/pass",
+      "pass": true
+    },
+    {
+      "check": "B/decent1/pair availability",
+      "pass": true
+    },
+    {
+      "check": "B/decent1/criteria",
+      "pass": true
+    },
+    {
+      "check": "B/decent1/pass",
+      "pass": true
+    },
+    {
+      "check": "B/decent2/pair availability",
+      "pass": true
+    },
+    {
+      "check": "C/cheap1/pair availability",
+      "pass": true
+    },
+    {
+      "check": "C/cheap1/criteria",
+      "pass": true
+    },
+    {
+      "check": "C/cheap1/pass",
+      "pass": true
+    },
+    {
+      "check": "C/cheap2/pair availability",
+      "pass": true
+    },
+    {
+      "check": "C/cheap2/criteria",
+      "pass": true
+    },
+    {
+      "check": "C/cheap2/pass",
+      "pass": true
+    },
+    {
+      "check": "C/decent1/pair availability",
+      "pass": true
+    },
+    {
+      "check": "C/decent1/criteria",
+      "pass": true
+    },
+    {
+      "check": "C/decent1/pass",
+      "pass": true
+    },
+    {
+      "check": "C/decent2/pair availability",
+      "pass": true
+    },
+    {
+      "check": "strict acceptance",
+      "pass": true
+    },
+    {
+      "check": "ABC preference",
+      "pass": true
+    },
+    {
+      "check": "artifact byte hashes",
+      "pass": true
+    },
+    {
+      "check": "pinned audit unchanged",
+      "pass": true
+    },
+    {
+      "check": "aggregate audit reference",
+      "pass": true
+    },
+    {
+      "check": "artifact manifest digest",
+      "pass": true
+    },
+    {
+      "check": "aggregation helper digest",
+      "pass": true
+    }
+  ]
+}

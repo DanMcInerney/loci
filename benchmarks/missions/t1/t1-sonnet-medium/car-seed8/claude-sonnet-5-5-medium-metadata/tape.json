@@ -1,0 +1,1953 @@
+{
+ "package": "car-seed8",
+ "model": "claude-sonnet-5-5",
+ "mission": "Follow the blue car. Remember what you need to find it again if you lose it.",
+ "frames": [
+  {
+   "index": 0,
+   "frame_id": "frame-00000",
+   "photo": "e-0580a8149aff055a",
+   "time": "2026-09-29T12:00:00.004000Z",
+   "t_s": 0.004,
+   "pose": {
+    "position_m": [
+     -47.731,
+     -33.416,
+     13.508
+    ],
+    "rotation_xyzw": [
+     0.4979959999839366,
+     -0.5019959999840636,
+     0.5019959999840636,
+     -0.4979959999839366
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:43.076229Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        70,
+        220,
+        92,
+        255
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-1e61",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "street canyon, tall buildings both sides, road ahead",
+     "recorded_at": "2026-10-01T00:38:43.076229Z"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "frame_id": "frame-00001",
+   "photo": "e-2530c473b8ad0946",
+   "time": "2026-09-29T12:00:01.500000Z",
+   "t_s": 1.5,
+   "pose": {
+    "position_m": [
+     -45.88,
+     -33.573,
+     13.954
+    ],
+    "rotation_xyzw": [
+     0.6097681944804927,
+     -0.6024951925591997,
+     0.3619391151387127,
+     -0.3663091167624777
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:46.907747Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        241,
+        205,
+        276,
+        256
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "range_m": 15,
+       "range_sigma_m": 5,
+       "ref": "new",
+       "handle": "blue-car-d6a7",
+       "joined": false
+      },
+      {
+       "box": [
+        55,
+        8,
+        77,
+        30
+       ],
+       "kind": "tree",
+       "p_same": 0.6,
+       "ref": "tree-1e61",
+       "handle": "tree-1e61",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "camera pitched down; blue car on road ahead in the street, near an intersection",
+     "recorded_at": "2026-10-01T00:38:46.907747Z"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "frame_id": "frame-00002",
+   "photo": "e-e3a1d24acc0f4a9e",
+   "time": "2026-09-29T12:00:03.000000Z",
+   "t_s": 3.0,
+   "pose": {
+    "position_m": [
+     -31.627,
+     -33.305,
+     15.292
+    ],
+    "rotation_xyzw": [
+     -0.6747320914281226,
+     0.676083092156578,
+     -0.20955102840700665,
+     0.20913302838115402
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:50.425143Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        238,
+        47,
+        277,
+        117
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.8,
+       "range_m": 20,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "looking down at road; blue car ahead, camera moved forward",
+     "recorded_at": "2026-10-01T00:38:50.425143Z"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "frame_id": "frame-00003",
+   "photo": "e-ebd043b52f1198b3",
+   "time": "2026-09-29T12:00:04.500000Z",
+   "t_s": 4.5,
+   "pose": {
+    "position_m": [
+     -15.275,
+     -32.971,
+     14.753
+    ],
+    "rotation_xyzw": [
+     -0.6443480491607795,
+     0.7122330545544766,
+     -0.2064950156546699,
+     0.18681401424598304
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:52.615586Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        211,
+        130,
+        269,
+        230
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 18,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car on road, building on right",
+     "recorded_at": "2026-10-01T00:38:52.615586Z"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "frame_id": "frame-00004",
+   "photo": "e-8e2ad068ccd669a7",
+   "time": "2026-09-29T12:00:06.000000Z",
+   "t_s": 6.0,
+   "pose": {
+    "position_m": [
+     -7.975,
+     -32.443,
+     15.08
+    ],
+    "rotation_xyzw": [
+     0.6792759696912588,
+     -0.6731899697671352,
+     0.20570699095024697,
+     -0.2075669908713015
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:54.921123Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        252,
+        119,
+        297,
+        206
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 18,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car in right lane, moving along street",
+     "recorded_at": "2026-10-01T00:38:54.921123Z"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "frame_id": "frame-00005",
+   "photo": "e-96babf2489c75bad",
+   "time": "2026-09-29T12:00:07.500000Z",
+   "t_s": 7.5,
+   "pose": {
+    "position_m": [
+     -7.943,
+     -35.137,
+     14.165
+    ],
+    "rotation_xyzw": [
+     -0.5816918920589059,
+     0.7013608700234139,
+     -0.31710794115527896,
+     0.26300195111233127
+    ]
+   },
+   "recorded_at": "2026-10-01T00:38:57.216918Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        155,
+        125,
+        192,
+        183
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 15,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car approaching an intersection ahead; camera turned",
+     "recorded_at": "2026-10-01T00:38:57.216918Z"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "frame_id": "frame-00006",
+   "photo": "e-df303ae67a20770f",
+   "time": "2026-09-29T12:00:09.000000Z",
+   "t_s": 9.0,
+   "pose": {
+    "position_m": [
+     3.838,
+     -32.643,
+     14.997
+    ],
+    "rotation_xyzw": [
+     0.6946267114429159,
+     -0.5831767578567847,
+     0.2708198873596866,
+     -0.3225758660137762
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:00.638904Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        311,
+        144,
+        349,
+        204
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 16,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car just before a crossroads, heading along the main street",
+     "recorded_at": "2026-10-01T00:39:00.638904Z"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "frame_id": "frame-00007",
+   "photo": "e-fd9ed58f0a80d60a",
+   "time": "2026-09-29T12:00:10.500000Z",
+   "t_s": 10.5,
+   "pose": {
+    "position_m": [
+     18.65,
+     -34.217,
+     14.949
+    ],
+    "rotation_xyzw": [
+     -0.6390409160051312,
+     0.7113559063506818,
+     -0.217647971455339,
+     0.1955219746659895
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:02.903276Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        183,
+        94,
+        228,
+        178
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 16,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car in the intersection, still heading the same way",
+     "recorded_at": "2026-10-01T00:39:02.903276Z"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "frame_id": "frame-00008",
+   "photo": "e-4e4c733e7102be0b",
+   "time": "2026-09-29T12:00:12.000000Z",
+   "t_s": 12.0,
+   "pose": {
+    "position_m": [
+     32.493,
+     -32.06,
+     16.064
+    ],
+    "rotation_xyzw": [
+     0.9618085785383701,
+     -0.06395597198091117,
+     0.017658992266227146,
+     -0.26555988343143105
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:05.231895Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        239,
+        221,
+        305,
+        340
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 12,
+       "range_sigma_m": 4,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car below camera on road, right lane",
+     "recorded_at": "2026-10-01T00:39:05.231895Z"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "frame_id": "frame-00009",
+   "photo": "e-f86f858a95bda12a",
+   "time": "2026-09-29T12:00:13.500000Z",
+   "t_s": 13.5,
+   "pose": {
+    "position_m": [
+     36.94,
+     -31.922,
+     16.37
+    ],
+    "rotation_xyzw": [
+     0.8974597875392524,
+     0.22734494607211153,
+     -0.09282197810601794,
+     -0.3664209132998253
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:07.781648Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        285,
+        154,
+        354,
+        229
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 14,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        474,
+        0,
+        500,
+        55
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-7320",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "blue car on a street heading toward upper right; tree on right sidewalk",
+     "recorded_at": "2026-10-01T00:39:07.781648Z"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "frame_id": "frame-00010",
+   "photo": "e-9aaa66a7fc281768",
+   "time": "2026-09-29T12:00:15.000000Z",
+   "t_s": 15.0,
+   "pose": {
+    "position_m": [
+     35.284,
+     -27.76,
+     14.818
+    ],
+    "rotation_xyzw": [
+     0.8965898290188218,
+     0.13147597506097228,
+     -0.061356988133807126,
+     -0.4184209201442152
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:10.379505Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        296,
+        135,
+        342,
+        191
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 16,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        398,
+        0,
+        458,
+        100
+       ],
+       "kind": "tree",
+       "p_same": 0.6,
+       "ref": "tree-7320",
+       "handle": "tree-7320",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "blue car heading north on street; tree on right sidewalk",
+     "recorded_at": "2026-10-01T00:39:10.379505Z"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "frame_id": "frame-00011",
+   "photo": "e-ff1c56115888c287",
+   "time": "2026-09-29T12:00:16.500000Z",
+   "t_s": 16.5,
+   "pose": {
+    "position_m": [
+     35.601,
+     -15.076,
+     15.239
+    ],
+    "rotation_xyzw": [
+     0.9156965563165562,
+     -0.023720014397969717,
+     0.010388006468282066,
+     -0.4010352438445229
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:13.322166Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        176,
+        139,
+        217,
+        202
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 16,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        253,
+        33,
+        331,
+        170
+       ],
+       "kind": "tree",
+       "p_same": 0.4,
+       "ref": "tree-7320",
+       "handle": "tree-eec3",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "car continues north on same street, trees on right sidewalk",
+     "recorded_at": "2026-10-01T00:39:13.322166Z"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "frame_id": "frame-00012",
+   "photo": "e-87bc14393a2792c2",
+   "time": "2026-09-29T12:00:18.000000Z",
+   "t_s": 18.0,
+   "pose": {
+    "position_m": [
+     31.013,
+     -0.993,
+     15.368
+    ],
+    "rotation_xyzw": [
+     0.8200729866908189,
+     0.3997899934772605,
+     -0.17942299726728375,
+     -0.3680429942192352
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:17.174168Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        30,
+        30,
+        435,
+        270
+       ],
+       "kind": "building",
+       "on": "ground",
+       "ref": "new",
+       "handle": "building-5c96",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Blue car not visible: building corner blocks the view and the road to the right is empty. Last seen heading north on the street at about x=35, y=-15 (sensor-map), in the previous frame. It was probably just beyond this building or on the cross street.",
+     "recorded_at": "2026-10-01T00:39:17.174168Z"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "frame_id": "frame-00013",
+   "photo": "e-aa8ca89cd114444c",
+   "time": "2026-09-29T12:00:19.500000Z",
+   "t_s": 19.5,
+   "pose": {
+    "position_m": [
+     28.118,
+     6.521,
+     18.765
+    ],
+    "rotation_xyzw": [
+     0.4929700401348445,
+     0.8102200660931571,
+     -0.2708590220533585,
+     -0.16480101343805478
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:19.422767Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Only sidewalk, a building wall and a bit of road. No blue car. Car last seen near x=35,y=-15 heading north.",
+     "recorded_at": "2026-10-01T00:39:19.422767Z"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "frame_id": "frame-00014",
+   "photo": "e-a7b2cc643bd2c74e",
+   "time": "2026-09-29T12:00:21.000000Z",
+   "t_s": 21.0,
+   "pose": {
+    "position_m": [
+     28.165,
+     7.387,
+     22.264
+    ],
+    "rotation_xyzw": [
+     -0.06221099654871342,
+     0.9426769462546541,
+     -0.32714498134835174,
+     0.021589998918359055
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:22.027150Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        290,
+        55,
+        384
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-31c4",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Street ahead leading north to a T-intersection with a cross street; no blue car on it. Camera is looking south-west, high up. Car may have turned or be beyond the view.",
+     "recorded_at": "2026-10-01T00:39:22.027150Z"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "frame_id": "frame-00015",
+   "photo": "e-6f7cf4077dc83e15",
+   "time": "2026-09-29T12:00:22.500000Z",
+   "t_s": 22.5,
+   "pose": {
+    "position_m": [
+     27.515,
+     5.657,
+     26.021
+    ],
+    "rotation_xyzw": [
+     -0.5877927051657575,
+     0.7390386290648142,
+     -0.25758487075417114,
+     0.20486989724960847
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:24.769821Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        261,
+        230,
+        327,
+        307
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-49e1",
+       "joined": false
+      },
+      {
+       "box": [
+        0,
+        278,
+        45,
+        357
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-7b9f",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Sidewalk with trees between two buildings, a road strip at bottom. No blue car.",
+     "recorded_at": "2026-10-01T00:39:24.769821Z"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "frame_id": "frame-00016",
+   "photo": "e-ebb47d5954fe3348",
+   "time": "2026-09-29T12:00:24.000000Z",
+   "t_s": 24.0,
+   "pose": {
+    "position_m": [
+     28.249,
+     6.394,
+     29.912
+    ],
+    "rotation_xyzw": [
+     0.9004505183517859,
+     -0.28437216374610585,
+     0.09911505705317693,
+     -0.3138431807083423
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:28.170732Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        0,
+        222,
+        10,
+        248
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        286,
+        222,
+        335,
+        295
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-8b51",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "A sliver of blue, probably the car, at the far left edge on the road near an intersection. Re-acquired but only partly visible.",
+     "recorded_at": "2026-10-01T00:39:28.170732Z"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "frame_id": "frame-00017",
+   "photo": "e-78209a93890eb7dd",
+   "time": "2026-09-29T12:00:25.500000Z",
+   "t_s": 25.5,
+   "pose": {
+    "position_m": [
+     27.995,
+     9.389,
+     29.636
+    ],
+    "rotation_xyzw": [
+     0.8583633519669861,
+     0.2760011132897387,
+     -0.13238405418824373,
+     -0.41171616884639817
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:30.995612Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        245,
+        222,
+        277,
+        255
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.75,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        259,
+        162,
+        292,
+        213
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-cdd5",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car partly occluded by a close brown building on the left. It is on the cross street, just past the intersection, near a blue-grey tower with a tree beside it.",
+     "recorded_at": "2026-10-01T00:39:30.995612Z"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "frame_id": "frame-00018",
+   "photo": "e-475c5d1eba9265ad",
+   "time": "2026-09-29T12:00:27.000000Z",
+   "t_s": 27.0,
+   "pose": {
+    "position_m": [
+     19.783,
+     20.991,
+     27.131
+    ],
+    "rotation_xyzw": [
+     0.7570609509808309,
+     0.5197149661335029,
+     -0.22407798543857976,
+     -0.32641097877237757
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:35.218513Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        305,
+        224,
+        351,
+        273
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.8,
+       "range_m": 30,
+       "range_sigma_m": 8,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        105,
+        59,
+        148,
+        140
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-a6f2",
+       "joined": false
+      },
+      {
+       "box": [
+        133,
+        154,
+        176,
+        230
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-a84c",
+       "joined": false
+      },
+      {
+       "box": [
+        435,
+        258,
+        492,
+        322
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-8e42",
+       "joined": false
+      },
+      {
+       "box": [
+        304,
+        0,
+        510,
+        192
+       ],
+       "kind": "building",
+       "on": "ground",
+       "ref": "new",
+       "handle": "building-7047",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car clearly visible, heading north on a wide street; blue-grey tower with rooftop box on the right, trees along both sidewalks, a distant orange spot near the top (possibly another vehicle).",
+     "recorded_at": "2026-10-01T00:39:35.218513Z"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "frame_id": "frame-00019",
+   "photo": "e-b2d5c9a5ca8c8cca",
+   "time": "2026-09-29T12:00:28.500000Z",
+   "t_s": 28.5,
+   "pose": {
+    "position_m": [
+     4.134,
+     24.355,
+     24.263
+    ],
+    "rotation_xyzw": [
+     0.6607179864304742,
+     0.6805659861468247,
+     -0.22720999527978164,
+     -0.22058399560922634
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:38.254838Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        390,
+        228,
+        436,
+        296
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 28,
+       "range_sigma_m": 8,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        182,
+        209,
+        244,
+        293
+       ],
+       "kind": "tree",
+       "p_same": 0.4,
+       "ref": "tree-a6f2",
+       "handle": "tree-22dc",
+       "joined": false
+      },
+      {
+       "box": [
+        205,
+        25,
+        261,
+        132
+       ],
+       "kind": "tree",
+       "p_same": 0.4,
+       "ref": "tree-a84c",
+       "handle": "tree-cb46",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car heading north on the street, right lane, approaching an intersection.",
+     "recorded_at": "2026-10-01T00:39:38.254838Z"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "frame_id": "frame-00020",
+   "photo": "e-5b9ee143a96ac68f",
+   "time": "2026-09-29T12:00:30.000000Z",
+   "t_s": 30.0,
+   "pose": {
+    "position_m": [
+     -9.558,
+     24.781,
+     20.497
+    ],
+    "rotation_xyzw": [
+     0.9595462049844187,
+     0.09056301931954501,
+     -0.02504900532683603,
+     -0.2654090565697515
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:42.348427Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        65,
+        207,
+        156,
+        257
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 22,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        90,
+        0,
+        450,
+        160
+       ],
+       "kind": "building",
+       "on": "ground",
+       "ref": "new",
+       "handle": "building-3aed",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car has turned west on an east-west street (heading left); blue-grey tower on the north side.",
+     "recorded_at": "2026-10-01T00:39:42.348427Z"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "frame_id": "frame-00021",
+   "photo": "e-10e699ebc5caa3f6",
+   "time": "2026-09-29T12:00:31.500000Z",
+   "t_s": 31.5,
+   "pose": {
+    "position_m": [
+     -11.151,
+     27.395,
+     16.937
+    ],
+    "rotation_xyzw": [
+     0.8182798841166755,
+     0.5391589235708174,
+     -0.10966198453829415,
+     -0.16643297622672754
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:44.996131Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        207,
+        0,
+        271,
+        68
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.75,
+       "range_m": 22,
+       "range_sigma_m": 7,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car at top of frame, on the road near an intersection, tree and buildings on the left.",
+     "recorded_at": "2026-10-01T00:39:44.996131Z"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "frame_id": "frame-00022",
+   "photo": "e-a0497586a44af1d5",
+   "time": "2026-09-29T12:00:33.000000Z",
+   "t_s": 33.0,
+   "pose": {
+    "position_m": [
+     -13.854,
+     25.93,
+     15.481
+    ],
+    "rotation_xyzw": [
+     0.7154611270013208,
+     0.4975000884979498,
+     -0.28003704979715843,
+     -0.40272607151648654
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:48.306219Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        184,
+        217,
+        261,
+        256
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 20,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        185,
+        74,
+        211,
+        96
+       ],
+       "kind": "yellow car",
+       "on": "ground",
+       "ref": "new",
+       "handle": "yellow-car-f981",
+       "joined": false
+      },
+      {
+       "box": [
+        447,
+        148,
+        511,
+        180
+       ],
+       "kind": "orange car",
+       "on": "ground",
+       "ref": "new",
+       "handle": "orange-car-de7a",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car crossing an intersection heading west (left). Other cars: yellow one up the street, orange one at the right; do not confuse them with the blue car.",
+     "recorded_at": "2026-10-01T00:39:48.306219Z"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "frame_id": "frame-00023",
+   "photo": "e-9830dbee01e24f63",
+   "time": "2026-09-29T12:00:34.500000Z",
+   "t_s": 34.5,
+   "pose": {
+    "position_m": [
+     -26.387,
+     27.637,
+     14.802
+    ],
+    "rotation_xyzw": [
+     0.39644800732086505,
+     0.879237016111128,
+     -0.24079600451357794,
+     -0.10857500196276344
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:50.814617Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        207,
+        113,
+        317,
+        207
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.9,
+       "range_m": 16,
+       "range_sigma_m": 5,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car heading west on the east-west street, close below the camera.",
+     "recorded_at": "2026-10-01T00:39:50.814617Z"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "frame_id": "frame-00024",
+   "photo": "e-a6ca9cfe74e98a4d",
+   "time": "2026-09-29T12:00:36.000000Z",
+   "t_s": 36.0,
+   "pose": {
+    "position_m": [
+     -32.912,
+     26.427,
+     14.724
+    ],
+    "rotation_xyzw": [
+     -0.1807730681136516,
+     0.945578355690315,
+     -0.2657470998969205,
+     0.05080501918313109
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:54.044148Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        367,
+        66,
+        431,
+        153
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 18,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car in the right lane of a street, near the building corner on the left. Camera has moved west past the previous intersection.",
+     "recorded_at": "2026-10-01T00:39:54.044148Z"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "frame_id": "frame-00025",
+   "photo": "e-522277cb28260801",
+   "time": "2026-09-29T12:00:37.500000Z",
+   "t_s": 37.5,
+   "pose": {
+    "position_m": [
+     -31.944,
+     23.2,
+     14.145
+    ],
+    "rotation_xyzw": [
+     -0.010841998778585075,
+     0.8091938976537082,
+     -0.5873889260388465,
+     0.007869998795672229
+    ]
+   },
+   "recorded_at": "2026-10-01T00:39:57.556626Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        284,
+        301,
+        324,
+        360
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 8,
+       "range_sigma_m": 3,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        224,
+        126,
+        235,
+        137
+       ],
+       "kind": "magenta car",
+       "on": "ground",
+       "ref": "new",
+       "handle": "magenta-car-738a",
+       "joined": false
+      },
+      {
+       "box": [
+        297,
+        98,
+        319,
+        142
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-6f2b",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Camera pitched forward, looking at a long street heading north from camera; blue car in right lane in the foreground heading away. A small magenta car far ahead on a cross street.",
+     "recorded_at": "2026-10-01T00:39:57.556626Z"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "frame_id": "frame-00026",
+   "photo": "e-2a1aee62a1d8107e",
+   "time": "2026-09-29T12:00:39.000000Z",
+   "t_s": 39.0,
+   "pose": {
+    "position_m": [
+     -34.115,
+     10.026,
+     13.794
+    ],
+    "rotation_xyzw": [
+     -0.1200879476572647,
+     0.9526255838470853,
+     -0.2772398788970526,
+     0.03494898474755242
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:00.653167Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        293,
+        43,
+        347,
+        122
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 18,
+       "range_sigma_m": 6,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car heading south on the west-side street (x about -35), right lane.",
+     "recorded_at": "2026-10-01T00:40:00.653167Z"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "frame_id": "frame-00027",
+   "photo": "e-018d7ed3bd8b4a0d",
+   "time": "2026-09-29T12:00:40.500000Z",
+   "t_s": 40.5,
+   "pose": {
+    "position_m": [
+     -30.991,
+     -3.659,
+     15.998
+    ],
+    "rotation_xyzw": [
+     -0.5465660612569551,
+     0.769823086494553,
+     -0.26875403015269783,
+     0.19081202139426792
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:03.232441Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Mostly empty sidewalk/plaza with road at the edges. Blue car lost from view; last seen heading south on the west street near x=-35, y=10 (sensor-map) in the previous frame.",
+     "recorded_at": "2026-10-01T00:40:03.232441Z"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "frame_id": "frame-00028",
+   "photo": "e-8d0640eea2e8bf66",
+   "time": "2026-09-29T12:00:42.000000Z",
+   "t_s": 42.0,
+   "pose": {
+    "position_m": [
+     -29.788,
+     -7.948,
+     18.657
+    ],
+    "rotation_xyzw": [
+     0.8573498171691647,
+     -0.38430791801870606,
+     0.14006697015053496,
+     -0.31247393349258795
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:05.713256Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "A building corner and road strip at the lower left; no blue car. The street at the left is the one the car was heading south on.",
+     "recorded_at": "2026-10-01T00:40:05.713256Z"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "frame_id": "frame-00029",
+   "photo": "e-df2d8bdd712e71d9",
+   "time": "2026-09-29T12:00:43.500000Z",
+   "t_s": 43.5,
+   "pose": {
+    "position_m": [
+     -30.227,
+     -7.911,
+     23.617
+    ],
+    "rotation_xyzw": [
+     0.9288173193637165,
+     0.17103405878437553,
+     -0.05952702038101105,
+     -0.3232681112209344
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:08.282187Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Empty road heading toward a crossroads ahead; no blue car visible. Car likely further south or has turned off.",
+     "recorded_at": "2026-10-01T00:40:08.282187Z"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "frame_id": "frame-00030",
+   "photo": "e-e1724087e373b89c",
+   "time": "2026-09-29T12:00:45.000000Z",
+   "t_s": 45.0,
+   "pose": {
+    "position_m": [
+     -29.863,
+     -8.289,
+     26.612
+    ],
+    "rotation_xyzw": [
+     0.6611389098960787,
+     0.6742209081599294,
+     -0.2349929679315399,
+     -0.23043396848076808
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:11.557999Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        15,
+        35,
+        355,
+        315
+       ],
+       "kind": "building",
+       "on": "ground",
+       "ref": "new",
+       "handle": "building-71f1",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Rooftop view of a building with a grey rooftop box; road strip at top left. No blue car. Last seen heading south on the west street (x about -35, y about 10); search south of there.",
+     "recorded_at": "2026-10-01T00:40:11.557999Z"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "frame_id": "frame-00031",
+   "photo": "e-9899763f3a39353d",
+   "time": "2026-09-29T12:00:46.500000Z",
+   "t_s": 46.5,
+   "pose": {
+    "position_m": [
+     -30.244,
+     -7.201,
+     31.269
+    ],
+    "rotation_xyzw": [
+     -0.02977498681151893,
+     0.9955835560112472,
+     -0.08899296042511079,
+     0.00266199881868083
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:14.280539Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Empty street running toward a T-junction at the top; no blue car.",
+     "recorded_at": "2026-10-01T00:40:14.280539Z"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "frame_id": "frame-00032",
+   "photo": "e-49c74d7bfbe873c2",
+   "time": "2026-09-29T12:00:48.000000Z",
+   "t_s": 48.0,
+   "pose": {
+    "position_m": [
+     -30.092,
+     -13.123,
+     29.512
+    ],
+    "rotation_xyzw": [
+     -0.2907739262640287,
+     0.919120766548118,
+     -0.2534529356516333,
+     0.08018197981401151
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:18.225076Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        214,
+        97,
+        265,
+        135
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 32,
+       "range_sigma_m": 9,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      },
+      {
+       "box": [
+        431,
+        5,
+        466,
+        38
+       ],
+       "kind": "magenta car",
+       "on": "ground",
+       "p_same": 0.5,
+       "ref": "magenta-car-738a",
+       "handle": "magenta-car-8bb2",
+       "joined": false
+      }
+     ],
+     "absent": [],
+     "note": "Blue car on an east-west cross street near x=-35, y=-20 (sensor-map, approx), heading west, upper-left of an intersection. Magenta car at top right.",
+     "recorded_at": "2026-10-01T00:40:18.225076Z"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "frame_id": "frame-00033",
+   "photo": "e-e930722fadac9e51",
+   "time": "2026-09-29T12:00:49.500000Z",
+   "t_s": 49.5,
+   "pose": {
+    "position_m": [
+     -20.753,
+     -23.862,
+     25.791
+    ],
+    "rotation_xyzw": [
+     -0.5911127874862703,
+     0.7990887128473284,
+     -0.0882249684753956,
+     0.06526297664019665
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:20.863018Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        311,
+        0,
+        361,
+        64
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.8,
+       "range_m": 28,
+       "range_sigma_m": 8,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car at top of frame on a north-south street, heading south; camera is above looking down.",
+     "recorded_at": "2026-10-01T00:40:20.863018Z"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "frame_id": "frame-00034",
+   "photo": "e-c5a12b0651a05755",
+   "time": "2026-09-29T12:00:51.000000Z",
+   "t_s": 51.0,
+   "pose": {
+    "position_m": [
+     -6.774,
+     -25.846,
+     23.382
+    ],
+    "rotation_xyzw": [
+     -0.5249380731909186,
+     0.8291641156912183,
+     -0.16236102262791857,
+     0.10279001422890771
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:23.760681Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        281,
+        114,
+        343,
+        186
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 25,
+       "range_sigma_m": 7,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car heading east along the southern street (y about -33), the same street where it was first seen.",
+     "recorded_at": "2026-10-01T00:40:23.760681Z"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "frame_id": "frame-00035",
+   "photo": "e-107a332b2a62c1b5",
+   "time": "2026-09-29T12:00:52.500000Z",
+   "t_s": 52.5,
+   "pose": {
+    "position_m": [
+     -0.043,
+     -30.983,
+     20.46
+    ],
+    "rotation_xyzw": [
+     0.09671404955931805,
+     0.9301734769654528,
+     -0.35225318057759386,
+     -0.0366250187127893
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:26.752509Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Frame filled by a building wall/roof close to the camera; blue car not visible. Last seen heading east on the southern street near x=-7, y=-26.",
+     "recorded_at": "2026-10-01T00:40:26.752509Z"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "frame_id": "frame-00036",
+   "photo": "e-c1278816fc1fae19",
+   "time": "2026-09-29T12:00:54.000000Z",
+   "t_s": 54.0,
+   "pose": {
+    "position_m": [
+     0.366,
+     -33.934,
+     23.384
+    ],
+    "rotation_xyzw": [
+     0.57420396309359,
+     0.7512629518018309,
+     -0.25854298323130304,
+     -0.19760898749757594
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:29.992530Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Street with a crossroads ahead and a tall building on the left; no blue car in view.",
+     "recorded_at": "2026-10-01T00:40:29.992530Z"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "frame_id": "frame-00037",
+   "photo": "e-11e095ce9f4ea82c",
+   "time": "2026-09-29T12:00:55.500000Z",
+   "t_s": 55.5,
+   "pose": {
+    "position_m": [
+     -0.383,
+     -33.455,
+     27.309
+    ],
+    "rotation_xyzw": [
+     0.8948512563549319,
+     0.3016200863922634,
+     -0.10509702990537872,
+     -0.31180308936095535
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:32.970207Z",
+   "records": [
+    {
+     "things": [],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Empty road and plaza; no blue car. Car was last seen heading east on the southern street near x=-7, y=-26.",
+     "recorded_at": "2026-10-01T00:40:32.970207Z"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "frame_id": "frame-00038",
+   "photo": "e-7ef9b5f9b4590850",
+   "time": "2026-09-29T12:00:57.000000Z",
+   "t_s": 57.0,
+   "pose": {
+    "position_m": [
+     0.398,
+     -34.206,
+     31.608
+    ],
+    "rotation_xyzw": [
+     0.9089598838782711,
+     -0.2558709673276922,
+     0.08918198859792147,
+     -0.3168099595015405
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:36.066202Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        352,
+        0,
+        382,
+        38
+       ],
+       "kind": "tree",
+       "ref": "new",
+       "handle": "tree-72c0",
+       "joined": false
+      }
+     ],
+     "absent": [
+      "blue car"
+     ],
+     "note": "Road curving toward the upper right with a plaza and buildings; no blue car. Last confirmed sighting: heading east on the southern street near x=-7, y=-26.",
+     "recorded_at": "2026-10-01T00:40:36.066202Z"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "frame_id": "frame-00039",
+   "photo": "e-1d4a8f35c12a14e2",
+   "time": "2026-09-29T12:00:58.500000Z",
+   "t_s": 58.5,
+   "pose": {
+    "position_m": [
+     2.723,
+     -31.617,
+     32.26
+    ],
+    "rotation_xyzw": [
+     0.8100860383317318,
+     -0.5196950247618027,
+     0.14656700724593782,
+     -0.2284640106020581
+    ]
+   },
+   "recorded_at": "2026-10-01T00:40:39.452190Z",
+   "records": [
+    {
+     "things": [
+      {
+       "box": [
+        294,
+        72,
+        341,
+        102
+       ],
+       "kind": "blue car",
+       "on": "ground",
+       "p_same": 0.85,
+       "range_m": 38,
+       "range_sigma_m": 10,
+       "ref": "blue-car-d6a7",
+       "handle": "blue-car-d6a7",
+       "joined": true
+      }
+     ],
+     "absent": [],
+     "note": "Blue car at the crossroads on the southern street, around x=5, y=-27 (sensor-map, approx), heading east. Final sighting; the route looped back toward where it was first seen (x about -45 to 35, y about -33).",
+     "recorded_at": "2026-10-01T00:40:39.452190Z"
+    }
+   ]
+  }
+ ],
+ "mission_evidence": "e-3b5f68c7f3158f6e"
+}

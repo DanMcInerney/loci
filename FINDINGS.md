@@ -9,7 +9,7 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
-**Warehouse image-access experiment (1 December).** The earlier apartment Loci arm had no tape server but could reopen RGB through `view` (Luna 0 images, Sol 5, Astra 6). Matched image-free Loci runs now make historical image retrieval a separate capability. Four warehouse tasks, 344 frames and 15 questions. At the 25k threshold, the six Loci runs compacted 8–11 times. The default-window Sol control finished all 344 frames without compacting. At default settings Astra first compacted after case frame 471 on the separate 1,055-frame vacuum route. [Procedure](TESTING.md#historical-image-access-and-compaction).
+**Warehouse image-access experiment (1 December).** On the same warehouse questions with tape already present, adding Loci changed the mean reported score by −0.128 for Luna, +0.043 for Sol and −0.030 for Astra (one xhigh session per setup). The earlier apartment Loci arm had no tape server but could reopen RGB through `view` (Luna 0 images, Sol 5, Astra 6). Matched image-free Loci runs now make historical image retrieval a separate capability. Four warehouse tasks, 344 frames and 15 questions. At the 25k threshold, the six Loci runs compacted 8–11 times. The default-window Sol control finished all 344 frames without compacting. At default settings Astra first compacted after case frame 471 on the separate 1,055-frame vacuum route. [Procedure](TESTING.md#historical-image-access-and-compaction).
 
 **Nine xhigh apartment runs (1 December).** Luna, Sol and Astra each answered the same six questions with RGB plus Loci, RGB plus tape, and detector-written Loci alone. Mean reported scores in that order: GPT-6 Luna +0.17, -0.11, -0.37. GPT-6.2 Sol +0.80, +0.83, +0.23. GPT-6.2 Astra +0.78, +0.62, +0.26. All 54 submissions were graded. [Method](TESTING.md#three-models-with-three-memory-setups).
 
@@ -837,6 +837,14 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — Which comparisons the warehouse supports
+
+Reanalysis of the existing sessions, with each official grade paired by question ID before averaging. For Luna, Sol and Astra respectively, combined Loci and tape minus tape alone was −0.128, +0.043 and −0.030. Combined minus live-only Loci was −0.286, +0.069 and −0.064. The tape package adds both image retrieval and notes. Within each pair the camera feed, question schedule, model, effort and 25,000-token compaction setting matched. Each setup has one session. The detector changes what visual evidence the answering agent receives. The two routes use different tasks, denominators and context settings.
+
+Of the eight answerable warehouse memory questions, the same two had a logged compaction between the latest benchmark evidence and the ask in each of the six Loci sessions. On the fourth-task closest-person question, one compaction intervened for all six. The gold was 2.0562 m. Luna answered 0.60 m with live-only Loci and 1.50 m with tape added, Sol 2.05 and 2.10 m, Astra 2.05 and 2.08 m. Changes on this single question can differ in direction from the whole-route mean. A saved claim and a context summary can each preserve evidence.
+
+Independently recomputed the 20 October header-matched Luna and Sonnet comparisons by averaging within case and applying a paired t interval across cases. All four matched the archived estimates and intervals to the published precision. The short and long single-route runs do not supply independent repeat runs for those error bars.
 
 ### 1 December 2026 — Live-only Loci and explicit tape on a long warehouse job
 

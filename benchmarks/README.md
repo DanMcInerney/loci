@@ -8,11 +8,7 @@ Each benchmark owns its cases, its protocol (what the agent sees, and when) and 
 loci beside the benchmark's own tools, and it reads the results. The scripted checks are free. For a paid field or VSI run, supply
 `--allow-paid`, a dollar budget and the Claude subscription orgId from `claude auth status` (`--org ID` or `LOCI_BENCH_ORG`).
 
-The [scoreboard](scoreboard.md) records scores, tokens, time and cost. Its [registry](runs.toml) resolves relative paths from the
-registry's own directory. Raw run folders are external inputs. To regenerate the published tables, place those folders under
-`benchmarks/results/` at their registered paths. To build a scoreboard for your own outputs, pass `--registry FILE` to
-`python -m loci_bench.scoreboard`. By default it prints a preview including missing rows. `--write` saves the table beside the registry when all registered outputs are available. After adding a run to the repository's registry, regenerate
-(`uv run --group e2e --group vsi python -m loci_bench.scoreboard --write`).
+For published scores and per-question measurements, see the [release comparisons](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/#matched-comparisons). To build a scoreboard from your own runs, list the output folders in a TOML registry using the [registry format](runs.toml). Paths are relative to that file. Run `uv run --group vsi python -m loci_bench.scoreboard --registry FILE` to preview it. Add `--write` to save `scoreboard.md` beside the registry once every run is available.
 
 ## Layout
 
@@ -23,12 +19,12 @@ benchmarks/
                      vsi_* (data, packages, runner, report), mission_*, tape and frame_log (the tape arm's memory and the frames index),
                      stbench_journal, scoreboard, errors, stamps
   arms/              the arms: loci.toml, tape.toml, none.toml, context.toml
-  field/             the field benchmark's data and README: tasks.json, families.json, rejections.jsonl, card.md
+  field/             the field benchmark's data and README: tasks.json, families.json, rejections.jsonl
   vsi/               the VSI tier's frozen subsets
   stbench/           SpatiotemporalBench: the loci and tape SPECs, the frames feed, and the readers of finished runs
   tests/             unit tests of the glue (model-free), with package-mini, a tiny mission package
-  missions/ reports/ older notes and archived reports that FINDINGS cites (history)
-  runs.toml scoreboard.md results/ (untracked output of field_bench and vsi_bench)
+  runs.toml          scoreboard registry
+  results/           local benchmark outputs
 ```
 
 ## Arms
@@ -44,7 +40,7 @@ arm sees), where only an arm with a tool that opens the folder can reach it.
 | `none` | no | yes |
 | `context` | no | no: the in-context reference |
 
-`none` must rank below `loci`, or no claim stands; `loci` must beat `tape` on the decisive set (LEDGER-AND-MENTAL-MAP §7). SpatiotemporalBench's
+`none` must rank below `loci`, or no claim stands; `loci` must beat `tape` on the decisive set. SpatiotemporalBench's
 `loci` (stage 1b: the feed records each frame as the loop, the agent annotates), `loci-s1` (stage 1, the agent writes every look) and `tape` arms are
 the benchmark's `--memory SPEC` (stbench/spec.py), each with the frames feed as `sense`; `none` is the same agent with no SPEC. The scripted agent plays `tape` as plumbing (it answers as `none` does): the paid experiment is what a model does with it.
 
@@ -88,7 +84,7 @@ uv run --group e2e --group vsi python -m loci_bench.vsi_bench report OUT
 - **This is not VSI-Bench's official setup.** The official one shows all frames at once, one question per call, so these numbers cannot
   be compared with its leaderboard.
 - **The footage is non-commercial** (ScanNet, ScanNet++, ARKitScenes terms). It stays out of the repo.
-- Data and commands: [vsi/README.md](vsi/README.md); the plan: [missions/vsi-tier-plan.md](missions/vsi-tier-plan.md).
+- Data and commands: [vsi/README.md](vsi/README.md).
 
 ## SpatiotemporalBench
 
@@ -107,7 +103,7 @@ uv run stbench eval compare REFERENCE_ROWS OUT
 ```
 
 Earlier loci rows (carry, sense, `memory.md`, the old claim and view tools) ran a different arm and are not comparable with a serve-only
-row (docs/arms-tested.md; FINDINGS.md).
+row.
 
 The frames the benchmark serves carry its own clock: each episode's `start_clock` is a seeded date in 2026, 07:00 to 10:00, local time with
 no time zone (`stbench/generate.py`). That is the benchmark's, not the glue's (the arm is `loci serve` and nothing else), and it is not

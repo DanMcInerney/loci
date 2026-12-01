@@ -13,7 +13,7 @@ no prompt file. The SPEC's `sense` is the frames feed (`frames_feed.py`): as the
 `{store}-frames/k<n>.jpg` (the label the header shows) and indexes it by the header's clock (`loci_bench.frame_log`), answers `{}`, and
 writes nothing the model reads. A frame is on disk only once it has been served.
 
-**The loci arm is two servers on one store (stage 1b, AFTER-THE-KILL-RULE.md §10).** The loop records and the agent annotates. With
+**The loci arm is two servers on one store.** The loop records and the agent annotates. With
 `--record {store}` the feed starts its own `loci serve {store} --files {store}-frames --producer loop` at `start` (before the benchmark
 starts the agent's server, for Codex and Claude alike, so the loop's server makes the store and the agent's opens it), states the robot's
 body and camera once from the start message (the fields of view from the camera's intrinsics, the mount from `robot.json`), and at each
@@ -44,8 +44,7 @@ that holds only frames the model has already been served, so the benchmark's rul
 holds in spirit: the held-out truth is not in it.
 
 **Earlier loci rows are not comparable.** Rows from before 18 October 2026 ran a different arm: a feed that wrote each frame
-into the store, the records carried on `next_frame`, and the one-line prompt `memory.md`, over the old claim and view tools
-(docs/arms-tested.md; FINDINGS.md). Compare a new row against the reference rows, not against those.
+into the store, the records carried on `next_frame`, and the one-line prompt `memory.md`, over the old claim and view tools. Compare a new row against the reference rows, not against those.
 
 ## Checks
 

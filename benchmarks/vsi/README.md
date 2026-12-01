@@ -1,6 +1,6 @@
 # benchmarks/vsi
 
-The VSI tier's data. The code is `loci_bench.vsi_*` (runner `vsi_bench`); the plan is `../missions/vsi-tier-plan.md`.
+The VSI tier's data. The code is `loci_bench.vsi_*` (runner `vsi_bench`).
 
 | File | What |
 | --- | --- |

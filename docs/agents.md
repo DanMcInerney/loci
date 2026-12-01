@@ -1,8 +1,6 @@
 # Using loci
 
-For an agent with loci attached as an MCP server. Terse contracts, no narrative. Every field, limit and error is generated
-in [reference.md](reference.md) (`loci describe --markdown`); the design is [LEDGER-AND-MENTAL-MAP.md](../LEDGER-AND-MENTAL-MAP.md)
-(§3.1 is the exact contract) and the older belief rules are [BUILD-PLAN.md](../BUILD-PLAN.md) §2.
+Use this guide with Loci attached as an MCP server. The [tool reference](reference.md) lists every field, limit and error and can also be generated with `loci describe --markdown`. The [storage design](../DESIGN.md) explains how Loci derives beliefs.
 
 loci is your long-term memory of what your robot senses. It outlasts your context.
 
@@ -401,7 +399,7 @@ Every error is `{"error", "message", "where", "allowed"}`; over MCP a tool resul
 | `unknown_observation`, `unknown_claim` | no such run or claim |
 | `already_forgotten` | nothing left in force to withdraw |
 | `invalid_recall` | any recall that cannot be answered: an unknown key, a wrong type or range, a key that cannot filter the chosen form, a bad duration, limit or `looks` window time |
-| `not_a_place`, `old_place`, `already_a_place` | opening a folder: not a place; made before 19 October 2026 (open it with loci at commit `6832db6`; before 18 October, with the `pre-plug-and-play` tag); or exists |
+| `not_a_place`, `old_place`, `already_a_place` | opening a folder: not a place; an unsupported older place format; or exists |
 | `unsupported_schema` | opening a place whose ledger was made by a newer loci (or is not a loci ledger): upgrade loci |
 | `read_only` | a write (`remember`, `forget`) through a place opened read-only (`Memory.open_readonly`, as `loci explore` does) |
 | `unknown_tool`, `tool_failed`, `missing_extra` | the server: no such tool (`attach` is gone); an unexpected failure (report it; the call is rolled back, nothing was written); `python -m pip install ".[mcp]"` from a source checkout |

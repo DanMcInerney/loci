@@ -1,32 +1,16 @@
-# loci
+# Loci
 
-At 09:33, the grey remote was on the coffee table. A minute later it was on the hall console, in front of a stack of books. Somewhere in between, the robot had picked it up. Could a language model tell you where to look for it tomorrow, after the conversation was gone?
+Loci is a [spatial-memory experiment](#comparisons) that lets a coding agent record what it sees through a camera, recall where things were, and replay its memory in 3D.
 
-If I needed a robot to find its way around my house, I’d give it lidar, a depth camera and a voxel map. The chair deserves better than an LLM estimating its distance by vibes. **loci** is the experiment I wanted to run anyway. How much of a changing world can a vision-capable LLM remember if all it gets is a sequence of low-quality images and a spatiotemporal database? What changes if you also give it the camera pose?
+[![Animated 13-second tour of a coding agent’s apartment map. The camera orbits the grey remote as the clock moves between its coffee-table and hall-console sightings.](docs/explorer/apartment-tour.gif)](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/assets/apartment-tour.webm)
 
-![The 3D explorer at the end of the apartment run. A blue camera track passes a bookcase, coffee table and chair on its way to the remote by the hall console.](docs/explorer/apartment-map.png)
+[Play the full-size video](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/assets/apartment-tour.webm) · [Read the release post](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/)
 
-*One SpatiotemporalBench apartment, 60 camera frames, 98 seconds, 17 things remembered. This run gave GPT-6.1-Sol RGB images, timestamps and camera poses. The blue wireframes mark camera views. The colored shapes show what the model thought was there, with a shell for its uncertainty.* [Try this map locally](#walk-through-the-apartment).
+This is a fun way to find out what an LLM can remember from lousy pictures. For a production robot I’d use lidar, depth sensing and a voxel map. Even for answering questions, [timestamped images and a notes file are tough to beat](#comparisons).
 
-## Where did I leave the remote?
+## Install and replay the apartment
 
-On the first sighting, the model put the remote 1.15 metres ahead and 0.43 metres to the right, on the coffee table. It left the height blank. Thirty-eight seconds later it recorded that the remote had been picked up. By 09:34:29 it had a new position, a height and a description precise enough for a person to use. All four position estimates belonged to the same remote.
-
-![The remote selected in the 3D explorer. The inspector shows the pick-up, the ride to the hall, and the new position on the console, alongside four timestamped sightings.](docs/explorer/apartment-remote.png)
-
-That history is what lives in loci. A **look** keeps the original sensor files, the time, and whatever pose the camera reported. The model decides what matters and uses `remember` to write a claim about it. The files sit beside an append-only SQLite ledger. When you ask `recall` where something was, loci combines the estimates that were in force at the time you asked about. A later correction has its own timestamp. You can ask both “Where was the remote at 09:33?” and “What did you believe about it before the correction?”
-
-Sometimes the best answer is another look. Here’s the model’s map seen through camera 37, with the original image behind it. The chair’s box grazes the seat. The person’s box lands down by their legs. Both guesses look much more convincing from across the room.
-
-![Frame 37 with the model’s purple chair box and green person box projected over the saved camera image.](docs/explorer/i8-real-sol-run-view-from-look-overlay.jpg)
-
-*Camera frame from Dan McInerney’s SpatiotemporalBench, shown with the loci explorer’s overlay. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Dataset and scene credits](https://huggingface.co/datasets/DanMcInerney/spatiotemporalbench/blob/main/CREDITS.md).*
-
-`view` gives the agent the original frame so it can change its mind. `forget` withdraws a bad observation while keeping a record of who made it. A better model can revisit the same evidence next year without making the robot do another lap.
-
-## Walk through the apartment
-
-You’ll need Git, Python 3.11+ and uv. If you already have the source, start in the checkout with the third line. [Install uv](https://docs.astral.sh/uv/getting-started/installation/).
+You need Git, Python 3.11+ and [uv](https://docs.astral.sh/uv/getting-started/installation/). The bundled replay runs locally without a GPU, a model account or a dataset download.
 
 ```sh
 git clone https://github.com/DanMcInerney/loci.git
@@ -35,23 +19,47 @@ uv run --no-dev python examples/apartment/replay.py places/apartment
 uv run --no-dev loci explore places/apartment
 ```
 
-Search for **grey remote**, select it, and drag the time slider back to the first sighting. The sample replays the model’s observations and poses. You can follow the entire track and inspect all 17 things, including the remote’s four position estimates. The original photos, their camera cones and the coverage layer appear only in the full run. The replay needs no GPU, model account or dataset download.
+In the explorer, search for **grey remote**, select it and rewind to **09:33:08**. It’s on the coffee table. At **09:34:29** it’s on the hall console. The sample reconstructs 60 poses and 17 remembered things from the agent’s saved observations. The original camera photos and their overlays in the video come from the full run. [Replay details](examples/apartment/README.md)
 
-## Give an agent a memory
+## Connect a coding agent
 
-From a source checkout, install the CLI in a virtual environment with `python -m pip install .`, or install the MCP server too with `python -m pip install ".[mcp]"`. For a Model Context Protocol host, the following commands register a server directly from Git. Run the line for your host, with credentials that can clone the repository.
+Use the line for your MCP host. Each starts the server from Git and creates the place on first use.
 
 ```sh
-claude mcp add loci -- uvx --from "loci[mcp] @ git+https://github.com/DanMcInerney/loci" loci serve ~/.loci/home
 codex mcp add loci -- uvx --from "loci[mcp] @ git+https://github.com/DanMcInerney/loci" loci serve ~/.loci/home
 ```
 
-The server creates its place on first use. To reuse the apartment, point `serve` at the full path to `places/apartment`. Add `--files DIR` to let the agent attach frames from a folder. A robot can also record its own frames while the agent annotates only the interesting ones. The four tools work from Python, the CLI and MCP. [Agent guide](docs/agents.md) · [Tool reference](docs/reference.md).
+```sh
+claude mcp add loci -- uvx --from "loci[mcp] @ git+https://github.com/DanMcInerney/loci" loci serve ~/.loci/home
+```
 
-The first Git build can exceed Codex’s default 10 s startup window. Run `uvx --from "loci[mcp] @ git+https://github.com/DanMcInerney/loci" loci describe` once to warm the cache, or raise `startup_timeout_sec` for the server.
+To question the sample, replace `~/.loci/home` with the absolute path to `places/apartment`. To let the agent attach new pictures, add `--files DIR`. If the first Git build exceeds Codex’s 10 s startup window, warm the cache with `uvx --from "loci[mcp] @ git+https://github.com/DanMcInerney/loci" loci describe` or increase `startup_timeout_sec`. For a pip install from the checkout, use `python -m pip install .` for the CLI or `python -m pip install ".[mcp]"` for the server.
 
-## Was the database worth it?
+## How it works
 
-The toughest competitor turned out to be a folder of pictures and a notes file. In an early test on 19 SpatiotemporalBench development cases, the agent’s conversation was repeatedly shortened. On 38 questions whose evidence had fallen out of the reference agent’s context, the scores averaged by case were **0.459** with no external memory, **0.654** with loci, and **0.736** with the folder and notes. That version of loci also used twice as many input tokens as the folder. The paired interval for the score difference between them included zero. [Experiment design and results](LEDGER-AND-MENTAL-MAP.md#7-stages-arms-and-the-decisive-experiment) · [Run log](FINDINGS.md).
+A **look** is a timestamp, the camera pose if available, and any sensor files supplied. Loci keeps the files by content hash and the observations in an append-only SQLite ledger. The agent supplies the interpretation. Either the agent records a whole look, or the robot loop records it and an agent connected with `--recorded` annotates it later.
 
-It was worth keeping the pictures. Even the simpler agent could open an old frame and see something it had never thought to write down. The open question is when a structured memory earns its cost. You can inspect the records, try a different write policy, or give the very same apartment to a better model. [Benchmarks](benchmarks/README.md) · [Test suite](TESTING.md) · [How the store works](DESIGN.md).
+![The robot loop records an image, time and pose. The model attaches a sighting of the grey remote. A later query derives a position from the claims in force at the requested time.](docs/figures/anatomy-of-a-look.png)
+
+| Tool | What it does |
+| --- | --- |
+| `remember` | Record a look or annotate one with objects, distances, state changes and notes. |
+| `recall` | Ask what was where at a given time, what changed, or what the agent knew before a correction. |
+| `view` | Reopen the original sensor evidence or render a map from the current beliefs. |
+| `forget` | Withdraw an incorrect observation with a reason. Its history remains available. |
+
+Each write records who made it. Loci derives beliefs from the claims in force for the requested time. A better model can reopen an old frame and revise an estimate without making the robot do another lap. [Agent guide](docs/agents.md) · [Tool contracts](docs/reference.md) · [Storage design](DESIGN.md)
+
+## Comparisons
+
+**Tape** gives the agent timestamped raw images and a notes file. An agent can reopen a picture to look for something it never thought to write down.
+
+On a **344-frame warehouse route**, Sol scored **0.720 with tape**, **0.693 with live-only Loci**, and **0.762 with both**. Luna and Astra scored higher with live-only Loci than with tape alone on that route. All three saw the same live frames and answered the same 15 questions at a 25,000-token compaction threshold. Live-only Loci had zero stored images and no file reader. The detector-only setup gave the answering agent YOLO boxes and estimated depth through Loci. Each cell is one run.
+
+![Scores for Luna, Sol and Astra with live-only Loci, Loci plus tape, tape alone, and a YOLO/depth database. Separate panels show the six-question apartment and fifteen-question warehouse.](docs/figures/memory-setups.png)
+
+Across **19 SpatiotemporalBench development cases**, an early Sol run averaged **0.594 with tape and 0.589 with Loci** on 73 answerable memory questions, weighting each case equally. Tape used about half the input tokens, though its early image lookup omitted the old pose header. When both systems returned the image and pose, the mean difference in favor of Loci was **0.007 for Luna** and **0.187 for Sonnet**. Both paired 95% intervals included zero.
+
+For straight question answering, start with the pictures. Loci earns its keep when you want to inspect an object’s history, see which observation put it on the map, or let another agent correct it later. [Matched comparisons and method](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/#matched-comparisons) · [Per-question results](https://mcinerney.ai/writings/i-gave-a-robot-a-memory/assets/warehouse-memory-results.json) · [Research log](FINDINGS.md) · [Run the benchmarks](benchmarks/README.md)
+
+The camera imagery is from [SpatiotemporalBench](https://github.com/DanMcInerney/SpatiotemporalBench). [Dataset and scene credits](https://huggingface.co/datasets/DanMcInerney/spatiotemporalbench/blob/v0.11.0/CREDITS.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

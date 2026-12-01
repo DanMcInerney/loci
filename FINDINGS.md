@@ -9,6 +9,14 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
+**Warehouse image-access experiment (1 December).** On the same warehouse questions with tape already present, adding Loci changed the mean reported score by −0.128 for Luna, +0.043 for Sol and −0.030 for Astra (one xhigh session per setup). The earlier apartment Loci arm had no tape server but could reopen RGB through `view` (Luna 0 images, Sol 5, Astra 6). Matched image-free Loci runs now make historical image retrieval a separate capability. Four warehouse tasks, 344 frames and 15 questions. At the 25k threshold, the six Loci runs compacted 8–11 times. The default-window Sol control finished all 344 frames without compacting. At default settings Astra first compacted after case frame 471 on the separate 1,055-frame vacuum route. [Procedure](TESTING.md#historical-image-access-and-compaction).
+
+**Nine xhigh apartment runs (1 December).** Luna, Sol and Astra each answered the same six questions with RGB plus Loci, RGB plus tape, and detector-written Loci alone. Mean reported scores in that order: GPT-6 Luna +0.17, -0.11, -0.37. GPT-6.2 Sol +0.80, +0.83, +0.23. GPT-6.2 Astra +0.78, +0.62, +0.26. All 54 submissions were graded. [Method](TESTING.md#three-models-with-three-memory-setups).
+
+**Latency on saved Sol runs (1 December).** Across 41 individually served memory questions paired between Loci and tape, the median time to submit was 16.3 s and 12.5 s respectively. On 49 matched apartment frames, the original agent took 3.44 s to record an observation. Local YOLO and metric depth took 102 ms per image, and a local image-and-pose write over MCP took 9.3 ms. [Procedure](TESTING.md#question-and-frame-latency).
+
+**Detector-only apartment replay (1 December).** On the 60-frame grey-remote case, YOLO26s and indoor metric Depth Anything V2 wrote 190 observations. Four boxes matched the target in 14 frames with visible target pixels. At the end, the most recent remote in this store was 0.99 m from its scripted placement, compared with 0.04 m for the saved Sol store. These are single-case diagnostics.
+
 The README follows a grey remote through a saved SpatiotemporalBench apartment run. A source checkout can replay its 60 poses and the model’s observations without a dataset download. The core wheel includes the browser renderer for offline use. The MCP server has a separate installation check over stdio. The benchmark measurements below are unchanged.
 
 **Implicit state machines audited (9 November; in the log).** The record, the tools and the agent's replies had none that misbehaved. The explorer page had several that a person could trip, all now fixed and checked against the old page in a browser. No tool, reply or stored format changed.
@@ -829,6 +837,57 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — Which comparisons the warehouse supports
+
+Reanalysis of the existing sessions, with each official grade paired by question ID before averaging. For Luna, Sol and Astra respectively, combined Loci and tape minus tape alone was −0.128, +0.043 and −0.030. Combined minus live-only Loci was −0.286, +0.069 and −0.064. The tape package adds both image retrieval and notes. Within each pair the camera feed, question schedule, model, effort and 25,000-token compaction setting matched. Each setup has one session. The detector changes what visual evidence the answering agent receives. The two routes use different tasks, denominators and context settings.
+
+Of the eight answerable warehouse memory questions, the same two had a logged compaction between the latest benchmark evidence and the ask in each of the six Loci sessions. On the fourth-task closest-person question, one compaction intervened for all six. The gold was 2.0562 m. Luna answered 0.60 m with live-only Loci and 1.50 m with tape added, Sol 2.05 and 2.10 m, Astra 2.05 and 2.08 m. Changes on this single question can differ in direction from the whole-route mean. A saved claim and a context summary can each preserve evidence.
+
+Independently recomputed the 20 October header-matched Luna and Sonnet comparisons by averaging within case and applying a paired t interval across cases. All four matched the archived estimates and intervals to the published precision. The short and long single-route runs do not supply independent repeat runs for those error bars.
+
+### 1 December 2026 — Live-only Loci and explicit tape on a long warehouse job
+
+For each layout, the entries are mean reported scores for strict image-free Loci, Loci plus explicit tape, tape alone, and the detector-only Loci store, in that order.
+
+| Place | Model at xhigh | Live-only Loci | Loci + tape | Tape | YOLO + depth |
+| --- | --- | ---: | ---: | ---: | ---: |
+| apartment | Luna | +0.333 | -0.163 | -0.114 | -0.375 |
+| apartment | Sol | +0.710 | +0.845 | +0.827 | +0.228 |
+| apartment | Astra | +0.714 | +0.796 | +0.624 | +0.257 |
+| warehouse | Luna | +0.455 | +0.169 | +0.297 | -0.084 |
+| warehouse | Sol | +0.693 | +0.762 | +0.720 | +0.502 |
+| warehouse | Astra | +0.745 | +0.681 | +0.711 | +0.592 |
+
+Six fresh apartment sessions and thirteen fresh warehouse sessions completed. Four tasks over 3 h 42 m 54 s of simulated time, with 15 questions in the warehouse. Apartment scores include six archived tape/detector controls. All six strict or combined warehouse Loci stores contained zero evidence files. Strict models received each camera frame once and zero subsequent image returns, and only the explicit tape tool returned historical images in the combined arm. Native thread records confirmed each advertised tool set and model/effort. The three-model compaction comparison used a 25,000-token trigger: [10, 10, 10, 11, 8, 8] compactions in Luna strict/combined, Sol strict/combined and Astra strict/combined order. The separate Sol default strict run finished all 344 frames without compacting and scored +0.811; peak request input was 190,055 tokens. One session per cell, with two end questions served separately on the same frame. [Method](TESTING.md#historical-image-access-and-compaction).
+
+On the 1,055-frame, 82-question apartment vacuum case, Astra xhigh with default settings and strict Loci first compacted after zero-based case frame 471. The stopping rule ended delivery after 472 frames and 38 submitted answers. This separate context-length probe has no benchmark score. The warehouse presents two questions at the final frame. I sent a neutral reminder to continue in the same session when Luna with tape stopped after the first. The earlier answers and memory stayed in place.
+
+### 1 December 2026 — Nine xhigh sessions on the grey-remote apartment
+
+One fresh session per cell, one 60-frame case and six scored questions. Reported mean score:
+
+| Model at xhigh | RGB with Loci | RGB with tape | YOLO/depth Loci only |
+| --- | ---: | ---: | ---: |
+| GPT-6 Luna | +0.173 | -0.114 | -0.375 |
+| GPT-6.2 Sol | +0.797 | +0.827 | +0.228 |
+| GPT-6.2 Astra | +0.779 | +0.624 | +0.257 |
+
+All nine completed, and each submitted all six answers. The detector readers received zero RGB images, could not write, and used the Loci measurement tool. Their three stores contained the 60 predicted depth maps and detector outputs, checked by hash. On forward clearance Astra’s detector-only answer was 1.02 m against 0.973 m; it abstained on the router and picture-frame offsets. The Loci RGB run of Astra received +0.83 on the router. Four questions test memory and two current perception. Incidentally, a provider throttle delayed the start of the Sol detector session. The timing reported per answer starts at question delivery. This one-case packet replay measures behavior under these conditions. [Procedure](TESTING.md#three-models-with-three-memory-setups).
+
+### 1 December 2026 — Wall time for an answer and a frame
+
+For stage 1b on GPT-6.1-Sol, 41 of the scorecard’s 73 answerable memory questions were served alone and submitted in both arms, across 13 of 19 cases. Loci took a median 16.29 s (middle half 13.37–21.22 s), tape 12.46 s (9.38–21.96 s), from the harness serving the question through successful submission. Incorrect answers and abstentions count. The clock includes reasoning and any tools the agent chose to use.
+
+Matched the 60 JPEG hashes against the saved grey-remote apartment trace. The original agent’s initial image write contained a note, sighting or region on 49 frames. Median time from frame to logged observation was 3.44 s (2.87–4.92 s). On these same frames, warm local YOLO26s CPU inference plus indoor metric Depth Anything V2 on an RTX 5090 Laptop GPU took 102 ms (100–107 ms). Writing only the image, clock and pose through local Loci MCP took 9.3 ms (9.0–10.0 ms). The local paths each ran three times through the 60-frame excerpt, then used the same 49 frames for the summary. Only the model paths do visual interpretation. These describe the measured runs and hardware. [Measurement procedure](TESTING.md#question-and-frame-latency).
+
+### 1 December 2026 — YOLO and indoor depth on the apartment replay
+
+On SpatiotemporalBench v0.11.0, case `0adaf8feb10a192b`, all 60 RGB frames went to YOLO26s (COCO, ONNX FP32) and Depth Anything V2 Metric Indoor Small. A deterministic producer used the reported camera poses, intrinsics and case clock to write a separate Loci place. No LLM or simulator labels entered the producer. The 190 accepted box observations formed 57 handles under a 0.60 m nearest-position, same-class association rule.
+
+The simulator rendered at least some of the target grey remote in 14 frames. All four detections labeled remote matched that target at IoU ≥ 0.50 (frames 7, 51, 52 and 53). The move generated two handles. At frame 51 the central box patch predicted 1.58 m of axial depth. The simulator’s median depth over visible target pixels was 0.716 m. Across all 60 frames, the median of the frame-level median absolute depth errors was 1.066 m over valid simulator pixels at native metric scale. The figurine was labeled cat with confidence 0.92 at frame 51. The run produced 18 cat boxes, with no live cat in the scripted world.
+
+At the case’s end, query `recall what=remote` and select the most recently observed match. The detector store returned (4.708, 6.586, 0.194) m and the saved Sol replay (5.070, 5.940, 0.800) m. Their respective 3D distances from the scripted placement (5.090, 5.905, 0.800) m were 0.988 m and 0.040 m. The head-to-head concerns one final placement with different association policies. No official question score or population detection rate was computed. [Measurement procedure](TESTING.md#apartment-detector-and-depth-replay).
 
 ### 1 December 2026 — Reopening the apartment and installing loci from its distributions
 

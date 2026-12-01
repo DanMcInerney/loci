@@ -9,6 +9,8 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
+**Detector-only apartment replay (1 December).** On the 60-frame grey-remote case, YOLO26s and indoor metric Depth Anything V2 wrote 190 observations. Four boxes matched the target in 14 frames with visible target pixels. At the end, the most recent remote in this store was 0.99 m from its scripted placement, compared with 0.04 m for the saved Sol store. These are single-case diagnostics.
+
 The README follows a grey remote through a saved SpatiotemporalBench apartment run. A source checkout can replay its 60 poses and the model’s observations without a dataset download. The core wheel includes the browser renderer for offline use. The MCP server has a separate installation check over stdio. The benchmark measurements below are unchanged.
 
 **Implicit state machines audited (9 November; in the log).** The record, the tools and the agent's replies had none that misbehaved. The explorer page had several that a person could trip, all now fixed and checked against the old page in a browser. No tool, reply or stored format changed.
@@ -829,6 +831,14 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — YOLO and indoor depth on the apartment replay
+
+On SpatiotemporalBench v0.11.0, case `0adaf8feb10a192b`, all 60 RGB frames went to YOLO26s (COCO, ONNX FP32) and Depth Anything V2 Metric Indoor Small. A deterministic producer used the reported camera poses, intrinsics and case clock to write a separate Loci place. No LLM or simulator labels entered the producer. The 190 accepted box observations formed 57 handles under a 0.60 m nearest-position, same-class association rule.
+
+The simulator rendered at least some of the target grey remote in 14 frames. All four detections labeled remote matched that target at IoU ≥ 0.50 (frames 7, 51, 52 and 53). The move generated two handles. At frame 51 the central box patch predicted 1.58 m of axial depth. The simulator’s median depth over visible target pixels was 0.716 m. Across all 60 frames, the median of the frame-level median absolute depth errors was 1.066 m over valid simulator pixels at native metric scale. The figurine was labeled cat with confidence 0.92 at frame 51. The run produced 18 cat boxes, with no live cat in the scripted world.
+
+At the case’s end, query `recall what=remote` and select the most recently observed match. The detector store returned (4.708, 6.586, 0.194) m and the saved Sol replay (5.070, 5.940, 0.800) m. Their respective 3D distances from the scripted placement (5.090, 5.905, 0.800) m were 0.988 m and 0.040 m. The head-to-head concerns one final placement with different association policies. No official question score or population detection rate was computed. [Measurement procedure](TESTING.md#apartment-detector-and-depth-replay).
 
 ### 1 December 2026 — Reopening the apartment and installing loci from its distributions
 

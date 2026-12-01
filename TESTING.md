@@ -6,6 +6,14 @@ rebuild (18 October 2026). The tests of the store before it (the ladder, the ora
 test files) were deleted with it, and so were the memory-interface, fidelity and round-two sections of this file: they are in git at the tag
 `pre-plug-and-play` (`git show pre-plug-and-play:TESTING.md`).
 
+## Apartment detector and depth replay
+
+An optional single-case diagnostic on the public SpatiotemporalBench v0.11.0 apartment script `c9ab24472925efe6`, case `0adaf8feb10a192b`, frames 0–59. Feed RGB to the [YOLO26s FP32 ONNX export](https://huggingface.co/onnx-community/yolo26s-ONNX) (640-square bilinear resize, RGB divided by 255, sigmoid class confidence ≥ 0.25, same-class NMS at 0.70 IoU) and [Depth Anything V2 Metric Indoor Small](https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf) (standard image processor, bicubic upsampling, native metres).
+
+Take the median of the 5 × 5 depth patch at each box centre and unproject it with the benchmark camera geometry and reported pose. Append the image, timestamp, pose, detected class, confidence and map position to a fresh place. For association, process by confidence descending and reuse the nearest same-class handle whose last position is within 0.60 m, once per handle per frame. Use 0.30 m as the assumed positional sigma. Keep the simulator data off this write path.
+
+Grade using the visibility box of the scripted grey remote (`E0051`) at IoU ≥ 0.50. Count every frame with visible target pixels in the denominator. Compare each predicted depth image with valid planar simulator depths (millimetres converted to metres, zero masked, no rescaling). Report the median of per-frame median absolute errors. At the last case timestamp query both this place and the public Sol replay for `remote`. Compare the latest match in each to the scripted final placement in 3D metres. This procedure measures capture, geometry and the chosen association rule together. [Recorded result](FINDINGS.md#1-december-2026--yolo-and-indoor-depth-on-the-apartment-replay).
+
 ## What loci has to prove
 
 [VISION.md](VISION.md) §8: an agent on a mission, using loci, gets correct, calibrated spatio-temporal answers faster and more cheaply than

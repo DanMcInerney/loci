@@ -9,6 +9,8 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
+**Latency on saved Sol runs (1 December).** Across 41 individually served memory questions paired between Loci and tape, the median time to submit was 16.3 s and 12.5 s respectively. On 49 matched apartment frames, the original agent took 3.44 s to record an observation. Local YOLO and metric depth took 102 ms per image, and a local image-and-pose write over MCP took 9.3 ms. [Procedure](TESTING.md#question-and-frame-latency).
+
 **Detector-only apartment replay (1 December).** On the 60-frame grey-remote case, YOLO26s and indoor metric Depth Anything V2 wrote 190 observations. Four boxes matched the target in 14 frames with visible target pixels. At the end, the most recent remote in this store was 0.99 m from its scripted placement, compared with 0.04 m for the saved Sol store. These are single-case diagnostics.
 
 The README follows a grey remote through a saved SpatiotemporalBench apartment run. A source checkout can replay its 60 poses and the model’s observations without a dataset download. The core wheel includes the browser renderer for offline use. The MCP server has a separate installation check over stdio. The benchmark measurements below are unchanged.
@@ -831,6 +833,12 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — Wall time for an answer and a frame
+
+For stage 1b on GPT-6.1-Sol, 41 of the scorecard’s 73 answerable memory questions were served alone and submitted in both arms, across 13 of 19 cases. Loci took a median 16.29 s (middle half 13.37–21.22 s), tape 12.46 s (9.38–21.96 s), from the harness serving the question through successful submission. Incorrect answers and abstentions count. The clock includes reasoning and any tools the agent chose to use.
+
+Matched the 60 JPEG hashes against the saved grey-remote apartment trace. The original agent’s initial image write contained a note, sighting or region on 49 frames. Median time from frame to logged observation was 3.44 s (2.87–4.92 s). On these same frames, warm local YOLO26s CPU inference plus indoor metric Depth Anything V2 on an RTX 5090 Laptop GPU took 102 ms (100–107 ms). Writing only the image, clock and pose through local Loci MCP took 9.3 ms (9.0–10.0 ms). The local paths each ran three times through the 60-frame excerpt, then used the same 49 frames for the summary. Only the model paths do visual interpretation. These describe the measured runs and hardware. [Measurement procedure](TESTING.md#question-and-frame-latency).
 
 ### 1 December 2026 — YOLO and indoor depth on the apartment replay
 

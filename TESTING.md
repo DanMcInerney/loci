@@ -6,6 +6,12 @@ rebuild (18 October 2026). The tests of the store before it (the ladder, the ora
 test files) were deleted with it, and so were the memory-interface, fidelity and round-two sections of this file: they are in git at the tag
 `pre-plug-and-play` (`git show pre-plug-and-play:TESTING.md`).
 
+## Question and frame latency
+
+For questions use the frozen stage 1b Sol dev-19 scorecard. Join the memory question IDs to the Loci and tape call journals by case and question ID. Keep single-question `served.ask.labels` turns with a successful `submit_answer` in both arms. Subtract the monotonic event times, including the model, lookups and any work before submission. Include every answer outcome. Report the median per arm and the inclusive 25th and 75th percentiles over the paired questions.
+
+For frames use the grey-remote apartment case and procedure below. Verify the original JPEG hashes against the served images in the stage 1 Sol journal. Select frames whose initial successful image write includes a note, object or region while that frame is current. Measure frame served to the logged write. For local vision, warm both models with five frames and then replay all 60 JPEGs sequentially three times. Include JPEG decoding, box postprocessing, inference, GPU synchronization, the return to CPU and depth patch sampling. Exclude saving diagnostic maps and tracking. For bare storage, start an initialized stdio MCP server on a fresh place for each pass, warm it with a note and time each successful image, time and pose write through its reply. Pool the local timings on the same selected frames. Model and server startup are outside the local clocks.
+
 ## Apartment detector and depth replay
 
 An optional single-case diagnostic on the public SpatiotemporalBench v0.11.0 apartment script `c9ab24472925efe6`, case `0adaf8feb10a192b`, frames 0–59. Feed RGB to the [YOLO26s FP32 ONNX export](https://huggingface.co/onnx-community/yolo26s-ONNX) (640-square bilinear resize, RGB divided by 255, sigmoid class confidence ≥ 0.25, same-class NMS at 0.70 IoU) and [Depth Anything V2 Metric Indoor Small](https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf) (standard image processor, bicubic upsampling, native metres).

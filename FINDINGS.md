@@ -9,6 +9,8 @@ then: `e2e/bench/` became `benchmarks/`, `src/loci/eval/` and `tests/eval/` beca
 
 ## Where things stand (1 December 2026)
 
+**Warehouse image-access experiment (1 December).** The earlier apartment Loci arm had no tape server but could reopen RGB through `view` (Luna 0 images, Sol 5, Astra 6). Matched image-free Loci runs now make historical image retrieval a separate capability. Four warehouse tasks, 344 frames and 15 questions. At the 25k threshold, the six Loci runs compacted 8–11 times. The default-window Sol control finished all 344 frames without compacting. At default settings Astra first compacted after case frame 471 on the separate 1,055-frame vacuum route. [Procedure](TESTING.md#historical-image-access-and-compaction).
+
 **Nine xhigh apartment runs (1 December).** Luna, Sol and Astra each answered the same six questions with RGB plus Loci, RGB plus tape, and detector-written Loci alone. Mean reported scores in that order: GPT-6 Luna +0.17, -0.11, -0.37. GPT-6.2 Sol +0.80, +0.83, +0.23. GPT-6.2 Astra +0.78, +0.62, +0.26. All 54 submissions were graded. [Method](TESTING.md#three-models-with-three-memory-setups).
 
 **Latency on saved Sol runs (1 December).** Across 41 individually served memory questions paired between Loci and tape, the median time to submit was 16.3 s and 12.5 s respectively. On 49 matched apartment frames, the original agent took 3.44 s to record an observation. Local YOLO and metric depth took 102 ms per image, and a local image-and-pose write over MCP took 9.3 ms. [Procedure](TESTING.md#question-and-frame-latency).
@@ -835,6 +837,23 @@ STORE.md §12; use the current capability table and questions above for the rema
   §9.2 passes a lookalike only at p ≤ 0.6. Cap only across unwatched gaps, and should appearance lift the cap?
 
 ## Log
+
+### 1 December 2026 — Live-only Loci and explicit tape on a long warehouse job
+
+For each layout, the entries are mean reported scores for strict image-free Loci, Loci plus explicit tape, tape alone, and the detector-only Loci store, in that order.
+
+| Place | Model at xhigh | Live-only Loci | Loci + tape | Tape | YOLO + depth |
+| --- | --- | ---: | ---: | ---: | ---: |
+| apartment | Luna | +0.333 | -0.163 | -0.114 | -0.375 |
+| apartment | Sol | +0.710 | +0.845 | +0.827 | +0.228 |
+| apartment | Astra | +0.714 | +0.796 | +0.624 | +0.257 |
+| warehouse | Luna | +0.455 | +0.169 | +0.297 | -0.084 |
+| warehouse | Sol | +0.693 | +0.762 | +0.720 | +0.502 |
+| warehouse | Astra | +0.745 | +0.681 | +0.711 | +0.592 |
+
+Six fresh apartment sessions and thirteen fresh warehouse sessions completed. Four tasks over 3 h 42 m 54 s of simulated time, with 15 questions in the warehouse. Apartment scores include six archived tape/detector controls. All six strict or combined warehouse Loci stores contained zero evidence files. Strict models received each camera frame once and zero subsequent image returns, and only the explicit tape tool returned historical images in the combined arm. Native thread records confirmed each advertised tool set and model/effort. The three-model compaction comparison used a 25,000-token trigger: [10, 10, 10, 11, 8, 8] compactions in Luna strict/combined, Sol strict/combined and Astra strict/combined order. The separate Sol default strict run finished all 344 frames without compacting and scored +0.811; peak request input was 190,055 tokens. One session per cell, with two end questions served separately on the same frame. [Method](TESTING.md#historical-image-access-and-compaction).
+
+On the 1,055-frame, 82-question apartment vacuum case, Astra xhigh with default settings and strict Loci first compacted after zero-based case frame 471. The stopping rule ended delivery after 472 frames and 38 submitted answers. This separate context-length probe has no benchmark score. The warehouse presents two questions at the final frame. I sent a neutral reminder to continue in the same session when Luna with tape stopped after the first. The earlier answers and memory stayed in place.
 
 ### 1 December 2026 — Nine xhigh sessions on the grey-remote apartment
 
